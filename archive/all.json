@@ -16728,5 +16728,197 @@
       "image": null,
       "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
     }
+  },
+  {
+    "id": "70689521ecad02cf76b8eb81c34a81e64a3d63cafa65ac570212f6f78331a5c6",
+    "url": "https://emcrit.org/emcrit/airway-nick-chrimes",
+    "title": "EMCrit 439 – An Airway Discussion with Nick Chrimes",
+    "summary": "Chrimes sets out the four capnography conditions that must all be met before you call a tube tracheal, and the one default action when they are not.",
+    "date_published": "2026-11-28T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "EMCrit",
+      "note": "The 2026 PUMA guidance makes tube confirmation a rule rather than a judgement: waveform shape, a trace held over several breaths, a peak at least 1 kPa above baseline, and a reading that fits the patient in front of you. Fail any of them and the stated default is to remove the tube and ventilate by mask or supraglottic airway — a decision worth having pre-made rather than improvised at 3am. Chrimes co-founded PUMA and wrote the Vortex, so this is the primary voice rather than a summary of him.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": null,
+      "icon": null
+    }
+  },
+  {
+    "id": "b6608f5bbeeefeaecca24faa5c6d37285851fc4a53d60e69c44a83879086ed5d",
+    "url": "https://www.abc.net.au/news/2026-11-29/victorian-election-result-analysis-richard-willingham/107439754",
+    "title": "Jess Wilson's Coalition won big. Now it has to govern",
+    "summary": "The health promises he has been reading about here for two months just became obligations with a deadline.",
+    "date_published": "2026-11-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "Willingham's read on what a first change of Victorian government in twelve years has to actually deliver. For EDs that means the $1.27 billion elective-surgery program routing public patients into private hospitals for 25,000 extra procedures a year, funded by winding up Breakthrough Victoria. Workforce was the constraint every provider named during the campaign and no pledge solved — this is the 'what changes at work' half of Saturday.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/4df97fd93cce031b2210b441c288e751?impolicy=wcms_watermark_news&cropH=1687&cropW=2999&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "8650e74efdfdcf4d61204313b60e8d0270e227f694eda468961d0ae050ec0621",
+    "url": "https://www.abc.net.au/news/2026-11-29/greens-celebrate-historic-victorian-success/107438624",
+    "title": "Greens sweep inner-city Melbourne as Labor vote collapses",
+    "summary": "The seats that actually changed hands are the ones he lives, shops and eats in, and the Greens now hold at least six of them.",
+    "date_published": "2026-11-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "The feed already carried Saturday's statewide landslide; this is the part that lands on his own street. The Greens' best-ever Victorian result is concentrated in the inner north — the Brunswick, Northcote and Preston end of the map — while Labor's primary fell to around 17 per cent in the Legislative Council count. New local members, and a different set of people to lobby about a northside health service.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/7f60b642a3384cb2e6faccb089679699?impolicy=wcms_watermark_news&cropH=2725&cropW=4845&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "cb9ad2838e7b024da500820fb6d226d35c1d3bd0f5e4c5b0016f56d3d4fa940d",
+    "url": "https://www.stemlynsblog.org/jc-prehospital-sepsis-should-we-be-giving-more-fluids-and-earlier-antibiotics-the-pitstop-trials-st-emlyns",
+    "title": "JC: Prehospital sepsis — the PITSTOP trials",
+    "summary": "Two JAMA randomised trials test whether fluids and antibiotics given before the ED door actually help, and the answer is not the obvious one.",
+    "date_published": "2026-11-28T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "St Emlyn's",
+      "note": "Carley's journal club goes at the assumption that earlier is always better in sepsis, which is the assumption behind most prehospital sepsis pathways. For a registrar taking ambulance handovers the useful part is what it implies about the patient already half-treated when they arrive on your bed, and whether that treatment bought anything. St Emlyn's appraisal style is UK/ANZ-facing, so the case mix is close enough to argue with.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/11/The-PITSTOP-trials.jpg",
+      "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+    }
+  },
+  {
+    "id": "3a9480e9c55be7dbdaee71fa54f5c72a735fa96cc09f12c6da9e8b03f14529de",
+    "url": "https://dragonwilds.runescape.com/news/1.0.2.2-update",
+    "title": "Eye on Ashenfall | 1.0.2.2 is now live",
+    "summary": "Armour of the Earth was giving zero damage reduction at one stack — straight from Jagex rather than from coverage of Jagex.",
+    "date_published": "2026-11-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Dragonwilds",
+      "note": "1.0.2 gave Earth Magic its place as the fourth element with Armour of the Earth as the passive defence buff; this patch admits the buff did nothing at a single stack, which is the sort of bug you only find out about by dying to it. Also fixes audio dropping out entirely, doors and windows that opened halfway or swung the wrong way, and the camera forcing itself to first-person around Dowdun Reach. Dedicated servers need a restart before any of it applies.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://framerusercontent.com/images/NeW7rCeAvc8TxGGDqsOuy59qek.png?scale-down-to=512&width=1920&height=1080",
+      "icon": "https://framerusercontent.com/images/zsWjtam1WJLLCvwCfvVjtijK3OA.png"
+    }
+  },
+  {
+    "id": "c9d7578681d575d66b0c217ea33527b693fb4d5f990bcfc713d6c950a476b277",
+    "url": "https://www.stemlynsblog.org/is-blood-group-a-risk-factor-for-dying-after-trauma-st-emlyns",
+    "title": "Is blood group a risk factor for dying after trauma?",
+    "summary": "A Cambridge study in Injury finds ABO group tracks with trauma mortality — real enough to publish, nowhere near strong enough to act on.",
+    "date_published": "2026-11-27T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "St Emlyn's",
+      "note": "The paper is observational and St Emlyn's treats it as such, which is the actual reason to read it: a clean worked example of a signal that clears the bar for publication and fails the bar for changing massive transfusion practice. Useful as appraisal reps rather than as a finding, and short enough to do between cases.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/11/Blood-group-and-mortality-in-trauma.jpg",
+      "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+    }
+  },
+  {
+    "id": "b3764f45bc92e42213ee8c9477512705d779020dc46985e515e8176621b4ca38",
+    "url": "https://www.pushsquare.com/news/2026/11/the-witcher-4-is-not-a-ps5-exclusive-cdpr-clarifies-after-sony-deal",
+    "title": "The Witcher 4 Is Not a PS5 Exclusive, CDPR Clarifies",
+    "summary": "A Sony marketing deal shaped like the GTA 6 one, with CDPR having to say out loud that all three platforms still ship the same day.",
+    "date_published": "2026-11-25T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Push Square",
+      "note": "Announced alongside the Q3 earnings call: a PlayStation and PS Plus partnership that immediately read as an exclusivity grab, prompting co-CEO Nowakowski to confirm PS5, Xbox Series and PC launch together with nothing held back. 2028 is still the target. Worth knowing because it is the same promoted-like-an-exclusive structure Sony used on GTA 6, which this feed has tracked week by week since September.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://images.pushsquare.com/cd1abe6278877/1280x720.jpg",
+      "icon": "https://static.pushsquare.com/favicon.ico"
+    }
+  },
+  {
+    "id": "3672ed840d05044f0f81201135c14c4f24c63fb6f63a2b9563c4c4ebb39df169",
+    "url": "https://kosmofoto.com/2026/11/pocket-obscura-the-tiny-pinhole-that-is-the-worlds-smallest-film-camera",
+    "title": "Pocket Obscura: the world's smallest film camera",
+    "summary": "A 3D-printed pinhole barely 2.5cm on a side, now Guinness-certified, with a short run coming in December.",
+    "date_published": "2026-11-23T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "photography",
+      "source": "Kosmo Foto",
+      "note": "Luke Fazekas's camera is 2.48 × 2.41 × 2.48cm and still exposes real film, which makes it the cleanest possible demonstration that a camera is a light-tight box and nothing more. A limited number go on sale in December, so this is a decision rather than a curiosity. The pinhole end of film is also the cheapest place to learn reciprocity failure properly.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2026/11/pocket-obscura-group-1500-1.jpg?fit=1200%2C802&",
+      "icon": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2022/01/cropped-kflogo_1000.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "95dd88eee67e7c46fc49533a30aa347ee94b6e3f461c192bdc1f17fa02a1e636",
+    "url": "https://www.broadsheet.com.au/melbourne/art-and-design/article/art-design-book-festival-brunswick-east",
+    "title": "A New Art and Design Book Festival Comes to Brunswick East",
+    "summary": "Free, next weekend, up the road, and the Thames & Hudson table laid out to be handled is the actual draw.",
+    "date_published": "2026-11-26T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "December 5 and 6 at East Brunswick Village, 8 Bluestone Way, 10am to 4pm. More than fifty illustrated arts and culture titles put out together for the first time so you can flip through them instead of guessing from a thumbnail, with some of the authors there to talk, plus rooftop and garden tours and an illustrator-led workshop on the Sunday. First hundred through the door each day get a coffee and a pastry from To Be Frank.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/12/Robson_Rak_031326_0012-2fd3ec51b3.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "0ee02800b1a75ac14b159ce0d1acead80c6805f8498aab61ed6174f9501181fe",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/coburg-corner-shop-deli-superlupo-opens",
+    "title": "Superlupo: Coburg's New Italian Bakery and Pasta Corner Shop",
+    "summary": "Raymond Capaldi's new Coburg North corner shop, with the pasta production room visible from the counter.",
+    "date_published": "2026-11-24T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "111 Newlands Road, directly next door to Wonder Pies at 113 — the same couple, Capaldi and Jodi Crocker, extending the pie shop into fresh pasta, bread and viennoiserie. Pasta from Italian flour and Australian-grown wholewheat durum semolina milled for them; Thursday to Sunday, 8am to 3pm, outdoor seating only, with a hot pasta menu promised for weekends. Close enough to be a Saturday morning rather than an outing.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/24/superlupo-michael-gardenia-01of29-a887f9dffa.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "024cb8853b75a42c3e2a491891f72a7decdcf0fd3c3b27efa926636695e06c8c",
+    "url": "https://aquariumdrunkard.com/2026/11/27/erasmo-carlos-carlos-erasmo-1971",
+    "title": "Erasmo Carlos :: Carlos, Erasmo (1971)",
+    "summary": "Brazilian garage-soul from the post-Tropicália gap, written up as a record rather than as a reissue announcement.",
+    "date_published": "2026-11-27T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Aquarium Drunkard",
+      "note": "Carlos, Erasmo sits in the 1970–72 run that Aquarium Drunkard reads as proto-indie, and the writing is on the record itself — the shifting between wound-up and laid-back, the garage edge under the MPB. Vampisoul is pressing it again less than a decade after Light in the Attic's 2017 edition, so it is actually findable this time. Adjacent listening for the soul and funk shelf: the same horn-and-fuzz instincts as the Menahan Street Band end of the collection, routed through Rio.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/Carlos-Erasmo-1971.jpg",
+      "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+    }
+  },
+  {
+    "id": "8235ea01ac6b170f692ca35089d5d111426cf49fed2c52add56fce3607308ad8",
+    "url": "https://www.35mmc.com/18/11/2026/5-frames-with-a-nikon-fm3a-and-three-filters-on-long-beach-island",
+    "title": "5 Frames with a Nikon FM3A and Three Filters",
+    "summary": "Nine rolls spent finding out what stacked filters actually do to a frame, rather than what the box claims.",
+    "date_published": "2026-11-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Jonathan Grado pairs the FM3A with a Voigtländer Ultron 40mm SL II-N and works three filters across nine rolls on Long Beach Island — a repeatable test rather than a one-roll impression, which is the difference between a technique piece and a gear piece. The FM3A's hybrid shutter means the comparisons survive a dead battery, the quiet argument for that body over an FE2. Filters remain the cheapest unexplored thing in most film bags.",
+      "published_at": "2026-11-29T15:27:29.210Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/10/Nikon-FM3A-Voigtlander-Ultron-40mm-Floating.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
   }
 ]
