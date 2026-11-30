@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "title": "Surviving Sepsis Campaign: Sepsis and Septic Shock Guidelines 2026",
+      "source": "SCCM",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Forty-six of the 129 statements are new, so the sepsis pathway he runs in the ED has moved since 2021.",
+      "note": "Screening shifts away from qSOFA alone toward NEWS/NEWS2-style early warning scores, and a conditional recommendation now backs bedside 'code sepsis' huddles. The antibiotic clock is unchanged for probable sepsis and septic shock — within the hour — but possible sepsis without shock gets a time-limited workup and a three-hour window instead, and that distinction is the one that actually changes a triage decision. There is also a new suggestion for active fluid removal after the resuscitation phase, and the corticosteroid evidence grade was downgraded to low.",
+      "date_published": "2026-03-23T00:00:00Z"
+    },
+    {
+      "url": "https://rebelem.com/queen-of-hearts-returns-ai-vs-physicians-stemi-equivalent-stemi-mimic-ecgs/",
+      "title": "Queen of Hearts Returns: AI vs Physicians on Hard ECGs",
+      "source": "REBEL EM",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The OMI model is now being tested against emergency physicians and cardiologists on exactly the ECGs that catch people out.",
+      "note": "Dr Smith's ECG blog is already a regular in this feed, and this is the same OMI-versus-STEMI argument approached from the other side: a machine-learning model reading STEMI-equivalents and STEMI-mimics alongside clinicians. REBEL EM keeps the caveat visible — the ECGs were hand-picked rather than randomly sampled, so the margin over physicians flatters the model. Worth reading before anyone wheels an AI-equipped phone into his resus bay.",
+      "date_published": "2026-11-30T00:00:00Z"
+    },
+    {
+      "url": "https://www.emdocs.net/subarachnoid-hemorrhage-ed-critical-care-management/",
+      "title": "Subarachnoid Haemorrhage: ED Critical Care Management",
+      "source": "emDocs",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The part after the diagnosis — pressure targets, rebleed prevention, airway and transfer — which is where the registrar earns their keep.",
+      "note": "Most SAH teaching stops at CT-then-LP and hands the patient over. This picks up at the confirmed bleed and works through the decisions that fill the next two hours: blood pressure control before the aneurysm is secured, the seizure and nimodipine questions, and what has to be sorted before the neurosurgical transfer leaves. Directly relevant to the hyperacute headache that walks in at 3am and turns out to be real.",
+      "date_published": "2026-11-30T00:00:00Z"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-44-week-ending-1-november-2026",
+      "title": "Outbreaks under monitoring: week ending 1 November 2026",
+      "source": "GOV.UK",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A weekly one-page scan of every outbreak UKHSA is actively watching, which beats chasing a dozen separate WHO notices.",
+      "note": "This feed has carried individual WHO Disease Outbreak News items all month; the weekly monitoring digest is the thing that puts them in one place and ranks them by concern. Week 44 has Bundibugyo Ebola in DR Congo still a PHEIC and now the largest recorded BVD outbreak, Kenya's first imported case on 6 October, Uganda's outbreak declared over on 27 August, and a second US H5N1 case on 1 November with dairy-cattle exposure. A source new to this feed, and a better weekly habit than reading each notice as it lands.",
+      "date_published": "2026-11-01T00:00:00Z"
+    },
+    {
+      "url": "https://www.statnews.com/2026/04/01/ai-ambient-scribes-modest-time-savings-clinical",
+      "title": "AI ambient scribes deliver only modest time savings",
+      "source": "STAT",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Sixteen minutes of documentation back per eight hours of patient care — the measured number, from 1,800 clinicians rather than a vendor deck.",
+      "note": "Australian health services are being sold ambient scribes on hours saved, so the size of the real effect matters. Across five academic centres it came to 16 fewer minutes of documentation and 13 fewer minutes in the record per eight-hour block of patient care: genuine, but a long way from the pitch. Read it next to the VHA evaluation that found scribe-generated notes consistently lower quality than clinician-written ones — useful as a draft, not as a note.",
+      "date_published": "2026-04-01T00:00:00Z"
+    },
+    {
+      "url": "https://daily.bandcamp.com/best-jazz/the-best-jazz-on-bandcamp-november-2026",
+      "title": "The Best Jazz on Bandcamp, November 2026",
+      "source": "Bandcamp Daily",
+      "topic": "records",
+      "kind": "timely",
+      "summary": "Dave Sumner's monthly sweep, which is where the Oscar Peterson and Milt Jackson end of the shelf finds its next additions.",
+      "note": "This month leads with Mali Obomsawin's Automatic, the follow-up to Sweet Tooth, and Sylvie Courvoisier's Amalthea. Sumner's remit runs well past straight-ahead — spiritual jazz, broken beat, groove and soul-funk all get a look, which is precisely the overlap with the Strata-East and Mainstream reissues already in the collection. Each month gets its own URL, so it rewards reading now rather than bookmarking.",
+      "date_published": "2026-11-24T00:00:00Z"
+    },
+    {
+      "url": "https://tapeop.com/interviews/127/third-pressing",
+      "title": "Third Man Pressing: Inside Jack White's Vinyl Plant",
+      "source": "Tape Op",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "What actually happens between the lacquer and the record in the sleeve, described by the people running the machines.",
+      "note": "Pressing and mastering craft is a standing interest here, and this is the clearest walkthrough of the back half of the chain: the lacquer goes out for electroplating, a thin metal layer is peeled off to make the stampers, then a vinyl puck comes through the extruder and gets pressed between them. The test-pressing step is the detail worth keeping — reject one and the project slips three to six months, which explains a great deal about release-date slippage. Tape Op's Tommy Brenneck interview has already earned its place in this feed.",
+      "date_published": "2026-11-30T00:00:00Z"
+    },
+    {
+      "url": "https://petapixel.com/2026/05/05/opticolour-expands-into-large-format-as-analog-continues-its-resurgence/",
+      "title": "OptiColour Expands Into Large Format",
+      "source": "PetaPixel",
+      "topic": "photography",
+      "kind": "timely",
+      "summary": "A third-party coater committing the Wolfen NC200 emulsion to sheet film, which is not something that happened five years ago.",
+      "note": "Film stock news is one of the few PetaPixel beats worth the click, and this one is a supply-side signal rather than a product launch. OptiColour's film is built on the Wolfen NC200 emulsion, and moving it into large format means a small coater is now confident enough to commit to the slowest-selling formats. Sits alongside the China Lucky slide-film launch already in the feed as evidence the emulsion market is genuinely widening rather than just repackaging Kodak.",
+      "date_published": "2026-05-05T00:00:00Z"
+    },
+    {
+      "url": "https://www.analog.cafe/r/bleach-bypass-og1d",
+      "title": "Bleach Bypass: A Guide for Film Photographers",
+      "source": "Analog.cafe",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "A processing choice that gives deeper blacks and washed-out colour, with clear rules about which stocks survive it.",
+      "note": "Skipping the bleach step in C-41 or ECN-2 leaves silver in the emulsion: contrast up, saturation down, grain more obvious. The guide is unusually specific about the limits — it only works on colour negative, black-and-white has no bleach step to skip, and reversal film comes out unusably black. Worth reading before asking a lab for it, because the result swings a long way depending on the stock.",
+      "date_published": "2026-05-01T00:00:00Z"
+    },
+    {
+      "url": "https://www.insidehook.com/style-guides/banana-republic-archive-reissue-collection-2026/amp",
+      "title": "Banana Republic's Archive Reissue Revives Safari Style",
+      "source": "InsideHook",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "The late-70s surplus-era Banana Republic, reissued by the brand itself rather than left to eBay.",
+      "note": "Vintage Banana Republic is one of the reference points this feed is built around, and here the brand is finally mining its own 1978-onward travel-and-safari period. The 20-piece capsule was made with The Explorers Club; the piece to look at is the Suede Collar Walking Jacket — cotton canvas shell, hunting-style drop pockets, suede contrast collar. Prices run from around $300 for that jacket to $1,000 for a nubuck fireman's coat, so it is more useful as a reference exercise than a purchase.",
+      "date_published": "2026-04-14T00:00:00Z"
+    },
+    {
+      "url": "https://www.broadsheet.com.au/melbourne/art-and-design/article/ngv-triennial-2026-announcement",
+      "title": "The NGV Triennial Is Back – Here Are the Names to Know",
+      "source": "Broadsheet",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "Free, opens 13 December, and the one Melbourne art event worth planning a whole day around.",
+      "note": "The fourth Triennial runs 13 December to 11 April at NGV International: close to 100 artists and collectives from 35 countries, more than 80 contributions and 25 world premieres, all free. Jenny Holzer, Wolfgang Tillmans with a new room-sized photographic installation, Zanele Muholi and Ocean Vuong are the headline names, and Melbourne's Louise Paramor has built a participatory oversized chess set. The Atong Atem exhibition already in this feed is in the same building, so it is one trip for both.",
+      "date_published": "2026-04-15T00:00:00Z"
+    },
+    {
+      "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/",
+      "title": "Physical disc production ending in January 2028",
+      "source": "PlayStation",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Sony will stop pressing discs for new PlayStation releases, which changes what owning a PS5 game actually means.",
+      "note": "First-party and unambiguous: from January 2028, new games released on PlayStation consoles get no disc production. Existing disc releases are unaffected, so the back catalogue stays physical, but anything announced after that point is download-only — relevant to anyone who buys and keeps games rather than renting them through Plus. It also explains the CD Projekt comment already in this feed about The Witcher 4 probably not shipping on a PS5 disc; the two are the same story.",
+      "date_published": "2026-07-01T00:00:00Z"
+    },
+    {
+      "url": "https://www.bisecthosting.com/blog/runescape-dragonwilds-luminance-update-release-date-patch-notes-new-content-features",
+      "title": "Dragonwilds Luminance update: window and contents",
+      "source": "BisectHosting",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "What December's free Luminance update adds to Dragonwilds, and why mid-month is the sensible guess for a date.",
+      "note": "Jagex's October roadmap put Luminance in December as the prelude to the 2027 Blood Crystal Saga but named no day; 1.0.1 landed on 14 October and 1.0.2 on 10 November, so the monthly cadence points at mid-December. The contents are confirmed: elven characters and equipment, a playable Lyre, new building pieces, and the Prayer skill. Prayer is the one that changes how a character is built rather than how the base looks — the first genuinely new skill since Agility.",
+      "date_published": "2026-11-30T00:00:00Z"
+    }
+  ]
+}
