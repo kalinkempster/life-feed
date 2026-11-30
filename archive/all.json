@@ -16920,5 +16920,199 @@
       "image": "https://www.35mmc.com/wp-content/uploads/2026/10/Nikon-FM3A-Voigtlander-Ultron-40mm-Floating.jpg",
       "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
     }
+  },
+  {
+    "id": "539aecd8a3ec52c4a21108ecb1c2d02db80c0e16f2a5cd97b361746c4e3ae9f3",
+    "url": "https://www.emdocs.net/subarachnoid-hemorrhage-ed-critical-care-management",
+    "title": "Subarachnoid Haemorrhage: ED Critical Care Management",
+    "summary": "The part after the diagnosis — pressure targets, rebleed prevention, airway and transfer — which is where the registrar earns their keep.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "emDocs",
+      "note": "Most SAH teaching stops at CT-then-LP and hands the patient over. This picks up at the confirmed bleed and works through the decisions that fill the next two hours: blood pressure control before the aneurysm is secured, the seizure and nimodipine questions, and what has to be sorted before the neurosurgical transfer leaves. Directly relevant to the hyperacute headache that walks in at 3am and turns out to be real.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://www.emdocs.net/wp-content/uploads/2021/11/Screen-Shot-2021-11-28-at-9.41.33-PM.png",
+      "icon": "https://www.emdocs.net/wp-content/uploads/2013/12/cropped-iosIcon-32x32.png"
+    }
+  },
+  {
+    "id": "506da68916ec56caa3b04359895c3558b4cbaee2f2dd47c234f4d921a880b46a",
+    "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-44-week-ending-1-november-2026",
+    "title": "Outbreaks under monitoring: week ending 1 November 2026",
+    "summary": "A weekly one-page scan of every outbreak UKHSA is actively watching, which beats chasing a dozen separate WHO notices.",
+    "date_published": "2026-11-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "GOV.UK",
+      "note": "This feed has carried individual WHO Disease Outbreak News items all month; the weekly monitoring digest is the thing that puts them in one place and ranks them by concern. Week 44 has Bundibugyo Ebola in DR Congo still a PHEIC and now the largest recorded BVD outbreak, Kenya's first imported case on 6 October, Uganda's outbreak declared over on 27 August, and a second US H5N1 case on 1 November with dairy-cattle exposure. A source new to this feed, and a better weekly habit than reading each notice as it lands.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "icon": "https://www.gov.uk/assets/frontend/favicon-24f9fbe064118d58937932e73edafd1d50cb60f7bd84f52308382a309bc2d655.ico"
+    }
+  },
+  {
+    "id": "ef3803d21d7a32ad8fbb9f09560131acc649be009160ab693ae77df1d37c7d21",
+    "url": "https://www.statnews.com/2026/04/01/ai-ambient-scribes-modest-time-savings-clinical-documentation",
+    "title": "AI ambient scribes deliver only modest time savings",
+    "summary": "Sixteen minutes of documentation back per eight hours of patient care — the measured number, from 1,800 clinicians rather than a vendor deck.",
+    "date_published": "2026-04-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "STAT",
+      "note": "Australian health services are being sold ambient scribes on hours saved, so the size of the real effect matters. Across five academic centres it came to 16 fewer minutes of documentation and 13 fewer minutes in the record per eight-hour block of patient care: genuine, but a long way from the pitch. Read it next to the VHA evaluation that found scribe-generated notes consistently lower quality than clinician-written ones — useful as a draft, not as a note.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/04/AdobeStock_1829075722-1024x576.jpeg",
+      "icon": "https://www.statnews.com/wp-content/uploads/2023/06/cropped-STAT-Favicon-Round-32x32.png"
+    }
+  },
+  {
+    "id": "e175eb037fa3aed57cd1272ff9d82342ea7f9df4b6b14aea4caea8216180aa54",
+    "url": "https://petapixel.com/2026/05/05/opticolour-expands-into-large-format-as-analog-continues-its-resurgence",
+    "title": "OptiColour Expands Into Large Format",
+    "summary": "A third-party coater committing the Wolfen NC200 emulsion to sheet film, which is not something that happened five years ago.",
+    "date_published": "2026-05-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "photography",
+      "source": "PetaPixel",
+      "note": "Film stock news is one of the few PetaPixel beats worth the click, and this one is a supply-side signal rather than a product launch. OptiColour's film is built on the Wolfen NC200 emulsion, and moving it into large format means a small coater is now confident enough to commit to the slowest-selling formats. Sits alongside the China Lucky slide-film launch already in the feed as evidence the emulsion market is genuinely widening rather than just repackaging Kodak.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "daf91da8db38d0d46c05250da92854e7b774ab97fb96ae80895ffff98f376612",
+    "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+    "title": "Surviving Sepsis Campaign: Sepsis and Septic Shock Guidelines 2026",
+    "summary": "Forty-six of the 129 statements are new, so the sepsis pathway he runs in the ED has moved since 2021.",
+    "date_published": "2026-03-23T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "SCCM",
+      "note": "Screening shifts away from qSOFA alone toward NEWS/NEWS2-style early warning scores, and a conditional recommendation now backs bedside 'code sepsis' huddles. The antibiotic clock is unchanged for probable sepsis and septic shock — within the hour — but possible sepsis without shock gets a time-limited workup and a three-hour window instead, and that distinction is the one that actually changes a triage decision. There is also a new suggestion for active fluid removal after the resuscitation phase, and the corticosteroid evidence grade was downgraded to low.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": null,
+      "icon": "https://www.sccm.org/images/favicon.png"
+    }
+  },
+  {
+    "id": "8f264db7ac147125b59fdbed9f783d5cebcd75b332b7086eba78cf1cfb082c76",
+    "url": "https://daily.bandcamp.com/best-jazz/the-best-jazz-on-bandcamp-november-2026",
+    "title": "The Best Jazz on Bandcamp, November 2026",
+    "summary": "Dave Sumner's monthly sweep, which is where the Oscar Peterson and Milt Jackson end of the shelf finds its next additions.",
+    "date_published": "2026-11-24T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "records",
+      "source": "Bandcamp Daily",
+      "note": "This month leads with Mali Obomsawin's Automatic, the follow-up to Sweet Tooth, and Sylvie Courvoisier's Amalthea. Sumner's remit runs well past straight-ahead — spiritual jazz, broken beat, groove and soul-funk all get a look, which is precisely the overlap with the Strata-East and Mainstream reissues already in the collection. Each month gets its own URL, so it rewards reading now rather than bookmarking.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://f4.bcbits.com/img/0048573681_171.jpg",
+      "icon": "https://s4.bcbits.com/img/favicon/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "68e8baa6463e3d7de745b50c7cae8bd8662d149f5e8bc655796d04da6414ada9",
+    "url": "https://www.analog.cafe/r/bleach-bypass-og1d",
+    "title": "Bleach Bypass: A Guide for Film Photographers",
+    "summary": "A processing choice that gives deeper blacks and washed-out colour, with clear rules about which stocks survive it.",
+    "date_published": "2026-05-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "Analog.cafe",
+      "note": "Skipping the bleach step in C-41 or ECN-2 leaves silver in the emulsion: contrast up, saturation down, grain more obvious. The guide is unusually specific about the limits — it only works on colour negative, black-and-white has no bleach step to skip, and reversal film comes out unusably black. Worth reading before asking a lab for it, because the result swings a long way depending on the stock.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "81c6ab3ac9f7a3320772a5cb5c92876d5c02b9bcb5aeeef0ff50f9c7db78e8c5",
+    "url": "https://tapeop.com/interviews/127/third-pressing",
+    "title": "Third Man Pressing: Inside Jack White's Vinyl Plant",
+    "summary": "What actually happens between the lacquer and the record in the sleeve, described by the people running the machines.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Tape Op",
+      "note": "Pressing and mastering craft is a standing interest here, and this is the clearest walkthrough of the back half of the chain: the lacquer goes out for electroplating, a thin metal layer is peeled off to make the stampers, then a vinyl puck comes through the extruder and gets pressed between them. The test-pressing step is the detail worth keeping — reject one and the project slips three to six months, which explains a great deal about release-date slippage. Tape Op's Tommy Brenneck interview has already earned its place in this feed.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://images.tapeop.com/1def8373-5496-48c1-b7c2-5b2179c33ad3?w=1200&f=webp&q=82&fit=inside",
+      "icon": null
+    }
+  },
+  {
+    "id": "2bc53d7b863361b76e82653789efc4c3640ad96a121e7333f451bcd184c49555",
+    "url": "https://rebelem.com/queen-of-hearts-returns-ai-vs-physicians-stemi-equivalent-stemi-mimic-ecgs",
+    "title": "Queen of Hearts Returns: AI vs Physicians on Hard ECGs",
+    "summary": "The OMI model is now being tested against emergency physicians and cardiologists on exactly the ECGs that catch people out.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "REBEL EM",
+      "note": "Dr Smith's ECG blog is already a regular in this feed, and this is the same OMI-versus-STEMI argument approached from the other side: a machine-learning model reading STEMI-equivalents and STEMI-mimics alongside clinicians. REBEL EM keeps the caveat visible — the ECGs were hand-picked rather than randomly sampled, so the margin over physicians flatters the model. Worth reading before anyone wheels an AI-equipped phone into his resus bay.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://rebelem.com/wp-content/uploads/2026/03/queen-of-hearts-ai-vs-physicians-stemi-equivalent-stemi-mimic-ecgs-rebel-em.jpg",
+      "icon": "https://i0.wp.com/rebelem.com/wp-content/uploads/2018/10/cropped-Screen-Shot-2018-10-25-at-12.48.15-AM.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "2d5cb6d748f2a462e861a77c6a1a92cf6724f4495900aa14cc1f6fe7f3fe97df",
+    "url": "https://www.bisecthosting.com/blog/runescape-dragonwilds-luminance-update-release-date-patch-notes-new-content-features",
+    "title": "Dragonwilds Luminance update: window and contents",
+    "summary": "What December's free Luminance update adds to Dragonwilds, and why mid-month is the sensible guess for a date.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "BisectHosting",
+      "note": "Jagex's October roadmap put Luminance in December as the prelude to the 2027 Blood Crystal Saga but named no day; 1.0.1 landed on 14 October and 1.0.2 on 10 November, so the monthly cadence points at mid-December. The contents are confirmed: elven characters and equipment, a playable Lyre, new building pieces, and the Prayer skill. Prayer is the one that changes how a character is built rather than how the base looks — the first genuinely new skill since Agility.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://www.bisecthosting.com/static/img/game_server_hosting_banner.webp",
+      "icon": "https://www.bisecthosting.com/static/favicon/favicon.ico"
+    }
+  },
+  {
+    "id": "46be899840e23ddad636c5f203449ac2d1c8e628567f334fb3a42014fd07f8e0",
+    "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles",
+    "title": "Physical disc production ending in January 2028",
+    "summary": "Sony will stop pressing discs for new PlayStation releases, which changes what owning a PS5 game actually means.",
+    "date_published": "2026-07-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "PlayStation",
+      "note": "First-party and unambiguous: from January 2028, new games released on PlayStation consoles get no disc production. Existing disc releases are unaffected, so the back catalogue stays physical, but anything announced after that point is download-only — relevant to anyone who buys and keeps games rather than renting them through Plus. It also explains the CD Projekt comment already in this feed about The Witcher 4 probably not shipping on a PS5 disc; the two are the same story.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://blog.playstation.com/tachyon/2026/07/70bb22030b29f4234fd812253bf1129b00609c4c.jpg",
+      "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+    }
+  },
+  {
+    "id": "ecdb870b486a2e4301a5de2829570b02ae169a5126720570c470ef807fee4f4a",
+    "url": "https://www.broadsheet.com.au/melbourne/art-and-design/article/ngv-triennial-2026-announcement",
+    "title": "The NGV Triennial Is Back – Here Are the Names to Know",
+    "summary": "Free, opens 13 December, and the one Melbourne art event worth planning a whole day around.",
+    "date_published": "2026-04-15T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "The fourth Triennial runs 13 December to 11 April at NGV International: close to 100 artists and collectives from 35 countries, more than 80 contributions and 25 world premieres, all free. Jenny Holzer, Wolfgang Tillmans with a new room-sized photographic installation, Zanele Muholi and Ocean Vuong are the headline names, and Melbourne's Louise Paramor has built a participatory oversized chess set. The Atong Atem exhibition already in this feed is in the same building, so it is one trip for both.",
+      "published_at": "2026-11-30T15:26:17.795Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/04/15/EXHI074709-11a814a02b.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
   }
 ]
