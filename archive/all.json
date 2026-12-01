@@ -17114,5 +17114,186 @@
       "image": "https://cdn.broadsheet.com.au/images/2026/04/15/EXHI074709-11a814a02b.webp",
       "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
     }
+  },
+  {
+    "id": "6b58611cf3872c667b864cdb24c9fe4e72b19dfa2c2e9455006ffdfad143f1a9",
+    "url": "https://www.analogplanet.com/content/rhinos-high-fidelity-series-180gm-1lp-edition-leads-us-new-appreciation-devos-already",
+    "title": "Rhino's 180g Reissue of Devo's New Traditionalists",
+    "summary": "Kevin Gray cutting lacquers from the original analog masters, and a reviewer working out how much of the improvement is the cut and how much is the record.",
+    "date_published": "2026-11-20T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Analog Planet",
+      "note": "Rhino High Fidelity is the series doing the same job on catalogue rock that Analogue Productions did on the Buena Vista Social Club 45rpm set, and the craft argument is identical: original tape, one cutter, no committee. Smotroff is good on the tell-tales — plastic-lined inners, whether the final mixes ever went to two-track analog at all — which is the part that transfers to any reissue you are deciding whether to buy. Devo is not on the shelf, but the reasoning is the shelf's.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "21be11a968bd2ccd835b7c750ec7fa424df779384ccfc19ed55f622dc3ae6020",
+    "url": "https://www.croakey.org/hospital-in-the-home-some-important-questions-about-governance-and-accountability",
+    "title": "Hospital in the Home: Questions of Governance and Accountability",
+    "summary": "A $259 million plan to send patients home from the ED with monitoring kit, and the awkward questions about who carries the risk once they leave.",
+    "date_published": "2026-11-25T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Croakey",
+      "note": "NSW is proposing to free up to 700 beds by discharging ED-assessed patients to a command centre rather than a ward, which is the access-block problem attacked from the far end of the corridor. Victoria has just elected a Coalition government whose own answer was a $99 million patient transit lounge fund, so the two states are now running different experiments on the same bottleneck. Keating's question is the one that matters at handover: when the patient is at home on the monitor, whose name is against them.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+    "title": "Coding Is Solved — Now What Do We Do?",
+    "summary": "A year's worth of coding-agent change compressed into one conversation by the person who has been writing it down daily throughout.",
+    "date_published": "2026-11-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Simon Willison",
+      "note": "Willison recorded this as a deliberate follow-up to a conversation from April, which makes it a before-and-after rather than another round of speculation. His three-inflection-points piece from five days earlier is already in the feed; this is the same argument made loose and in dialogue, and it is the better one to listen to rather than read. Worth it for where he thinks the work goes once writing the code stops being the hard part.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+      "icon": "https://simonwillison.net/favicon.ico"
+    }
+  },
+  {
+    "id": "7d123fa7992c443e4f1e6659dcb13cd098be72bc05908fd6b835d4ded7cf92ef",
+    "url": "https://petapixel.com/2026/11/30/make-your-voice-heard-in-the-first-ever-global-film-photography-survey",
+    "title": "The First Global Film Photography Survey Opens",
+    "summary": "Five to ten minutes of anonymous answers that will become the first real count of who is shooting film outside Japan.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "photography",
+      "source": "PetaPixel",
+      "note": "FilmFocus has run this in Japan for two years and this is the first edition with an English version, which means the 2026 dataset is the one that finally includes Australian shooters — or does not, depending on who fills it in. Kodak and Naniwa are backing it, so the numbers will be read by the people deciding what gets coated next. Open until 31 December, and anyone who put a roll through a camera this year counts.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "dcd82b085c6e20bf1f8b3799d1b45003a0b30336a111b54c8bff42536a02419e",
+    "url": "https://www.analog.cafe/r/film-photography-news-november-2026-recap-895l",
+    "title": "Film Photography News — November 2026 Recap",
+    "summary": "A month of film-industry news in one pass: a new half-frame from Lomography, Kodak's odd slide-shaped blind box, and the autofocus compact that still has not shipped.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "photography",
+      "source": "Analog.cafe",
+      "note": "The Lomo72 is the news here — another new half-frame body arriving while the Analog aF-1 is now more than a year late with no release word, which says something about who can actually manufacture. The world's-smallest-camera record is the Pocket Obscura already in the feed, so this is the wider frame around it. Analog.cafe's monthly recaps have been the most reliable way to track stock and emulsion news without reading six sites.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "71075887f2fd2dfd58d3d74ad172f75aead6636aaceffd4a9a8611d4eff4a0bc",
+    "url": "https://www.heddels.com/2026/11/mutimer-takes-the-last-exit-to-heaven",
+    "title": "Mutimer Takes the Last Exit to Heaven",
+    "summary": "Mutimer's rally-racing collection, with the denim mechanics jacket and jacquard rug scarf worth looking at before the sizes go.",
+    "date_published": "2026-11-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "fashion",
+      "source": "Heddels",
+      "note": "A Melbourne label getting a straight write-up on Heddels is still unusual, and the construction detail is the reason to read it there rather than on the brand's own page — croc-embossed lambskin on the gloves, slub cotton on the cropped tees. The golden-era rally brief puts it closer to the Woolrich and Pendleton end of the reference pile than to the Canary on the Frontier drop that preceded it. The Smith Street store is the place to handle the mechanics jacket before committing.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "2aeef050182c33396949203b8fc492274aebea0f660635838213e5d1c21f4117",
+    "url": "https://www.broadsheet.com.au/melbourne/city-file/article/melbourne-jazz-icon-brunswick-warehouse-bennetts-lane",
+    "title": "A Melbourne Jazz Icon Is Reborn in a Brunswick Warehouse",
+    "summary": "Bennetts Lane is back after a decade gone, now a 300-seat room on Leslie Street rather than a CBD laneway.",
+    "date_published": "2026-11-10T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Michael Tortoni bought the warehouse next to his own Jazz Lab and designed the interiors himself — multi-level, tiered bleachers, balcony, padded nooks — which is a very different proposition from the old Bennetts Lane rooms. 27 Leslie Street puts it a short ride from Gertrude Street, so a Northside Records dig and a set in the same evening now works. For a shelf with Night Train, Stan Getz and the Milt Jackson–Ray Charles sessions on it, this is the city's best room reopening.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/10/The%20Jazz%20Lab_KZafiridis_%2027-574a2bc0fd.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "78ccd0328d2b660b29878c8f0f28bb6efbb850024d58f7537ddc24400044d5d1",
+    "url": "https://rebelem.com/bicaricu2",
+    "title": "BICARICU-2: Bicarbonate in Septic Shock With Severe Acidosis",
+    "summary": "The trial that finally answers whether the bicarb you reach for in a crashing acidotic septic patient does anything beyond moving the pH.",
+    "date_published": "2026-11-09T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "REBEL EM",
+      "note": "Bicarbonate improved the number on the gas and left mortality untouched, which is the same shape of answer SODA-BIC and BIHCA gave for ICU acidosis and in-hospital arrest. Those two are already in the feed, so this closes the loop on the third place a registrar actually reaches for an amp of bicarb. BICARICU-1 had hinted at benefit in the severe-acidosis-plus-AKI subgroup, and this is the trial that went looking for it.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://i0.wp.com/rebelem.com/wp-content/uploads/2026/10/BICAR-ICU-Cover-scaled.jpg?fit=2560%2C1440&ssl=1",
+      "icon": "https://i0.wp.com/rebelem.com/wp-content/uploads/2018/10/cropped-Screen-Shot-2018-10-25-at-12.48.15-AM.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "fc86d059f997acb05c67faec304b74696c1bfdf9159965320e38617737f4b38e",
+    "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+    "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details",
+    "summary": "The second GTA 6 patch is almost entirely about unsticking story progression, which is worth knowing before you blame your own save.",
+    "date_published": "2026-11-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Push Square",
+      "note": "117 entries, 1.178GB, and the bulk of it is progression blockers across every chapter — the duplicate Catering Truck mission, the character-switch lock after Missing Tourists in Chapter 3, the missing map blip on \"It's a Date\". Rollout is staged in thirds over six hours, so it may not have reached you yet. Still no performance mode: 30fps on PS5 and PS5 Pro alike, unchanged from the launch patch already in the feed.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://images.pushsquare.com/26f9baba348e8/1280x720.jpg",
+      "icon": "https://static.pushsquare.com/favicon.ico"
+    }
+  },
+  {
+    "id": "3d6fc04887587e9117eb4225f47bac169a1f4b0892632a0857e147d5aac30a90",
+    "url": "https://dontforgetthebubbles.com/world-amr-awareness-week",
+    "title": "AMR Week: Penicillin Allergy De-Labelling in the ED",
+    "summary": "Making the case that the penicillin allergy label on half your patients can be safely challenged in the department rather than deferred to a clinic nobody gets to.",
+    "date_published": "2026-11-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "DFTB",
+      "note": "De-labelling is one of the few antimicrobial-stewardship levers that lives entirely inside the ED, and this argues it can be trialled there safely rather than punted to immunology. The same post carries the non-inferiority finding for lower-dose oral amoxicillin over three days in outpatient pneumonia, which is the discharge prescription rather than the admission. Paediatric framing, but the allergy label and the amoxicillin dose travel across to adults.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2026/11/WAAW-HEADER-1.png?fit=560%2C315&ssl=1",
+      "icon": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2021/09/cropped-cropped-DFTB-Dont-Forget-the-Bubbles-sq-512-2.jpeg?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "341033787124060117f355e9ee1878734f56e87f7e05c38605e24ec9626f1953",
+    "url": "https://www.worldtattooevents.com/tattoo-magazine/interviews/celia-dunne-the-lady-crafting-freehand-black-metal-blackwork",
+    "title": "Celia Dunne: Freehand Black Metal Blackwork",
+    "summary": "An Australian blackwork artist on drawing freehand straight onto the body, and why Melbourne became the city for this kind of work.",
+    "date_published": "2025-07-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "other",
+      "source": "WorldTattooEvents",
+      "note": "Dunne works without stencils, building ornamental armour-like pieces that follow the limb rather than sitting on it — which is the whole argument for freehand and the reason the results do not look like anyone else's. She is direct about Melbourne being the place for heavy blackwork and black-and-grey, which is a useful read on a scene that is easier to find through studio marketing than through anyone talking about the craft. Not a source we have used before, and a better one than the city listicles.",
+      "published_at": "2026-12-01T15:25:01.951Z",
+      "image": "https://media.worldtattooevents.com/interviews/2026/10/world-tattoo-events-tattoo-magazine-17-75339158-9d17-4d07-8423-44ac5b858f94.jpg",
+      "icon": "https://www.worldtattooevents.com/favicon.ico"
+    }
   }
 ]
