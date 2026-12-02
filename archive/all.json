@@ -17295,5 +17295,218 @@
       "image": "https://media.worldtattooevents.com/interviews/2026/10/world-tattoo-events-tattoo-magazine-17-75339158-9d17-4d07-8423-44ac5b858f94.jpg",
       "icon": "https://www.worldtattooevents.com/favicon.ico"
     }
+  },
+  {
+    "id": "9a76a06b8292a4cdfe9fb81c0b5ac36c1daa6a8f666b946d3ef89b8435ef3d69",
+    "url": "https://litfl.com/activate-or-wait-008",
+    "title": "Activate or Wait 008: Diffuse Subendocardial Ischaemia",
+    "summary": "The widespread-ST-depression-with-aVR-elevation ECG that is almost never an acute occlusion — except when it is hiding one.",
+    "date_published": "2026-11-08T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "LITFL",
+      "note": "The counterpart to case 009 in the same series: here the correct answer is usually to wait, review with cardiology and get a bedside echo rather than activate. The trap is the Aslanger pattern, where the subendocardial ischaemia vector pointing at aVR masks isolated inferior ST elevation in lead III. Knowing both halves of that is what stops the supply-demand ECG becoming either a false activation or a missed inferior OMI.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "e8b9cd46b5cd2fcbfbb7283d3d1583adf18355bc619193b625b24ee354c64c88",
+    "url": "https://litfl.com/activate-or-wait-009",
+    "title": "Activate or Wait 009: Concordant ST Elevation With RBBB",
+    "summary": "An 81-year-old with crushing chest pain and a new RBBB — the pattern most likely to get a cath lab call deferred when it shouldn't be.",
+    "date_published": "2026-11-09T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "LITFL",
+      "note": "LITFL has quietly started a new Top 100 series built entirely around the activate-or-wait decision, with a paramedic patch message and a single 12-lead. This case is the one worth sitting with: the right bundle is fed by LAD perforators, so a new RBBB with left anterior fascicular block is a proximal LAD sign in its own right, and any concordant ST elevation on top of that is OMI until proven otherwise. Straight CCPU-adjacent decision-making for a registrar taking the phone call.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "586405d736ea1a2deac46c6a237e5c457dc1f9bc09b8fe25b53d2c82ace0ab23",
+    "url": "https://www.medicalrepublic.com.au/new-leader-for-victoria-what-does-that-mean-for-health/131430",
+    "title": "New Leader for Victoria: What Does That Mean for Health?",
+    "summary": "A read on what a Wilson government actually plans to do to the system he clocks on to — SurgerySooner, private capacity, and hospital 'efficiencies'.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Medical Republic",
+      "note": "Jess Wilson was sworn in on 30 November and the health portfolio was still unfilled when this ran, which makes the policy signals the only thing to go on. The $1.27 billion SurgerySooner plan buys elective capacity from private providers to halve waiting lists, and 'improving hospital efficiencies' is being flagged as a priority — both of which land on ED access block before they land anywhere else. This feed has followed Croakey's pre-election health coverage; this is the other side of that result.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2026/11/30154236/iStock-1435797723_1.jpg",
+      "icon": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2024/01/05093253/logo_icon_black-105x105.png"
+    }
+  },
+  {
+    "id": "197428c466fb395840f38d148e274acdbd65c89a8bdea9a68df2247809d69761",
+    "url": "https://www.croakey.org/opening-the-door-to-alcohol-policy-reform",
+    "title": "Opening the Door to Alcohol Policy Reform?",
+    "summary": "A federal inquiry's first recommendation is a mandatory alcohol advertising framework, and Cancer Council is pushing hard for the government to take it.",
+    "date_published": "2026-11-26T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Croakey",
+      "note": "Thirty recommendations came out of the House inquiry into alcohol and other drugs, and the lead one would replace the industry's own voluntary code — which has no monitoring and no penalties — with a mandatory regime covering children's exposure, data-driven marketing and sports sponsorship. Alcohol-related presentations are a standing feature of any Friday night in an ED, so the upstream regulation question is not abstract. ACMA has meanwhile asked Free TV to amend its own code rather than intervening.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "56ffeab9e6ee7c61305374dac9d7c305a42b78444ba945cdc2147307ba7c5dbe",
+    "url": "https://petapixel.com/2026/11/27/black-and-white-film-friday-there-are-over-45-emulsions-to-explore",
+    "title": "Black and White Film Friday: Over 45 Emulsions to Explore",
+    "summary": "A stock-take of how much black-and-white film is actually on the shelf right now — 45 in one inventory, plausibly 60 across the market.",
+    "date_published": "2026-11-27T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "PetaPixel",
+      "note": "Most film-availability writing is either doom or hype; this is a count. The useful part is the spread it reveals between the handful of base emulsions actually being coated and the many names they are sold under, which is the thing to know before paying a premium for a rebadged stock. A good counterweight to the Light Lens Lab delays and Kodak rebranding this feed has already tracked through Kosmo Foto.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "4e2b3f9493965a6fc55ee81553b842b745178ee5c113bf9b3df080139d3fd5e7",
+    "url": "https://www.permanentstyle.com/2021/07/the-craft-history-and-beauty-of-navajo-blankets.html",
+    "title": "The Craft, History and Beauty of Navajo Blankets",
+    "summary": "Where the blanket patterns that RRL and the Chimayo jacket keep borrowing actually come from, and how the weaving is done.",
+    "date_published": "2021-07-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "fashion",
+      "source": "Permanent Style",
+      "note": "This feed has run the AVANT pieces on the Chimayo jacket and on RRL's heritage, both of which lean on Navajo and Rio Grande weaving without going near the loom. Simons does the opposite: warp, weft, dye sources and why the hand-woven pieces hang and wear the way they do. Worth reading before the next horse-blanket overshirt turns up in a drop, because it is the difference between a motif and a textile.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "8fa101dc010d982e044c8cfbfdb83d343129f17565fbca4ae14f4adf75d7d11b",
+    "url": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690",
+    "title": "Wilson Readies to Repeal Treaty, Removes Aboriginal Flags",
+    "summary": "Three days into the new government, the Treaty repeal is moving and the flags are already gone from press briefings.",
+    "date_published": "2026-12-02T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "The Victorian health sector spent the campaign arguing that Treaty was a health instrument, not a symbolic one — Croakey ran that case directly before polling day. This is what the other result looks like in practice, and it arrives alongside a new First Nations Victoria department the Premier says will focus on health, education and incarceration gaps. Worth knowing where that sits before it reaches hospital-level policy.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6e2b5cf656290ca1ee1c379ceb2d55b1?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "8ff3c1b91a921ec162d125a7635260a9007b1c3a8f259b4e1b7712efaba72542",
+    "url": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8",
+    "title": "Dragonwilds 1.1 'Luminance' Launches December 8",
+    "summary": "The free Luminance update lands next Monday with Prayer to 99, an elven outpost, and a quest you can start from a fresh save.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "PlayStation Blog",
+      "note": "Jagex has finally dated the update this feed has been tracking since the October roadmap: 8 December, free, with the Timeless Treasures pack alongside it. Prayer caps at 99 with a skill cape and runs on burying bones and scattering ashes, with altar-channelled Saradomin, Guthix and Zamorak effects in combat — not the Old School implementation. The Ceridwen questline is explicitly playable from the start rather than gated behind Kuldra's Saga, which matters if you want the elven building kit without a replay.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://blog.playstation.com/tachyon/2048/12/ab08d92d25b4fce20aaa5767d8137101576a1f92.jpg",
+      "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+    }
+  },
+  {
+    "id": "834903942e7272482b444fb3b9b5c7ee1be09ddcdabc51adfc07d97bb2bcc88a",
+    "url": "https://aquariumdrunkard.com/2026/12/01/teodros-makonnen-the-aquarium-drunkard-interview",
+    "title": "Teodros Makonnen :: The Aquarium Drunkard Interview",
+    "summary": "An interview with the Ethiopian organist behind a Muzikawi reissue that sits squarely in the groove between Ethio-jazz and the Daptone shelf.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Aquarium Drunkard",
+      "note": "Muzikawi has been reissuing 'Teodros Makonnen With His Organ', and this is the artist talking about the records rather than a label announcement about them. The organ-led, horn-adjacent feel is the same seam the collection already runs through Menahan Street Band, Milt Jackson and the Oscar Peterson Trio, and it is a cleaner way into Ethiopian listening than the compilation route. Aquarium Drunkard interviews tend to be the long kind worth reading before buying.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/teodros.jpg",
+      "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+    }
+  },
+  {
+    "id": "863d8c4943abc1e5f905b6a6f5ded9e577fd74badc24bec35cc00fcdb35331a1",
+    "url": "https://first10em.com/no-benefit-from-whole-blood-the-swift-trial",
+    "title": "No Benefit From Whole Blood — the SWiFT Trial",
+    "summary": "The first randomised trial of prehospital whole blood in trauma came back flat, and Morgenstern explains why the design means less than the headline suggests.",
+    "date_published": "2026-03-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "First10EM",
+      "note": "942 patients across ten UK air ambulance services, randomised to two units of whole blood or two units each of red cells and plasma, published in NEJM. Morgenstern's point is the one to carry into a trauma call: only the first two units differed, everything after was identical, so this is a trial of early whole blood rather than of a whole-blood strategy. Useful ammunition when the question of what hangs on the rapid infuser comes up at handover.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://first10em.com/wp-content/uploads/2026/03/The-SWiFT-trial-no-value-from-whole-blood.jpg",
+      "icon": "https://first10em.com/wp-content/uploads/2018/12/cropped-First10EM-Square-Logo-2019.png"
+    }
+  },
+  {
+    "id": "651cb0dce78fb3fdc86b6dd4edf3060fa3a6089a3083b011089035ea8a12637b",
+    "url": "https://www.35mmc.com/28/11/2026/10-half-frames-around-and-out-of-town",
+    "title": "10 Half Frames Around and Out of Town",
+    "summary": "Derek Ulrich shoots a cheap half-frame Ektar H35 on Portra 400 and gets more out of it than the camera has any right to give.",
+    "date_published": "2026-11-28T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Half-frame is the most practical answer to film prices going the way they have — 72 exposures on a 36 roll — and this is the work-led version of that argument rather than the gear-led one. It pairs with the half-framing tutorial 35mmc ran earlier in the month, part one of which is already in the archive here. Portra 400 in a plastic fixed-focus body is also a fair test of how much the stock is doing versus the camera.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/07/4.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "ddf2dac037cd35a4cfb0ba9065c0e720f5955f5c784442079e3e2f8488e284f1",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/chepa-northcote",
+    "title": "Chepa Brings Mexico City's Loncherias to Northcote",
+    "summary": "Memelas, atole and weekend chilaquiles in the old Dan's Deli space on High Street — a day-time Mexican kitchen rather than another taqueria.",
+    "date_published": "2026-11-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Jon Young Flores is running 382 High Street as a loncheria, which means masa, atole lattes and arroz con leche rather than the margarita-and-taco format Melbourne defaults to. It opens from 7am, so it is one of the few genuinely useful post-night-shift breakfasts on the Northcote stretch. Worth having on the list alongside Bar Mexico in Preston if you are comparing the northside's Mexican cooking properly.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/02/Chepa%20-%20Casey%20Horsfield_33%20of%2036-8e52daa888.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "0dbddee86b6466860df45597d017ac5d813c9066ef7a5d6a6d39c39718ac49c8",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/lost-edge-pizza-opens-brunswick",
+    "title": "Inside Lost Edge Pizza, Brunswick's New 90s Pizzeria",
+    "summary": "48-hour dough, Detroit squares and 15-inch New York pies at the bottom of Sydney Road, open Wednesday to Sunday evenings.",
+    "date_published": "2026-11-24T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Olivia Hirata and Kadir Taylan have taken 59 Sydney Road and done the unfashionable thing of running both styles properly — crisp-edged Detroit pan squares and foldable 15-inch rounds — off a 48-hour ferment. It is a walk from the Brunswick end of the line and the 4.30pm to 9.30pm window suits a post-shift arrival. Sits neatly against Patris and the Bennetts Lane warehouse as the Sydney Road strip keeps filling in.",
+      "published_at": "2026-12-02T15:26:13.676Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/24/lost-edge-pizza-michael-gardenia-01of34-0b872ae4d8.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
   }
 ]
