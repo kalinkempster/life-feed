@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "url": "https://emcrit.org/emnerd/the-case-of-the-dilute-draught/",
+      "title": "EM Nerd: The Case of the Dilute Draught",
+      "source": "EMCrit",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "FISSH nudges the balanced-crystalloid question in sepsis closer to null without actually settling it, and the posterior numbers are worth seeing.",
+      "note": "The pooled sepsis estimate out of BEST-Living sat at an odds ratio near 0.94, roughly a 1.8% absolute reduction; folding FISSH in moves it to 0.95 with a credible interval that now crosses one. The post puts about a 90% probability on balanced fluids helping at all and only 66% on the effect being large enough to clear the ROPE. That framing is what you actually need when someone asks overnight whether Plasma-Lyte over saline is worth arguing about.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://litfl.com/activate-or-wait-010/",
+      "title": "Activate or Wait - 010",
+      "source": "LITFL",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "A 38-year-old with left arm pain, breathlessness and dizziness, a soft-ish pressure, and five minutes to decide before the window closes.",
+      "note": "Next in the series after 008 and 009, and the setup is deliberately awkward: BP 105/60, a presentation that is not textbook ACS, and a tertiary centre five minutes out. The whole series is built around the one question a registrar genuinely owns overnight, which is whether to call the lab now or wait for the next tracing. Better worked through cold than at the bedside.",
+      "date_published": "2026-01-08"
+    },
+    {
+      "url": "https://litfl.com/activate-or-wait-011/",
+      "title": "Activate or Wait - 011",
+      "source": "LITFL",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Chest pain radiating to the left scapula where the right answer is not to activate at all, which makes it the most instructive case in the run.",
+      "note": "The finding is a dissection flap with severe aortic regurgitation and clean coronaries, so this is the case in the series where pulling the trigger on the cath lab is the wrong move. Posterior radiation to the scapula is the detail carrying the diagnosis. It sits right on top of the CCPU aortic and cardiac views, because the bedside study is what rescues this patient rather than the tracing.",
+      "date_published": "2026-01-08"
+    },
+    {
+      "url": "https://brunswickvoice.com.au/greens-savour-clean-sweep-in-brunswick-and-pascoe-vale/",
+      "title": "Greens Savour Clean Sweep in Brunswick and Pascoe Vale",
+      "source": "Brunswick Voice",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Adam Pulford takes Brunswick for the Greens after Tim Read's death, and Labor's primary vote falls away across both local seats.",
+      "note": "Pulford is the former Merri-bek mayor, so the seat stays Green but changes hands for the first time in eight years. The other figure in the piece is the Victorian Socialists' vote, which is the local detail the city dailies largely passed over. Brunswick Voice is not on the source list and covers the suburb at street level in a way The Age does not, which makes it worth keeping.",
+      "date_published": "2026-11-29"
+    },
+    {
+      "url": "https://brunswickvoice.com.au/inquest-to-examine-police-actions-prior-to-death-of-brunswick-man/",
+      "title": "Inquest to Examine Police Actions Before Brunswick Death",
+      "source": "Brunswick Voice",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A coronial inquest will test whether excessive force contributed to a death four days after an arrest on Sydney Road.",
+      "note": "Kristian Stock died at Royal Melbourne four days after being detained, and the inquest will examine the use of force beforehand. A death in custody reaches an ED as a resuscitation with a police escort attached and a documentation burden that gets read back years later in exactly this forum, which is why the coronial process is worth following rather than skimming. The arrest site is a short walk from the Brunswick end of the line.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
+      "title": "AI Tool Flags Antibiotic Resistance From a Routine Test",
+      "source": "Medical Xpress",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A National Taiwan University model reads resistance risk off an ordinary hospital test, which is a cheaper signal than waiting on sensitivities.",
+      "note": "Published in npj Digital Medicine, it aims at the gap that actually hurts in an ED: the stretch between drawing cultures and knowing what will work. The authors say plainly that prospective validation has not happened yet, which is the caveat to carry. Read it against the AMR Week penicillin de-labelling piece from a fortnight ago, since both are attempts to make the empirical choice less of a guess.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://aquariumdrunkard.com/2026/12/02/harold-budd-la-bella-vista/",
+      "title": "Harold Budd :: La Bella Vista",
+      "source": "Aquarium Drunkard",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Ambient piano that exists by accident, taped while the player apparently did not know the machine was running.",
+      "note": "The story attached to the 2003 record is that Daniel Lanois had tape rolling while Budd played in a living room, and the opening stretch survives because nobody mentioned it. If the Tycho and This Will Destroy You end of the shelf gets the late-night plays, this is the quieter ancestor of all of it: no synths, no build, a piano in a room. Aquarium Drunkard is reliably good at arguing for a record you would otherwise never pull.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://aquariumdrunkard.com/2026/12/02/transmissions-le-guess-who/",
+      "title": "Transmissions :: Le Guess Who?",
+      "source": "Aquarium Drunkard",
+      "topic": "records",
+      "kind": "timely",
+      "summary": "Justin Gage and Jason Woodbury close the twelfth season from Utrecht, which works as a buy list more than a festival recap.",
+      "note": "Le Guess Who? programmes the material that turns up on In Sheep's Clothing shelves two years later, so the dispatch is forward-looking rather than nostalgic. They also get into Radio Free Aquarium Drunkard, which is about the closest thing going to a well-curated shuffle for a collection that runs from Daptone soul through to Khruangbin. Season finale, so a sensible place to start if the podcast is not already in rotation.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://kosmofoto.com/2026/12/lomography-releases-two-new-black-and-white-films-and-a-half-frame-loaded-with-purple-film/",
+      "title": "Lomography Adds Two New Black-and-White Films",
+      "source": "Kosmo Foto",
+      "topic": "photography",
+      "kind": "timely",
+      "summary": "Two fresh mono stocks plus a half-frame pre-loaded with Purple, which matters because the black-and-white shelf has only been shrinking.",
+      "note": "One of the two can be shot as low as ISO 50, which is genuinely useful on a bright Melbourne summer afternoon where 400 is a nuisance. Emulsion announcements are the film news that changes what you can actually buy, unlike the gear releases that fill out the rest of the photography press. It also pairs with the half-frame shooting that has been running through 35mmc lately, since Lomography loading Purple into one is a cheap way into the format.",
+      "date_published": "2026-12-03"
+    },
+    {
+      "url": "https://rpgamer.com/2026/12/enshrouded-gets-2027-roadmap/",
+      "title": "Enshrouded Gets Its 2027 Roadmap",
+      "source": "RPGamer",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Creative Mode in spring, mounts and a first paid expansion later in the year, with the Xbox launch slotted in between.",
+      "note": "Keen Games has Creative Worlds as a free spring update that drops resource gathering entirely, then mounts plus a paid expansion adding a whole new realm in the back half of 2027. The six-million-player figure is the other number worth noting: up from five million in January, so the October 1.0 did its job. If the Embervale base is still standing, Creative Mode is the update to plan around.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://consolepcgaming.com/enshrouded-v1-0-2-3-addresses-16-player-crashes-and-more/",
+      "title": "Enshrouded v1.0.2.3 Addresses 16-Player Crashes",
+      "source": "ConsolePCGaming",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Today's hotfix kills the crash in full 16-player sessions and backs out the surround-sound fix that had broken stereo setups.",
+      "note": "It lands two days after Patch 2, which let players join Shared Adventures as ordinary save games, added four Scavenger enemy types and a fishing-only weapon set. The reverted audio change is the detail to know: if stereo output went strange after Patch 2, this is the cause and it is now undone. Controller, graphics and backpack-comparison fixes are in the same list.",
+      "date_published": "2026-12-03"
+    },
+    {
+      "url": "https://www.timeout.com/melbourne/news/melbournes-flemington-racecourse-is-scoring-a-huge-open-air-cinema-with-beds-instead-of-seats-this-summer-111226",
+      "title": "Flemington Is Getting an Open-Air Cinema With Beds",
+      "source": "Time Out",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "150 actual beds, a 15-metre 4K screen and noise-cancelling headphones at the racecourse, running from 18 December through to April.",
+      "note": "Mov'in Bed has not been in Melbourne since 2020 and opens at Flemington on 18 December, doors at 6pm Wednesday to Sunday, with food and drinks brought to the bed. Tickets start around $47.50 and dog beds are another ten dollars. It is a tram-and-train job from the northside rather than a walk, but horizontal and under headphones is a reasonable shape for an evening after nights.",
+      "date_published": "2026-11-12"
+    },
+    {
+      "url": "https://dieworkwear.com/2026/11/22/excited-to-wear-this-fall-5/",
+      "title": "Excited to Wear This Fall",
+      "source": "Die, Workwear!",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "Which vintage workwear labels are worth hunting, and why the cut of a reproduction tells you more than the badge on it.",
+      "note": "The pointed bit is the comparison between Bryceland's holding the fuller original line and Buck Mason's slimmer read of the same garment, which is the whole vintage-versus-repro argument compressed into a paragraph. He also names the labels worth searching out, among them Big Mac, Big Mike, Frostproof, Five Brothers and Duxbak, so it reads as a concrete eBay list rather than a mood board. The source notes have Die, Workwear! down as gone quiet; it is plainly publishing again.",
+      "date_published": "2026-11-22"
+    }
+  ]
+}
