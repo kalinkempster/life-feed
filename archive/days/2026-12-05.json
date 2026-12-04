@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-05",
+  "ran_at": "2026-12-04T15:24:24.151Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "9dfe3b70c31f7bd97781892d780092fd2c5d276c55293d493138b38ba1388c29",
+      "url": "https://www.abc.net.au/news/2026-12-04/victorian-government-parliament-cabinet-coalition/107457444",
+      "title": "Stakeholders Split on Jess Wilson's New Portfolios",
+      "summary": "Georgie Crozier now holds Victorian health, and this is the first read on what the new ministry means for the system he works in.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "ABC News",
+        "note": "Crozier was shadow health minister for years, so she arrives with a position already formed rather than a brief to learn. The Coalition went to the election with the $1.27 billion SurgerySooner program to halve elective surgery lists and $850 million for a new West Gippsland hospital — both of which land on ED flow before they land anywhere else. The Medical Republic piece in the feed asked what a new leader meant for health; this is the answer taking shape.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://live-production.wcms.abc-cdn.net.au/c125ae41069de0b132f72c2ae7344826?impolicy=wcms_watermark_news&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "9c5d8a46a2dcd86ca9633f4451559b8520ff582f079695657ba9fd643325117e",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "title": "Arboviral Diseases (Chikungunya, Dengue, Zika) — Global",
+      "summary": "The December global arbovirus picture, which is what the returned-traveller fever in front of him is drawn from.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "WHO",
+        "note": "Chikungunya is the number that moved: 327,086 cases and 98 deaths across 38 countries this year, while dengue sits below its 2024 and 2025 peaks and Zika is quiet. Victorian EDs see this as imported fever from South-East Asia and the Pacific, and knowing which of the three is actually circulating changes which test is worth sending. WHO holds the global risk at moderate and flags El Niño conditions as favourable for vectors.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
+        "icon": "https://www.who.int/favicon.ico"
+      }
+    },
+    {
+      "id": "fc34b7a0da80a60a7c6927c26657556d7ac7375107bcdafcb784c4c30fb080e4",
+      "url": "https://thesgem.com/2026/11/sgem527-water-under-the-bridge-normal-saline-vs-balanced-solution-for-pediatric-septic-shock",
+      "title": "SGEM#527: Saline vs Balanced Fluid in Paediatric Septic Shock",
+      "summary": "A properly powered paediatric trial lands on the one fluid question he already argues about in adults, and the answer is \"no difference\".",
+      "date_published": "2026-11-28T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "The SGEM",
+        "note": "The feed already carries First10EM's appraisal of PROMPT, which found balanced crystalloid no better than saline in adults. This is the paediatric counterpart: no reduction in death, renal replacement therapy or persistent kidney dysfunction. Two trials pointing the same way is the point at which a departmental fluid-of-choice argument stops being worth having, and Milne has Balamuth and Kuppermann on to say where the residual uncertainty actually sits.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": null,
+        "icon": "https://i0.wp.com/thesgem.com/wp-content/uploads/2019/01/cropped-SGEM-Logo.png?fit=32%2C32&"
+      }
+    },
+    {
+      "id": "82ff462297c8ae0c2eef1ece1f2d2ea9ad63c8d3429d204f4d7996d338d0dc7e",
+      "url": "https://aquariumdrunkard.com/2026/12/01/osamu-kitajima-benzaiten",
+      "title": "Osamu Kitajima :: Benzaiten",
+      "summary": "A 1976 Japanese record that runs biwa and koto through rock production, and sits naturally next to the instrumental shelf he already keeps.",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Aquarium Drunkard",
+        "note": "Benzaiten is the missing ancestor to a corner of the collection — Yin Yin, Glass Beams, Khruangbin, Hermanos Gutiérrez — where the groove is carried by instruments rather than a voice. Kitajima recorded it in London with session players and traditional Japanese instrumentation in the same room, which is why it reads as psych rather than as folk revival. Aquarium Drunkard is good on exactly this kind of record: well-pressed, widely reissued, and easy to find.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/03/Benzaiten.jpg",
+        "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+      }
+    },
+    {
+      "id": "3806490c9ab34e13b4d2cd535b3b030da4853db23de8b623fc5038f4ca2f7914",
+      "url": "https://petapixel.com/2026/12/02/photographer-creates-free-directory-of-darkrooms-around-the-world",
+      "title": "A Free Worldwide Directory of Darkrooms Now Exists",
+      "summary": "Someone has mapped the darkrooms still running, which is the one practical question between shooting black and white and printing it.",
+      "date_published": "2026-12-02T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "photography",
+        "source": "PetaPixel",
+        "note": "InMyDarkroom is Francesco Mussida's attempt to log every working darkroom, community space and hire facility, with open submissions. Worth a look for what is listed around Melbourne's inner north — the gap between developing at home, which the feed has covered, and actually making a print is almost entirely a question of access to an enlarger. A directory rather than a process guide, which is the right side of that line.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "06601a650e7b4f9e1e773eb60f05a6042214de589766aa94693ffcee8b983575",
+      "url": "https://www.heddels.com/2026/12/the-history-of-jacquard-weaving-with-iron-resin",
+      "title": "The History of Jacquard Weaving",
+      "summary": "Where the patterned blanket cloth in half his wardrobe actually comes from: a punched-card loom patented in Lyon in 1804.",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Every Pendleton trade blanket, Woolrich camp blanket and RRL blanket-pattern shirt is a jacquard, and this traces the mechanism back through the drawloom — where a child pulled the warp cords by hand — to Jacquard's card chains and Napoleon's backing in 1805. The punched cards are also the direct ancestor of the programmable computer, which is a better fact than most menswear writing produces. Brand-partnered with Iron & Resin, so read the product mentions accordingly.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "8b304669fb502f8f3da208d34efd569b19a5339be9afa69fddcccb8963fa0d85",
+      "url": "https://aquariumdrunkard.com/2026/12/01/yesterdays-sound-madlibs-infinite-world-of-jazz",
+      "title": "Yesterday's Sound :: Madlib's Infinite World of Jazz",
+      "summary": "A map of what Madlib dug out of the jazz bins, which is a listening list for the two shelves he plays most.",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Aquarium Drunkard",
+        "note": "This is the piece that joins the Oscar Peterson Trio and Milt Jackson/Ray Charles end of the collection to the Tribe Called Quest and Kanye end. Madlib's crate work is the clearest route between them, and the writing here treats the source records as records rather than as sample fodder. Night Train and Soul Brothers/Soul Meeting are already two of his most-played, so the originals are not unfamiliar territory.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/ml.jpg",
+        "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+      }
+    },
+    {
+      "id": "6f30f56bda7d8726d13e62745b78a705e5a15959f1726c5453b890a48a55493b",
+      "url": "https://emcrit.org/ibcc/hp",
+      "title": "IBCC: Hypersensitivity Pneumonitis",
+      "summary": "The diagnosis that explains the breathless patient whose CT looks wrong for infection but who keeps getting antibiotics anyway.",
+      "date_published": "2026-10-19T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "EMCrit",
+        "note": "Read this as the companion to the nodular-patterns chapter: it is the condition that most often sits behind a centrilobular nodular pattern in someone with no fever and no leucocytosis. Farkas is blunt that bronchoscopy here is mainly about excluding infection rather than making the diagnosis, which is the practical question when the ICU referral is already in. The exposure history is doing most of the diagnostic work, and it is the part the ED is best placed to take.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://emcrit.org/wp-content/uploads/2022/10/hpnomeclature.jpg",
+        "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+      }
+    },
+    {
+      "id": "cc3eb0c0f018d92204aeb3e3c5dd8bfc160f4d588b684d984a3035ec1c587857",
+      "url": "https://emcrit.org/ibcc/nodule",
+      "title": "IBCC: Thoracic Radiology — Nodular Patterns",
+      "summary": "Farkas reduces nodular chest imaging to two questions, which is roughly the amount of radiology bandwidth a resus shift allows.",
+      "date_published": "2026-11-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "EMCrit",
+        "note": "A new IBCC chapter, and the Internet Book of Critical Care is the highest-weight thing on his medicine list. It sits beside the atelectasis chapter already in the feed, and it is built for the situation where the report says \"nodular opacities\" and you have to decide tonight whether that is infection, malignancy or something that will shrink on steroids. Distribution-first, pattern-second: a framework worth carrying rather than a reference to look up.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://emcrit.org/wp-content/uploads/2023/01/micronodularpattern.jpg",
+        "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+      }
+    },
+    {
+      "id": "eec7d38c1ea342e15c1cdad4f8801aaf0529d0a248a10a7c11aaf450a79c8af2",
+      "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week",
+      "title": "The Witcher 4 Teased for The Game Awards Next Week",
+      "summary": "CDPR has confirmed a Witcher 4 showing at the Game Awards on 10 December, so there is a date to watch rather than a rumour.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "Keighley teased it with a clock video, the Witcher account answered with Ciri, and CDPR effectively confirmed it — most likely a gameplay slice rather than anything dated, given the game is still set for 2028. The feed already has the Sony marketing arrangement and the CDPR insistence that it stays multiplatform and simultaneous across PS5, Xbox and PC, so this is the next beat in that story. Thursday 10 December.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://images.pushsquare.com/a15a25c727fab/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "b623f0ca8b4a04b75e285710660a2dfc712ea6c45c7ec844b207de422edfd18f",
+      "url": "https://www.35mmc.com/04/12/2026/minolta-a-807si-seeing-panoramic-part-iv",
+      "title": "Minolta a-807si — Seeing Panoramic Part IV",
+      "summary": "A Japan-only autofocus SLR used specifically for its panoramic crop, which is a cheap way to change how a frame gets composed.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Part four of a series about shooting panoramic on 35mm, and the useful detail is that the a-807si adds frame lines for the crop instead of masking the viewfinder — so you compose with the full frame visible and the crop in mind. That is the opposite of the half-frame work already in the feed, where the constraint is baked in. The writer is honest that the camera is ugly, cheap on the used market, and very good to hold.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/05/2026-04-22-0017-2-scaled.jpg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "9992e2b455d17b830c8e0546e571d74ce3e54d45f730610ef783c6cd12aedf48",
+      "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/silver-linings-opens-collingwood",
+      "title": "Silver Linings Opens on Smith Street, Collingwood",
+      "summary": "A Smith Street wine bar built around Wharfedale speakers and DJ sets — the listening-bar idea, done locally.",
+      "date_published": "2026-11-20T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Broadsheet",
+        "note": "Seventy kilograms of disco balls overhead and a vintage Wharfedale rig is a specific set of choices: this is a room designed to be listened to, which is the In Sheep's Clothing sensibility landing fifteen minutes from home. Saké alongside natural wine, and industry veterans behind it. The feed covered the coming-soon notice; this is the open one, and it joins Little House and Lumen People on the same stretch of Smith Street.",
+        "published_at": "2026-12-04T15:24:24.151Z",
+        "image": "https://cdn.broadsheet.com.au/images/2026/11/19/Silver%20Linings_Michael%20Gardenia_35%20of%2038-98b9392756.webp",
+        "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+      }
+    }
+  ]
+}
