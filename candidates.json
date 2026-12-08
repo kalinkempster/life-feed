@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "url": "https://www.stemlynsblog.org/traumatic-cardiac-arrest-resuscitative-thoracotomy/",
+      "title": "Ep 298 - Traumatic Cardiac Arrest and Resuscitative Thoracotomy",
+      "source": "St Emlyn's",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "The podcast companion to the TETRiS evaluation, where the argument moves from whether to open a chest to which patient is worth opening it for.",
+      "note": "TETRiS itself came through the feed a fortnight ago as a paper; this is Carley and the team talking through what it means on a shift, which is a different and more useful thing. The whole case rests on patient selection — penetrating mechanism, witnessed arrest, a short down-time — and those are the variables you are actually holding when the trolley arrives. Worth listening to before you next have to decide in forty seconds.",
+      "date_published": "2026-12-04"
+    },
+    {
+      "url": "https://litfl.com/activate-or-wait-001/",
+      "title": "Activate or Wait 001 - Precordial Swirl",
+      "source": "LITFL",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "A 46-year-old with an hour of chest pain whose ECG never meets STEMI criteria and whose proximal LAD is shut.",
+      "note": "The feed has had cases 006 and 008 through 011 from this series, but not the one that opened it, and 001 is the cleanest teaching example of the lot. Precordial swirl — ST elevation in V1-V3 and aVR with reciprocal inferolateral depression and peaked anterior T waves — is highly specific for proximal LAD occlusion and routinely falls short of the millimetre thresholds. It is the pattern that gets a cath lab activated on pattern recognition rather than criteria.",
+      "date_published": "2026-12-02"
+    },
+    {
+      "url": "https://drsmithsecgblog.com/7-steps-to-missing-posterior-occlusion/",
+      "title": "7 Steps to Missing Posterior Occlusion MI, and How to Avoid Them",
+      "source": "Dr Smith's ECG",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Smith inverts the usual format and lists the seven reasoning errors that let a posterior occlusion walk out of the department.",
+      "note": "Written as a catalogue of failure modes rather than a case, which makes it the rare ECG piece you can audit your own practice against. The core of it is the Mirror Test: anterior ST depression is the reciprocal image of posterior elevation, so maximal depression in V2-V4 with new chest pain is posterior OMI until something disproves it, and posterior leads are a bonus rather than a requirement. Pairs directly with the swirl case above — both are occlusions that STEMI criteria are built to miss.",
+      "date_published": "2025-06-25"
+    },
+    {
+      "url": "https://www.who.int/publications/i/item/9789240126893",
+      "title": "Operational Readiness Toolkit for Filovirus Disease Outbreaks",
+      "source": "WHO",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "The 2014 Ebola preparedness checklist finally gets replaced, eleven months into the largest Bundibugyo outbreak on record.",
+      "note": "The feed has carried this outbreak through nine Disease Outbreak News notices; this is the first document that is about what systems do before the next one rather than what is happening in this one. Fifty-seven pages covering Ebola, Sudan, Bundibugyo and Marburg, built for national and subnational health authorities to find their own gaps and rank them. The timing is the story — WHO is writing readiness guidance while Tedros is warning that fighting in eastern DRC may make containment impossible.",
+      "date_published": "2026-12-07"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A Web App for Live Transcription With Cohere Transcribe 2",
+      "source": "Simon Willison",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Cohere's new speech models do not support live transcription, so Willison had Claude invent a pause-detection workaround that does.",
+      "note": "Sits squarely next to the Canberra Health Service AI scribe pilot from yesterday's edition: that was a hospital buying a finished product, this is the plumbing underneath it being improvised in an afternoon. The trick is re-processing a growing audio clip on detected pauses rather than streaming, which is exactly the kind of compromise a scribe vendor makes and never mentions. Useful for calibrating how much of ambient documentation is solved versus stitched together.",
+      "date_published": "2026-12-07"
+    },
+    {
+      "url": "https://trackingangle.com/music/vans-earthy-mystical-masterpiece-gets-a-double-45-release",
+      "title": "Van's Earthy, Mystical Masterpiece Gets a Double 45 Release",
+      "source": "Tracking Angle",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Fremer on the Analogue Productions Moondance 45, including the part where he admits it was cut from a digital file.",
+      "note": "Van Morrison is on the shelf, which makes the mastering question concrete rather than academic. Fremer reckons the 45 has wider frequency response and more dynamic range than his originals, then explains why — it was cut from a 192/24 file instead of the equalised tape — and discloses that he gave the producer feedback during production and that readers should weigh the review accordingly. The comments underneath are split on whether it is too polished, which is the most honest part of the page.",
+      "date_published": "2026-01-31"
+    },
+    {
+      "url": "https://www.japancamerahunter.com/2026/03/camera-geekery-father-son-camera-action/",
+      "title": "Camera Geekery: Father, Son, Camera, Action",
+      "source": "JCH",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "A Contax IIIa broken in childhood and a Pentax ME inherited later, written about as objects with a history rather than specifications.",
+      "note": "Japan Camera Hunter has been in the source list for months and the feed has only ever taken one thing from it, which is a gap worth closing. Henry Case's piece is the kind of camera writing the brief actually asks for — about using and keeping the thing, not reviewing it — and it ends honestly, with both cameras now shelf queens and only the Contax still able to put a frame through. Neither body is exotic, which is rather the point.",
+      "date_published": "2026-03-13"
+    },
+    {
+      "url": "https://www.putthison.com/banana-republic-when-it-was-banana-republic-an/",
+      "title": "Banana Republic When It Was Banana Republic",
+      "source": "Put This On",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "The pre-Gap catalogue years, when the company was two journalists selling reconstructed military surplus by mail order.",
+      "note": "Vintage Banana Republic is named in the brief as a reference point, and this is the piece that explains why the pre-1988 label means something and the current one does not. The arc is short: founded 1978 on surplus, bought by Gap five years later, the Zieglers gone by 1988 and the safari catalogue with them. Useful background for reading a Star-and-Bananas tag correctly when one turns up on a rack.",
+      "date_published": "2013-06-13"
+    },
+    {
+      "url": "https://fashionjournal.com.au/fashion/front-office-workwear/",
+      "title": "Front Office: A Melbourne Label's Take on Workwear",
+      "source": "Fashion Journal",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "Ken Sakata came to menswear out of healthcare, and built a Melbourne label on 80s and 90s office clothing.",
+      "note": "A Melbourne label whose founder left healthcare to make clothes is about as close to the centre of two of his interests as a single article gets. The construction detail is the real draw — Japanese fabrics and recovered European garment-industry material, cut into tailored pieces that take from workwear and corpcore rather than runway. The shop is at 63 Smith Street in Fitzroy, which is a short ride from home.",
+      "date_published": "2024-12-01"
+    },
+    {
+      "url": "https://www.pushsquare.com/news/2026/11/playstation-has-no-goty-nominee-at-the-game-awards-for-first-time-in-12-years",
+      "title": "PlayStation Has No GOTY Nominee at The Game Awards",
+      "source": "Push Square",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Sony's eleven-year run of Game of the Year nominations ends two days before Thursday's ceremony.",
+      "note": "The feed has had the Witcher 4 teaser and the GTA 6 patch notes, but not the structural story underneath this year's awards. Sony has no first-party title among the six nominees — GTA 6, Resident Evil Requiem, Ocarina of Time, Control Resonant, Phantom Blade Zero and 007 First Light — breaking a streak that started with Bloodborne in 2015. Four of their six 2026 releases picked up nominations elsewhere, so this is a slate problem rather than a quality one.",
+      "date_published": "2026-11-17"
+    }
+  ]
+}
