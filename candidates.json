@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "url": "https://www.stemlynsblog.org/basics-2026-at-st-emlyns-part-1-clinical-practice-and-prehospital-care/",
+      "title": "BASICS 2026: Clinical Practice and Prehospital Care",
+      "source": "St Emlyn's",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "The updated Faculty of Pre-Hospital Care consensus on prehospital ultrasound, read plainly, alongside crush injury and CPR-induced consciousness.",
+      "note": "Toby Edmunds presented the FPHC's revised consensus statement on prehospital ultrasound — the document that sits closest to his CCPU material without being written for a resus room. The rest is the conference distilled by people who then have to use it: vehicle extrication, penetrating trauma, major incident command, point-of-care blood testing, crush injury. Charley's finding that senior clinical leadership on scene correlates with shorter scene times is the sort of thing that changes how a job gets run, not just how it gets written up.",
+      "date_published": "2026-12-07"
+    },
+    {
+      "url": "https://litannenbaum.substack.com/p/failure-to-capture",
+      "title": "Shockingly Unhelpful — A Pacemaker That Will Not Capture",
+      "source": "Tannenbaum ECG",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "A pacemaker firing without producing a beat, worked through as a conversation at the bedside rather than a quiz.",
+      "note": "The case lands on intermittent capture with occasional escape beats — the fault that looks like nothing until you notice the spikes outrunning the QRS. The portable teaching point is a history question: when was it implanted, because loss of capture months to years after the fact opens a different differential from an early one. This is a source not on the list, and the series is good enough to follow; emDocs has already reposted one of its cases.",
+      "date_published": "2026-12-09"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "title": "Joint Statement From OpenAI and Anthropic",
+      "source": "Simon Willison",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Two labs independently found weaknesses in the cryptography the internet runs on while testing unreleased models — the clearest checkable capability result yet.",
+      "note": "Both companies say the discoveries came out of testing models that have not shipped, and the statement is careful about scope: NIST's post-quantum standards are unaffected and there is no immediate threat to the public. What makes it worth the five minutes is that this is a domain where being right is verifiable, unlike most capability claims. Anthropic amended its usage policy three days later to bar using Claude to develop new methods of breaking widely used cryptography, which tells you how seriously they took it.",
+      "date_published": "2026-12-05"
+    },
+    {
+      "url": "https://www.croakey.org/how-to-address-the-public-health-crisis-of-poor-quality-housing/",
+      "title": "How to Address the Public Health Crisis of Poor Quality Housing",
+      "source": "Croakey",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Housing treated as a population health lever rather than a supply-and-affordability problem, via a new policy handbook.",
+      "note": "The argument is that poor-quality housing is one of Australia's most important and least used opportunities to shift population health — framed as a health problem with a housing cause, not the reverse. He meets the downstream end of this every winter and every heatwave: the respiratory presentations, the heat stress, the patients who cannot safely be discharged to the place they came from. This is the systems-side reading of something that arrives in an ED one person at a time.",
+      "date_published": "2026-11-26"
+    },
+    {
+      "url": "https://www.analog.cafe/r/why-did-i-photograph-the-crow-l8er",
+      "title": "Why Did I Photograph the Crow? On Reading Photographs",
+      "source": "Analog.cafe",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "An argument that photographs deserve the slow re-reading we give poems, built out from one reflexive frame.",
+      "note": "Sivan Swisa opens Analog.Cafe's community essay takeover with a street photograph made in Jerusalem — a crow on power lines, shot almost without deciding — and then asks why the crow and not the people or the train in the same scene. A classmate read it as loneliness; the title Wires of Solitude only made sense in hindsight. A useful counterweight to the emulsion-and-technique end of film writing, which is most of what this feed finds: this one is about what you do with a frame after it exists.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/cobb-lane-kensington-opens",
+      "title": "Melbourne Bakery Cobb Lane Lands in Kensington",
+      "source": "Broadsheet",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "Cobb Lane's fifth and largest site, built to be sat in rather than queued through.",
+      "note": "2/50 Elizabeth Street — the biggest of the lot, after Yarraville in 2013, then Richmond, South Melbourne, and the Bennetts Lane CBD shop that opened in March, and the first designed for lingering rather than a counter and a paper bag. Inner-west rather than his usual northside run, but the 36-hour fermented sourdough is the reason people cross town for this one. Co-founder Matt Forbes lived in Kensington when he first arrived in Australia, which is as good a reason as any to pick a street.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/working-titles-the-bikeriders/",
+      "title": "Working Titles — The Bikeriders",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "The vintage leather and Type I denim of The Bikeriders, traced back to the photographs the film was built from.",
+      "note": "The film is loosely built on Danny Lyon's pictures of the Chicago Outlaws, which he shot from 1963 before joining the club as a member in 1965 — so the costume department was copying a documentary photography book, which puts this piece on the seam between two of his interests. Heddels works through the D-pocket Perfecto, the club-colours Type I jacket and the engineer boots. The distressing is the useful part: overdyed jeans, airbrushed dirt, sanded cloth, denim tumbled with rocks to fake twenty years.",
+      "date_published": "2026-12-08"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/sethu-sees-your-five-pocket-jeans-raises-the-stakes-with-eight-pockets-yarn-dyed-khadi/",
+      "title": "Sethu's 8-Pocket Utility Jean in Yarn-Dyed Khadi",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "timely",
+      "summary": "A jean where the cloth, not the cut, accounts for the price — hand-spun, hand-woven khadi at $315.",
+      "note": "Khadi is spun by hand on a charkha, so the yarn comes out unevenly thick and the finished cloth has a texture mill denim cannot imitate; Heddels' own 2017 piece on the fabric's history is the background reading. Sethu runs it in medium indigo and charcoal, and the eight pockets are a workwear argument rather than a styling one. Same provenance-first logic as the Mutimer and Woolrich end of his shelf, arriving from a completely different textile tradition.",
+      "date_published": "2026-12-04"
+    },
+    {
+      "url": "https://aquariumdrunkard.com/2026/12/03/warehouse-songs-and-stories-at-40-a-premature-end-to-an-era-of-possibilities/",
+      "title": "Warehouse: Songs and Stories at 40",
+      "source": "Aquarium Drunkard",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "The Hüsker Dü double album that got buried between Zen Arcade and the band's collapse, reconsidered without the anniversary flattery.",
+      "note": "Aquarium Drunkard's case is that the 1987 record was never an unqualified triumph and arrived as the band was already coming apart — more interesting than a victory lap, and more honest about why it stayed overshadowed. Pairs with the Frank Black interview the feed carried recently: the same early-eighties American underground that everything on his alternative shelf descends from. Bob Mould is touring Europe solo-electric in spring 2027 with these songs in the set, so it is not purely retrospective.",
+      "date_published": "2026-12-03"
+    },
+    {
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026",
+      "title": "The Best Albums of 2026",
+      "source": "Bandcamp Daily",
+      "topic": "records",
+      "kind": "timely",
+      "summary": "The one year-end list where every pick is a click from the artist and usually a pressing.",
+      "note": "Most best-of lists are a reading exercise; this one is a shopping list, which is the difference that matters for a collection that grows by 297 records and counting. The soul, funk and jazz entries are where the Daptone, Big Crown and Colemine adjacencies surface months before a reissue roundup notices them. Dawuna's neo-soul-leaning Love's Arp is among this year's picks.",
+      "date_published": "2026-12-07"
+    },
+    {
+      "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+      "title": "PlayStation Wrap-Up 2026 Available Starting This Week",
+      "source": "PlayStation Blog",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "His 2026 playtime, games and trophies in one place, and the link closes on 8 January.",
+      "note": "Sony's annual recap rolls out regionally from 9 December and shuts on 8 January 2027, so unlike most of this feed it genuinely expires. It reports playtime, games played and trophies, which in his case is going to read as a ledger of Dragonwilds and Enshrouded hours. First-party, so the numbers are the real ones rather than a third-party tracker's estimate.",
+      "date_published": "2026-12-08"
+    },
+    {
+      "url": "https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/",
+      "title": "Marathon's Symbiosis Update Adds New PvE and PvP Modes",
+      "source": "PlayStation Blog",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Bungie's extraction shooter gets a PvE mode on 8 December, which changes what kind of game it is to play.",
+      "note": "Symbiosis went live on 8 December with new PvE and PvP modes, new weapons and more, announced first-party with the date and platform attached. The PvE side is the structural change rather than a content drop: an extraction shooter you can learn in, instead of one where every mistake is also someone else's kill. Relevant given the co-op survival hours already going into Dragonwilds and Enshrouded — this is the same appetite served by a studio with Bungie's gunfeel.",
+      "date_published": "2026-11-10"
+    }
+  ]
+}
