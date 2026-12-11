@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "url": "https://emcrit.org/pulmcrit/rsitrial/",
+      "title": "PulmCrit: Hot take on the RSI trial of ketamine vs etomidate",
+      "source": "EMCrit",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Farkas on why the headline mortality difference in the RSI trial is noise and the cardiovascular-collapse signal is the part that should change your hands.",
+      "note": "The RSI trial is the biggest induction-agent RCT he will have to argue about at handover, and Farkas goes straight at the thing registrars actually need: collapse was more common with ketamine (22.1% vs 17.0%), and worse again in sepsis (30.6% vs 20.9%), while 28-day mortality separated by about a point in an underpowered trial. He is explicit that the open-label design muddies the blood-pressure numbers because teams likely pre-loaded vasopressors differently. Read alongside the shocked-patient intubation material he already has in the feed.",
+      "date_published": "2025-12-10"
+    },
+    {
+      "url": "https://broomedocs.com/2026/11/first10em-journal-club-december-2026/",
+      "title": "First10EM Journal Club: December 2026",
+      "source": "Broome Docs",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "Morgenstern and Nickson's first evidence episode in nearly five months, and ARISE-FLUIDS plus an early-heparin STEMI trial carry it.",
+      "note": "Broome Docs publishes every six to eight weeks at best, so a journal club landing here is worth catching while it is current. The ARISE-FLUIDS segment is the one with consequences for his resus bay — same days alive and out of hospital either way, but pulmonary oedema at 5.0% in the fluids arm against 0.6% vasopressor-first, which is the argument against the reflexive 30ml/kg. The heparin item is included as a worked example of how thin the evidence for early heparin in MI still is.",
+      "date_published": "2026-11-01"
+    },
+    {
+      "url": "https://first10em.com/cryostat-2/",
+      "title": "CRYOSTAT-2: Empiric cryoprecipitate in massive haemorrhage",
+      "source": "First10EM",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The trial that stopped empiric high-dose cryoprecipitate becoming part of the massive transfusion protocol, appraised properly.",
+      "note": "Massive haemorrhage protocols are where a registrar is expected to know not just the steps but why each step is there, and this is the negative trial behind one of them — 28-day mortality 25.3% with early empiric cryoprecipitate against 26.1% standard care. Morgenstern's appraisal pairs with the SWiFT whole-blood piece already in his feed: two trials, both testing whether giving a specific product earlier helps, both landing on no.",
+      "date_published": "2023-10-16"
+    },
+    {
+      "url": "https://brunswickvoice.com.au/liberals-cast-doubt-over-future-of-skyrail-project/",
+      "title": "Poll result spells death knell for skyrail",
+      "source": "Brunswick Voice",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "The Upfield line level-crossing removals look cancelled under the incoming Coalition government, which changes a decade of planning assumptions for Brunswick.",
+      "note": "Jess Wilson said during the campaign that the Brunswick level crossing removal would be scrapped if she won, and she did. This is the single local story with the longest shadow over the Sydney Road and Upfield corridor, and Brunswick Voice is covering it at street level rather than as a state-politics abstraction. It sits directly next to the Greens clean sweep in Brunswick and Pascoe Vale already in the feed.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "title": "Earshot: speech to text that stays on your device",
+      "source": "Simon Willison",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A Cohere speech model ported to ONNX and quantised to run entirely in a browser tab, which is the whole privacy argument for clinical scribes in one demo.",
+      "note": "He had the Canberra Health Service AI-scribe pilot in the feed last week; this is the technical answer to the objection that always follows it, which is where the audio goes. Transcription running locally in a browser with no server round trip changes what is defensible in a consult room, and Willison walks through the quantisation that makes it feasible. Worth five minutes before the next conversation about documentation tools at work.",
+      "date_published": "2026-12-08"
+    },
+    {
+      "url": "https://steamcommunity.com/games/1203620/announcements/detail/694278903563291175",
+      "title": "Announcing Enshrouded's 2027 Roadmap and first vanity pack",
+      "source": "Enshrouded",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Keen Games commits to free Creative Mode and Sparkworks in spring, mounts plus a paid expansion in autumn, and sets out a three-tier content model.",
+      "note": "First-party and dated, which beats the hotfix notes he has been getting: Patch #2 and Hotfix #8 were housekeeping, this is the shape of the next year. The three-tier split matters because it tells him which updates will cost money — free content, cosmetic-only vanity packs, and a paid expansion adding a new realm in autumn 2027 — and crossplay is listed without a date. Six million players, and the stated priority after this is stability.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
+      "title": "The Witcher 4 Got a New Trailer at The Game Awards",
+      "source": "PC Gamer",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "World on the Brink introduces Cintra as a playable region and brings Iorveth back, with the 2028 window on PS5 and PC unchanged.",
+      "note": "The Witcher is on his list by name, and this is the first substantial look since CD Projekt pinned a 2028 target. The useful details are structural rather than promotional: Ciri's homeland becomes playable, the Conjunction of the Spheres is back as a plot engine, and Iorveth returns from The Witcher 2 — a thread CDPR left dangling for fourteen years. Still PS5, Xbox Series and PC, still no date.",
+      "date_published": "2026-12-11"
+    },
+    {
+      "url": "https://aquariumdrunkard.com/2011/02/11/shuggie-otis-freedom-flight/",
+      "title": "Shuggie Otis :: Freedom Flight",
+      "source": "Aquarium Drunkard",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "The 1971 record that sits either side of Inspiration Information, and the clearest account of why Otis walked away at the top.",
+      "note": "Shuggie Otis is on his shelf, which makes this the strongest kind of records item — writing about an artist he already owns, pointing at the album next to the one he has. Freedom Flight is where Strawberry Letter 23 first appeared, two years before the Brothers Johnson took it, and Aquarium Drunkard uses it to frame the self-imposed seclusion that followed. Good company for the Menahan Street Band and Thee Sacred Souls end of the collection.",
+      "date_published": "2011-02-11"
+    },
+    {
+      "url": "https://insheepsclothinghifi.com/nana-tuffour/",
+      "title": "The Ecstatic Electronic Burger Highlife of Nana Tuffour",
+      "source": "ISC Hi-Fi",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "How a Ghanaian curfew pushed a generation of highlife keyboard players to Germany, where they plugged the music into disco and boogie synths.",
+      "note": "In Sheep's Clothing writes for the listening-bar end of the collection, and burger highlife is exactly the Yin Yin and Glass Beams adjacency — groove records built from a regional tradition meeting Western electronics. Tuffour came out of bands behind the highlife legends before relocating, and the piece centres Aketekyiwa, a slow song about a man his family cut off over money. Kalita's 2018 reissue is more or less the only way in on vinyl, which is worth knowing before digging.",
+      "date_published": "2026-01-01"
+    },
+    {
+      "url": "https://www.35mmc.com/27/11/2026/the-tale-of-three-cameras-the-cost-of-cheap/",
+      "title": "The Tale of Three Cameras: The cost of cheap",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "Vlad Serebryany adds up what three bargain bodies actually cost once CLAs, light seals and wasted rolls are counted.",
+      "note": "The honest counterweight to every cheap-camera recommendation, and it is about using the things rather than collecting them — the arithmetic of servicing and ruined film against buying one working body. Useful calibration if he is eyeing another sub-$100 find after the Konica K-mini and the Minolta 50mm f/1.7 pieces. Process over gear worship, which is the part of 35mmc worth reading.",
+      "date_published": "2026-11-27"
+    },
+    {
+      "url": "https://www.heddels.com/2020/02/ralphs-roster-the-many-faces-of-ralph-lauren/",
+      "title": "Ralph's Roster — The Many Faces of Ralph Lauren",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "A map of which Ralph Lauren label makes what, so RRL can be judged on construction instead of the horse on the chest.",
+      "note": "RRL is one of his stated reference points, and this is the piece that explains where it actually sits — born out of the Colorado ranch in the late 1980s, drawing on gold-rush workwear and military patterns, distinct from Purple Label and the mainline. The denim provenance is the useful bit: Tennessee cotton rope-dyed and shuttle-woven in Okayama, then cut and sewn in California. Good grounding for reading secondhand RRL listings properly.",
+      "date_published": "2020-02-01"
+    },
+    {
+      "url": "https://brunswickvoice.com.au/emerging-first-nations-artist-takes-out-prestigious-award/",
+      "title": "Emerging First Nations artist takes out prestigious award",
+      "source": "Brunswick Voice",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "Zena Cumpston's collagraph shapeshift wins the Counihan award, and the Merri-bek Summer Show it hangs in closes on 17 December.",
+      "note": "The Counihan Gallery is on Sydney Road in Brunswick and this year's Summer Show carries 104 artists across printmaking, ceramics, painting and photography — a free walk-in rather than a ticketed NGV trip. Cumpston's winning print came out of a session with Barkandji elder Uncle Badger Bates, and the judge read it as asking how First Peoples' knowledge might shape a climate response. There is a hard closing date on this one.",
+      "date_published": "2026-12-07"
+    }
+  ]
+}
