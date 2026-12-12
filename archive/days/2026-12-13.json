@@ -1,0 +1,204 @@
+{
+  "day": "2026-12-13",
+  "ran_at": "2026-12-12T15:24:29.366Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "9756faf29803fecf2fafa0bfd095ba7f881d93845b3e1d5e2f1c3a7c1a2c083c",
+      "url": "https://litfl.com/the-critical-debrief-paediatric-life-support-with-dr-andi-christoff",
+      "title": "The Critical Debrief: Paediatric Life Support",
+      "summary": "The ANZCOR paediatric changes he will actually be held to, walked through by locals rather than imported from the AHA.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "LITFL",
+        "note": "ANZCOR Guidelines 12.1 and 12.2 were approved in April 2026, and this is a proper ANZ-facing account of what moved: compressions before any pulse check, and diastolic rather than systolic pressure targets after ROSC. Paediatric arrest is the case a registrar runs least often and gets examined on most, and it is the local guideline, not the American one, that his department audits against.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "7ca19419970dfa2014bcea85b00e6a08d0211548d811dcd809bcf36d0c668487",
+      "url": "https://petapixel.com/2026/12/03/lomography-launches-two-new-black-and-white-films-inspired-by-classic-german-cinema",
+      "title": "Lomography Launches Two New Black and White Films",
+      "summary": "Two new black-and-white emulsions you can actually buy, which is rarer news than any camera release.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "photography",
+        "source": "PetaPixel",
+        "note": "Stock announcements matter more than gear announcements because the emulsion is the thing that changes the picture, and the list of companies still coating film is short enough to count. The reference point here is classic German cinema stock, which puts these nearer the high-contrast end than a straight HP5 or Tri-X substitute.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "7ffe01c610ece69a8581b23f8f6ef9b98bec00be8a3df43690d08c3e4b674e42",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "summary": "A working practitioner's first read on the new OpenAI model, rather than a rewrite of the launch post.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Simon Willison",
+        "note": "Willison is worth following on releases because he reports what changed in his own tooling and runs the same deliberately silly pelican-on-a-bicycle test across each reasoning setting, which makes successive models comparable in a way benchmark tables are not. Useful for deciding whether the frontier actually moved this week or only the announcement did.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": "https://simonwillison.net/favicon.ico"
+      }
+    },
+    {
+      "id": "96e521e83f06a05cdfab8c905eb6be8e2893ae5e4ca2a01346c64c62c34cd6e2",
+      "url": "https://news.un.org/en/story/2026/12/1168991",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "summary": "The largest Ebola outbreak ever recorded in the DRC, now being fought inside an active conflict zone.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "UN News",
+        "note": "WHO's 4 December notice logged 937 new confirmed cases and 531 deaths in a fortnight; a week later Tedros is saying containment becomes almost impossible unless the violence stops. The mechanism is the part worth holding onto — an outbreak response failing for security reasons rather than clinical ones, which is what makes a curve like this one different from a Marburg or Nipah cluster.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image770x420cropped.jpg",
+        "icon": "https://news.un.org/en/themes/custom/un_base_theme/favicon.ico"
+      }
+    },
+    {
+      "id": "6df49f10e80652e7672abaa35c6cd25c9c392ec6996c61fb0d02c7867a7513cb",
+      "url": "https://daily.bandcamp.com/label-profile/philophon-records-label-profile",
+      "title": "Philophon Records' \"Local Raw Soul\": Reinvigoration, Not Reissues",
+      "summary": "A Berlin label cutting new African jazz-funk records instead of digging up old ones to reissue.",
+      "date_published": "2018-01-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Bandcamp Daily",
+        "note": "Max Weissenfeldt works between Berlin and his own Joy Sound Studios in Kumasi, which is why these records sound recorded rather than restored. The shelf this belongs beside is Menahan Street Band and the Daptone house-band material already in the collection — new music made in an old idiom — and it is a direct answer to reissue fatigue.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": "https://f4.bcbits.com/img/0017910260_171.jpg",
+        "icon": "https://s4.bcbits.com/img/favicon/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "bc65619f91c75a8f67275fe5a81bcc98e0bff2bf80fe8a3b585c741d40a84bfa",
+      "url": "https://www.heddels.com/2020/02/green-in-blue-the-history-and-impact-of-candiani-denim",
+      "title": "Green in Blue - The History of The Candiani Denim Mill",
+      "summary": "Where a good share of the denim already in his wardrobe was woven, and by whom.",
+      "date_published": "2020-02-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Candiani set up outside Milan in 1938 weaving workwear cloth and only became a vertically integrated denim mill in 1960, under the founder's son; it is run by the fourth generation now. Mill provenance is the thing that separates a brand's story from the cloth's story, and this is one of the few European mill names that turns up on labels worth keeping.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "d7dcfa9a5f2392be40e25a9ec22075439f8a1ece20e898bb8e3df3341518596d",
+      "url": "https://hypebeast.com/2025/11/asha-jasper-sydney-spring-summer-collection-where-to-buy",
+      "title": "ASHA JASPER Redefines Workwear for Everyday Life",
+      "summary": "The clearest account so far of how Asha Jasper builds a collection, which is cloth first.",
+      "date_published": "2025-11-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Hypebeast",
+        "note": "Phillips starts from fabric rather than silhouette, works in natural and deadstock cloth, and still has the garments made in Sydney — all of which runs against how most labels at this price operate. The forward-looking detail is Japanese-milled fabric entering the range, which is worth watching if the construction holds up.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": "https://image-cdn.hypb.st/static.hypebeast.com%2Fdist%2Fhypebeast%2Ffavicon%2Fapple-touch-icon-57x57.png"
+      }
+    },
+    {
+      "id": "f33b510101cd759fe2074a340aee5addcaae54f19492e8d5835444067c7e053e",
+      "url": "https://www.artshub.com.au/news/news/atong-atem-readies-for-her-first-major-survey-exhibition-at-ngv-2857616",
+      "title": "Atong Atem readies for her first major survey exhibition at NGV",
+      "summary": "A decade of a Melbourne photographer's studio portraiture, free, at Fed Square until June.",
+      "date_published": "2026-05-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "ArtsHub",
+        "note": "Passage runs at The Ian Potter Centre until 14 June 2027, more than 65 works plus a commission made for the show, so there is no ticket and no rush. Atem photographs Melbourne's South Sudanese diaspora in saturated studio setups — the film-photography interest and the local one landing in the same room, which is rarer than either on its own.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "5d785308aad20ffbda2e66d3fcc5f69b95c66241138454146a1ee2a9d1de6977",
+      "url": "https://emergencymedicineireland.com/tasty-morsels-of-critical-care-090-pulmonary-embolism-risk-stratification",
+      "title": "Tasty Morsels of Critical Care 090: PE Risk Stratification",
+      "summary": "The PESI, sPESI and Hestia machinery that sits underneath the new PE categories, in exam-sized form.",
+      "date_published": "2026-01-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "EM Ireland",
+        "note": "The 2026 AHA/ACC guideline retired 'massive' and 'submassive' in favour of its A-to-E scheme, but every one of those categories is still defined by the scores Neill drills here — Category B is PESI under 85 or sPESI below 1, and so on. Read it as the layer beneath the guideline summary rather than as an alternative to it.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": null,
+        "icon": "https://emergencymedicineireland.com/favicon.ico"
+      }
+    },
+    {
+      "id": "274e1065112dafdde58f911a8f86694474f05d06d112b8ee88d844eb9a41031f",
+      "url": "https://www.35mmc.com/26/01/2026/lomography-mc-a-review-the-camera-is-about-equal-too",
+      "title": "Lomography MC-A Review - The Camera is about Equal too!",
+      "summary": "An honest verdict on Lomography's compact: the lens earns its keep, the viewfinder spoils it.",
+      "date_published": "2026-01-26T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Reads as the hardware companion to the new Lomography emulsions — same company, and this is what its cameras are like across a few dozen rolls. The reviewer lands on 'near miss' specifically because of the finder rather than the optics, which is the sort of handling complaint that only comes from someone who kept shooting it after the novelty wore off.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/01/1110411-2.jpg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "b4717f8ed5fc11208b4cb5f5e2c4c6028b202849c8afbfaef8ac67be92466d7b",
+      "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026",
+      "title": "What Was Announced at The Game Awards 2026?",
+      "summary": "Every reveal from the night, filtered down to what it means for someone holding a PS5 pad.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "The Witcher 4 trailer won Push Square's own reader poll, but the dates underneath are the part that changes plans: Witcher IV has slid to 2028, Resident Evil Requiem: Echoes of Spencer lands 19 March, and Armored Core: Prisoner's Vigil is a 2027 title with cross-play. A PlayStation-first round-up beats the general recaps because it strips out the platform noise.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": "https://images.pushsquare.com/fcde365fd22e6/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "99991efc1cce8500266c1d739af0643e15685e6e9777d080bb24dd3546d6932c",
+      "url": "https://emergencymedicinecases.com/cardiac-arrest-update-cpr-defibrillation-ventilation",
+      "title": "Cardiac Arrest Management: CPR, Defibrillation, Ventilation",
+      "summary": "Cheskes and Simard on the places where the 2025 ACLS guidelines stop short of what the evidence will support.",
+      "date_published": "2026-03-25T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "EM Cases",
+        "note": "The most useful detail is procedural rather than algorithmic: IM adrenaline is now favoured over IO when there is no IV access, unless PoCUS has confirmed the needle is genuinely in the marrow. That caveat is CCPU territory — a scan that changes the drug route rather than the diagnosis — and it is the kind of thing that only shows up in the long-form version.",
+        "published_at": "2026-12-12T15:24:29.366Z",
+        "image": "https://emergencymedicinecases.com/wp-content/uploads/2026/03/Cardiac-Arrest-Part-1-CARD.png",
+        "icon": "https://emergencymedicinecases.com/wp-content/uploads/2016/07/EM_Cases_Logo_16.png"
+      }
+    }
+  ]
+}
