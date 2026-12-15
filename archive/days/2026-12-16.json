@@ -1,0 +1,203 @@
+{
+  "day": "2026-12-16",
+  "ran_at": "2026-12-15T15:26:04.663Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "cdfb31867d28987f7fb93c1494d42bc80ee0d9450f33e6a72926dc6964fa96f5",
+      "url": "https://litfl.com/activate-or-wait-002",
+      "title": "Activate or Wait 002 — High Lateral OMI, 20 Minutes Out",
+      "summary": "A presentation that reads as atypical until you notice the lead I and aVL elevation and the clock on the transfer.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "LITFL",
+        "note": "The series is built around the transfer decision rather than the diagnosis — the stem hands you the distance to the cath lab before it hands you the ECG. Left scapular pain and nausea with ST elevation in I, aVL and V1–2 and reciprocal depression in III is the pattern that gets filed as musculoskeletal and parked, and the LAD-D1 culprit sits in exactly the territory the Top 100 keeps returning to. Pairs with the Activate or Wait entries already in the feed, so do it cold.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "a577f205a73beafce77aadeaecd88d3adf064993a8df9a0486a01876856f0eb1",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "title": "Claude Science, an AI Workbench for Scientists",
+      "summary": "First-party detail on what an AI research tool is actually being built to do, as opposed to what it can demo.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Anthropic",
+        "note": "Worth reading beside the drug-development and social-science RCT write-ups already in the feed, because this is the product rather than the research — the claims become testable at the point someone has to use it on a Tuesday. The gap between a model that can read a paper and a tool that changes how a literature search or an audit gets done is the whole question. Useful calibration for anyone being told their non-clinical hours are about to be automated.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+        "icon": "https://www.anthropic.com/favicon.ico"
+      }
+    },
+    {
+      "id": "51efaffd4605d98ffcf29d5dfe8b0e5bf421ec7acb9eff1da740bb2f4f735fab",
+      "url": "https://aquariumdrunkard.com/2026/12/14/aquarium-drunkard-2026-year-in-review",
+      "title": "Aquarium Drunkard :: 2026 Year In Review",
+      "summary": "Close to 300 records, unranked and unexplained, from the people whose reissue context he already reads.",
+      "date_published": "2026-12-14T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Aquarium Drunkard",
+        "note": "Unranked is the right format for a shelf that already runs 297 records — nothing in here is being sold to him, and the long tail is the part worth scanning rather than the top. AD year lists are where the Hermanos Gutiérrez and Khruangbin corner of the collection tends to have come from in the first place. Treat it as a want-list source, not a read.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/ad-26.jpg",
+        "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+      }
+    },
+    {
+      "id": "a2b541d5951ad57400226d48bd8c55777679f411f8fad9a833727a99366e43f2",
+      "url": "https://www.medicalrepublic.com.au/victoria-to-axe-payroll-tax-for-all-gps/131658",
+      "title": "Victoria to Axe Payroll Tax for All GPs",
+      "summary": "Parliament gets recalled four days before Christmas to turn a partial GP exemption into a total one.",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Medical Republic",
+        "note": "The existing exemption is keyed to bulk-billing share, which is why practices have been rationing it instead of passing it on; Wilson's 21 December recall removes that as a variable, and RACGP Victoria's chair expects nobody to try blocking it. Follows directly from the \"new leader for Victoria\" piece already in the feed, with an actual date attached. Whatever it does to GP fees arrives downstream in ED waiting rooms, which is the part worth watching from his side of the hospital.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2026/12/07151537/iStock-2170037900-1.jpg",
+        "icon": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2024/01/05093253/logo_icon_black-105x105.png"
+      }
+    },
+    {
+      "id": "22bbeaa8058b9e30a100aaeccb833416cb08c06aa8b93015a334b10b6b20475a",
+      "url": "https://insheepsclothinghifi.com/our-favorite-releases-of-2026",
+      "title": "Our Favorite Releases of 2026",
+      "summary": "The listening-bar canon's year, which lands nearer his shelf than any critics' poll will.",
+      "date_published": "2026-12-14T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "ISC Hi-Fi",
+        "note": "In Sheep's Clothing picks for a room with a good system and no hurry, which is why its lists overlap the Daptone, Big Crown and Menahan Street Band end of the collection far more than a publication's would. Running it against Aquarium Drunkard's 300-title list is the cheap way to find the handful both camps agreed on. The store links also tell you what is actually pressed and in stock rather than merely announced.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://insheepsclothinghifi.com/wordpress/wp-content/uploads/2026/12/ISC-EOY-Template-copy-3-1080x630.jpg",
+        "icon": "https://insheepsclothinghifi.com/wordpress/wp-content/themes/isc-theme-child-v132/dist/img/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "4fd2b2828d587a303d6985d400bb20d5224e5052926f93e20b1dceef49be22eb",
+      "url": "https://heddels.com/2026/12/duckworth-montana-merino-wool-made-holistically-in-the-usa",
+      "title": "Duckworth — Montana Merino Wool Made in the USA",
+      "summary": "A wool brand that owns every step from the sheep on the ranch to the finished garment.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Vertical supply chains get claimed constantly and almost never actually held — Duckworth raises the sheep in Montana and spins, knits and sews domestically, which makes the provenance checkable instead of marketed. Reads straight against the Pendleton and Woolrich reference points: the same wool-country lineage, a century later and with the receipts. Useful mainly as a price anchor for what a wool layer should cost when nobody is hiding a mill.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "9b347a30886ef461a41f73d6fdc39bc5fe23908df23d393b5858f933af214364",
+      "url": "https://heddels.com/2026/12/the-resurgence-klondike-the-ultimate-selvedge-motorcycle-jean",
+      "title": "The Resurgence Klondike — The Ultimate Selvedge Jean",
+      "summary": "Aramid spun to behave like denim, woven on vintage shuttle looms, and rated AAA for abrasion.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "PEKEV Titan is the interesting part: an aramid yarn engineered to run on shuttle looms, so the selvedge ID is structural rather than decorative. The EN 17092 Class AAA certification is the highest rating going, which makes this the clearest current answer to whether protective denim still has to look protective. At $399 it is priced against ordinary Japanese selvedge rather than against armour, which is the whole pitch.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "309fbf2ecbd3c153673eaf8731e39cf127ed7f4c387ec8ab70e8e15a98171c07",
+      "url": "https://drsmithsecgblog.com/chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-how",
+      "title": "Chest Pain at a Rural ED. Should I Use Thrombolytics?",
+      "summary": "Walks the lyse-and-transfer decision on an ECG that reads as infero-postero occlusion until proven otherwise.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "Dr Smith's ECG",
+        "note": "This is the call regional Victorian departments actually make — tenecteplase now, or a long retrieval to a lab — and Smith works the dosing and the reperfusion checks rather than stopping at \"give lytics\". The culprit turning out to be a 90% in-stent thrombotic stenosis at an old proximal circumflex stent is a useful reminder that previous PCI raises the pre-test probability rather than lowering it. Read it as the other half of the Activate or Wait problem above.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://drsmithsecgblog.com/wp-content/uploads/2026/11/ECG-from-Emerson-1024x493.png",
+        "icon": "https://drsmithsecgblog.com/wp-content/uploads/2025/05/cropped-dr-smith-favicon-32x32.png"
+      }
+    },
+    {
+      "id": "fa6008c4d6cf815bbd9a16ddae541589ff61f770e4ec49d7af5b0e67330ac3ac",
+      "url": "https://drsmithsecgblog.com/the-devil-is-in-the-details-but-the-emergency-management-is-straighforward",
+      "title": "The Devil Is in the Details",
+      "summary": "A regular wide-complex tachycardia that adenosine had already tamed once, hiding a congenital lesion nobody had named.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "Dr Smith's ECG",
+        "note": "Ebstein anomaly turning up undiagnosed in an adult ED is precisely the kind of thing bedside echo makes findable — displaced tricuspid leaflet, atrialised right ventricle — and it is squarely CCPU-adjacent territory. Ahmed Marai's case also makes the point that \"it responded to adenosine last time\" is a history that quietly steers you wrong. The emergency management stays straightforward, which is the argument for working the rhythm first and the anatomy second.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://drsmithsecgblog.com/wp-content/uploads/2026/12/Ahmed-case-of-regular-wide-complex-tachycardia-1024x650.png",
+        "icon": "https://drsmithsecgblog.com/wp-content/uploads/2025/05/cropped-dr-smith-favicon-32x32.png"
+      }
+    },
+    {
+      "id": "b33a187bf2f0652a0c8d31b867ad36c1714b811c9b471b8032a5464c9102b5f6",
+      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more",
+      "title": "PS Plus Game Catalog for December: Astro Bot and More",
+      "summary": "The December catalog refresh straight from Sony, with dates, rather than the aggregator rewrite of it.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "PlayStation Blog",
+        "note": "First-party and dated, which is why it beats the twenty sites that paraphrase it — this is the list that actually lands, with Tales of the Shire arriving separately on 22 December. Astro Bot and Mass Effect Legendary Edition are both long enough to fill a stretch of nights off between Dragonwilds patches. The January rotation takes Resident Evil Village and Like a Dragon: Infinite Wealth out on the 19th, so the clock on those has already started.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://blog.playstation.com/tachyon/2026/12/b14078d23ed34108ec1d9a62f08bf3ece54c334a-scaled.jpg",
+        "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+      }
+    },
+    {
+      "id": "adec828027f6b8a1893e37bcf60474fd2114dd1d13be6ef4e7f95e0d1d80b948",
+      "url": "https://www.35mmc.com/14/12/2026/a-wanderer-below-the-falls-my-favourite-image-of-2026",
+      "title": "A Wanderer Below the Falls — My Favourite Image of 2026",
+      "summary": "Re-rolled Double X in deep rainforest shade, and a scan that came back matching what was pictured.",
+      "date_published": "2026-12-14T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Kodak Double X is motion-picture stock that has to be hand-rolled into 35mm cassettes, and Nick Orloff's frame is a decent argument for bothering — it holds tone in the kind of heavy shade that flattens ordinary 400 speed film. The location is Crystal Cascades near Cairns, making this one of the rare 35mmc one-shot stories shot somewhere he could actually drive to. A Canon A1 and a bulk-loaded cassette is about as cheap as serious black and white gets.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/12/20261206-Kodak-Double-XX-000021260018-scaled.jpg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "51a5b44df758d0c5c673436132b0ecb94c2cd0951c7cb6ee870f0bc11671594a",
+      "url": "https://beat.com.au/last-drinks-an-ode-to-the-melbourne-venues-we-lost-in-2026",
+      "title": "Last Drinks: An Ode to the Melbourne Venues We Lost",
+      "summary": "A clear-eyed tally of the rooms that shut this year, with the three that came back given their own ending.",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Beat",
+        "note": "Stay Gold at 133 Sydney Road is the Brunswick entry — eight years in a room on a strip he walks — and The Beast on Lygon Street went the same way, its farewell post still blaming the long tail of the lockdown years. Beat saves the three venues that reopened under new owners for a section at the end, which is what keeps this from being purely a wake. A reasonable map of what the northside live-music strip actually looks like heading into 2027.",
+        "published_at": "2026-12-15T15:26:04.663Z",
+        "image": "https://beat.com.au/wp-content/uploads/2026/12/es-24.jpg",
+        "icon": "https://beat.com.au/wp-content/uploads/2024/07/cropped-Beat_favicon-32x32.png"
+      }
+    }
+  ]
+}
