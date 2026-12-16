@@ -1,0 +1,152 @@
+{
+  "day": "2026-12-17",
+  "ran_at": "2026-12-16T15:24:21.295Z",
+  "published": 9,
+  "dropped": [],
+  "items": [
+    {
+      "id": "285f4ced5164706323535ac492b9c7207b20693daabc521958d6e0b352f69986",
+      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-49-week-ending-6-december-2026",
+      "title": "Outbreaks Under Monitoring: Week Ending 6 December 2026",
+      "summary": "One page that tells you what the world's health agencies are currently worried about, without the editorialising.",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "GOV.UK",
+        "note": "This week: Bundibugyo Ebola in the DRC at 12,888 confirmed cases and 6,416 deaths, still a PHEIC, while Nigeria declared itself Ebola-free on 7 December. Also Bangladesh's first confirmed mpox case, in a traveller returning from Saudi Arabia, and 76 human H5 avian influenza cases in the US since 2024. The week 44 edition was in his feed; this is five weeks of movement on the same ledger.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+        "icon": "https://www.gov.uk/assets/frontend/favicon-24f9fbe064118d58937932e73edafd1d50cb60f7bd84f52308382a309bc2d655.ico"
+      }
+    },
+    {
+      "id": "2ea956b89775aa4a05c964ec2caf71e192199dbea2ed02c88bbc2fe6c1412b84",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+      "title": "Introducing MedGemma 2, an Open Model for Healthcare",
+      "summary": "The first of these health models that can actually query a patient record rather than just talk about one.",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Google",
+        "note": "The new thing is native tool calling: it can generate FHIR or SQL queries against records, run clinical calculations and cite institutional guidelines, which is the difference between a chatbot and something that could sit in a workflow. Two sizes — a 26B mixture-of-experts for servers and an E4B that runs offline on a phone. Worth noting the weights are gated behind Google's Health AI Developer Foundations terms rather than Apache 2.0, so 'open' is doing some work in that headline.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+        "icon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839"
+      }
+    },
+    {
+      "id": "ea5709c014f89356c57d95f890ddf2189a424db44e580a8e74850544e962a057",
+      "url": "https://concreteplayground.com/melbourne/bars/bar-nero",
+      "title": "Bar Nero Takes Over Collingwood's British Crown Hotel",
+      "summary": "An old Collingwood pub reopened as a casual Italian drinking room, with a courtyard and a billiard room attached.",
+      "date_published": "2026-11-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Concrete Playgrnd",
+        "note": "The British Crown has been turned into three distinct spaces — a neighbourhood side bar, an outdoor courtyard and a larger billiard room — rather than one open room, which is a more interesting choice than most pub conversions make. Close enough to the Smith Street end of Collingwood to fold into an existing walk. Reviewed at the end of November and updated a week later, so it has settled in.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://cdn.concreteplayground.com/content/uploads/2026/11/7-23.jpg",
+        "icon": "https://concreteplayground.com/content/themes/concrete-v3/assets/images/icons-v2/apple-touch-icon/apple-touch-icon-57x57.png"
+      }
+    },
+    {
+      "id": "49d82d61010be1b9478b409eb85c4d871a65895d9729ea1e163a4bac6d725826",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone",
+      "title": "PS5 Fan Favourite Pragmata Reaches Another Sales Milestone",
+      "summary": "Capcom's long-delayed oddity has quietly sold three million, which is the number that decides whether there is a second one.",
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "Three million copies since the April 2026 launch, announced by Capcom today. Pragmata spent years in development limbo and was widely written off as a curiosity, so this is the figure that moves it from experiment to franchise candidate. Relevant to anyone deciding whether to pick it up now or wait for the inevitable sequel announcement.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://images.pushsquare.com/d0bef9521350b/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "5f8ea246c65e32e15c0fe1db7c1b2365a3cb1aa9c7e0cd2eeafb8c9702c7b4ea",
+      "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes",
+      "title": "New PS5 Firmware Update Live Now with More Security Fixes",
+      "summary": "A security-only system update, so there is nothing to look for after it installs.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "System software 26.08-14.40.00, the first PS5 firmware since the GTA 6 launch, and it carries security fixes rather than any feature or UI change. Worth knowing which kind of update it is — this is one to let install overnight and forget, not one to read patch notes for.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://images.pushsquare.com/c002e78ccf8b1/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "26dcfb50a78cce5ce79af8ed6d6b1916dd5e342587d265588ea7a13c8b9cb98b",
+      "url": "https://casualphotophile.com/2019/05/17/ricoh-gr1v-film-camera-review",
+      "title": "Ricoh GR1v Film Camera Review",
+      "summary": "The case for the compact that made 28mm snap-focus the default way to shoot film in a coat pocket.",
+      "date_published": "2019-05-17T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "Casual Photophile",
+        "note": "The reviewer calls it the best compact camera they have used and the most capable wide-angle point-and-shoot available, while being straight about it sitting at the pricey end of that market. Written as camera writing should be — about carrying and using the thing rather than specifications. A useful counterweight to the Leica C1 review that ran in his feed a fortnight ago, which covered the cheaper end of the same idea.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "id": "ac8e48428ba52b11413bb13c0d1a8d5afa701e2d196e6643ae3e0098904f688f",
+      "url": "https://www.thebottomline.org.uk/blog/critical-care-evidence-updates-november-2026",
+      "title": "Critical Care Evidence Updates — November 2026",
+      "summary": "Four critical care papers reduced to the sentence that decides whether you change anything on Monday.",
+      "date_published": "2026-11-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "The Bottom Line",
+        "note": "The two that matter here are a reanalysis of the updated SOFA-2 score against organ dysfunction and trial outcomes in sepsis, and a secondary analysis of ICU-ROX on pulmonary oxygen toxicity. ICU-ROX is ANZ trial data, so the oxygen-target argument is being had about his own patient population, not a borrowed one. The delirium and rehab entries are skippable; the first two are not.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": null,
+        "icon": "https://www.thebottomline.org.uk/wp-content/uploads/2016/05/cropped-tbl-favicon-2-32x32.png"
+      }
+    },
+    {
+      "id": "84fd4b19f2af3881fba2d41d0444af31ff72fac5f04f9b126178ff2c7240b8d9",
+      "url": "https://www.stemlynsblog.org/basics-2026-at-st-emlyns-part-2-education-research-and-the-complexity-of-prehospital-care",
+      "title": "BASICS 2026: Education, Research and Prehospital Complexity",
+      "summary": "The research and education half of the BASICS conference write-up, where the arguments about prehospital evidence actually live.",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "St Emlyn's",
+        "note": "Part 1, the clinical-practice half, ran in this feed a few days ago; this is the other side of the same conference. Prehospital research is unusually hard to do well and this is where that difficulty gets discussed openly rather than papered over. Worth reading next to the ECPR and resuscitative thoracotomy material he has already worked through here.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/12/BASICS-2026-at-St-Emlyns.-1.jpg",
+        "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+      }
+    },
+    {
+      "id": "ff626b9d4402f26c988178f5b17b83695bc727362eff316ec3cc8d288b732f48",
+      "url": "https://www.stemlynsblog.org/pericardiocentesis-for-traumatic-tamponade-a-feasible-alternative-for-low-resource-trauma-care",
+      "title": "Pericardiocentesis for Traumatic Tamponade: A Feasible Alternative?",
+      "summary": "Asks whether a needle can stand in for a thoracotomy when the resources for a thoracotomy are not there.",
+      "date_published": "2026-03-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "St Emlyn's",
+        "note": "Gregory Yates works through a February 2026 case series of penetrating cardiac tamponade and is candid about how limited it is. This is the opposite pole from the resuscitative-thoracotomy and patient-selection pieces already in his feed, and it sits squarely on CCPU ground — the subxiphoid view is what makes or breaks the decision. Useful precisely because the answer is not clean.",
+        "published_at": "2026-12-16T15:24:21.295Z",
+        "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/03/heart-image-1.jpg",
+        "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+      }
+    }
+  ]
+}
