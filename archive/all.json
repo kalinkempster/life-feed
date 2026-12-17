@@ -20119,5 +20119,199 @@
       "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/03/heart-image-1.jpg",
       "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
     }
+  },
+  {
+    "id": "2f883e7ec19cab8897c955bbe2241947355ae77098e34ba4837b520fe5175b0a",
+    "url": "https://idp.nature.com/transit?code=97bd81fb-c301-4d68-a442-aba184f35995&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41591-026-04765-0",
+    "title": "A Reasoning LLM for Rare-Disease Diagnosis: A Randomized Trial",
+    "summary": "A randomised physician-assistance trial, not a vendor demo — and the overconfidence finding is the part that matters.",
+    "date_published": "2026-12-09T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Nature Medicine",
+      "note": "In the retrospective arm the model ranked the eventual diagnosis in its top five before clinicians had documented suspicion of it in 61.1% of cases, which is the strongest version of the diagnostic-support claim published so far. The accompanying finding — accuracy gains arriving alongside greater confidence in wrong answers — is the failure mode that decides whether a tool like this is safe at triage. Published 9 December, and worth reading before the next hospital pilot lands.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": null,
+      "icon": null
+    }
+  },
+  {
+    "id": "ec8c2307df1a630d184da9bd888825b8b240809240d9d495adaa38a04cc9949c",
+    "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898",
+    "title": "More Victorian Health Data Hacks Inevitable, Experts Say",
+    "summary": "At least ten Victorian health providers have been breached in a fortnight, and two of them are hospitals he may well have rotated through.",
+    "date_published": "2026-12-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "Austin Health disclosed its incident on 14 December and St Vincent's Melbourne on 8 December, with Bendigo Health, Albury Wodonga Health, Cabrini and 4Cyte Pathology also hit — a list that covers the public EDs and the pathology provider half of Melbourne's results come through. The entry method was social engineering rather than a software flaw, which means the exposure runs through staff credentials, not a patchable system. Worth knowing before the next time a downtime procedure gets announced mid-shift.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/e078bdb01b2b5bac4fcba774861747e1?impolicy=wcms_watermark_news&cropH=2811&cropW=4997&xPos=1&yPos=0&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "921c8df52d6929d55c72f7cb244c4f4c769aefa18ff54d8dc5f1bfa3f84dd56b",
+    "url": "https://www.35mmc.com/14/12/2026/rolleiflex-t-review",
+    "title": "Rolleiflex T Review",
+    "summary": "The cheapest way into a real Rolleiflex, written by someone who has lived with one rather than collected it.",
+    "date_published": "2026-12-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Tony Warren treats the T as the stripped-back Rolleiflex — the budget model with the Tessar instead of the Planar — and the question he is actually answering is whether the lens difference matters at the apertures anyone shoots. Useful counterweight to the 35mm-compact pieces that dominate this feed, since a TLR changes how you stand and what you look at before it changes the negative. Sits next to the Hasselblad and Ricoh GR1v writing he has already read.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/10/00-1024x1024.jpeg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "676bfb36611f18215115c3f700bc23bf9e42f61f81b3f167d457847c3209178c",
+    "url": "https://www.35mmc.com/17/12/2026/my-now-52-year-old-project",
+    "title": "My Now 52-Year-Old Project",
+    "summary": "Fifty-two years on one subject, which is the one thing no camera purchase can shortcut.",
+    "date_published": "2026-12-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Art Meripol has been returning to the same project since the early seventies, and the interest is in what a body of work looks like when the film stocks, the cameras and the photographer have all changed underneath it. Published today, and a direct answer to the year-end 'my favourite image of 2026' posts filling 35mmc this month — one frame against five decades of them. The practical lesson is about keeping a project alive, not about gear.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/11/FayettevilleFarmersMkt_19740008-scaled.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "1cd814e8fa3b4c683d1af464e2685e926ef308ec4d9ccf8a0a0cb2b340ee6abc",
+    "url": "https://www.heddels.com/2026/12/ues-is-back-with-more-fade-ready-yarn-dyed-sweats",
+    "title": "UES Is Back with More Fade-Ready Yarn Dyed Sweats",
+    "summary": "Indigo yarn-dyed fleece — the rare sweatshirt built to fade the way denim does.",
+    "date_published": "2026-12-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "fashion",
+      "source": "Heddels",
+      "note": "Yarn dyeing before knitting is what lets a sweat behave like raw denim rather than simply going grey, and UES is one of the few Japanese makers still doing it at this weight. The hoodie and pullover sit at $285 and $259 through Brooklyn Clothing, which puts it in the same bracket as the Mutimer and Asha Jasper pieces he tracks. Construction detail over drop hype, which is the only reason a restock post earns a slot here.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "c6f77b3252988afb9cc70e8f749dd4c340e3afd26f0e61c10af69a9a5001226c",
+    "url": "https://store.steampowered.com/news/app/1203620/view/687524885344290761",
+    "title": "Enshrouded — Changelog for Hotfix #9: v1.0.2.5",
+    "summary": "Fixes terraforming crashes and makes shroud removal at max-level flame altars behave properly.",
+    "date_published": "2026-12-15T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Enshrouded",
+      "note": "Hotfix #8 is already in his feed, so this is the follow-on: the flame-altar shroud-removal fix is the one with base-building consequences, since unreliable clearing at max level is what forces altar rebuilds. The executable now carries a digital signature so Smart App Control stops flagging it, which quietly removes a launch annoyance on Windows. First-party notes, dated 15 December, not coverage of them.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://clan.akamai.steamstatic.com/images/44053561/84822651a713c18007623033b62da1b09b45e0bb.png",
+      "icon": "https://store.steampowered.com/favicon.ico"
+    }
+  },
+  {
+    "id": "f99598a0a1e2566ac7aae253594f48527ff78b97142dbf300c22bf41ebde2550",
+    "url": "https://dontforgetthebubbles.com/the-107th-bubblewrap-x-birmingham-childrens-hospital-emergency-department-round-up-of-2026",
+    "title": "The 107th Bubblewrap: Birmingham PED Round-Up of 2026",
+    "summary": "A year-end paediatric evidence round-up carrying a 69-department survey of calcium handling in major trauma.",
+    "date_published": "2026-12-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "DFTB",
+      "note": "The calcium survey is the piece that travels furthest outside paediatrics — measurement and replacement practice varies wildly across 69 emergency departments, and the adult trauma literature has been moving the same way on hypocalcaemia in massive transfusion. There is also an item on azithromycin for preschool wheeze, which is the kind of question that arrives at triage rather than in a journal. Birmingham Children's ED writes these as a reading list, not a verdict.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2021/10/Copy-of-Trial-1.png?fit=1405%2C900&ssl=1",
+      "icon": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2021/09/cropped-cropped-DFTB-Dont-Forget-the-Bubbles-sq-512-2.jpeg?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "194293046f757e02be70081801c99c4a30d765083f23fa6c0d0eff92d31441d9",
+    "url": "https://aquariumdrunkard.com/2026/12/16/west-indies-christmas-volume-ii-a-mixtape",
+    "title": "West Indies Christmas: Volume II (A Mixtape)",
+    "summary": "Caribbean Christmas sides assembled as a mix — seasonal listening that is not the usual crooner reissue.",
+    "date_published": "2026-12-16T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "records",
+      "source": "Aquarium Drunkard",
+      "note": "A second volume of West Indian Christmas records pulled together by the people who put out the year-in-review he has already read, and it runs through soca, calypso and reggae rather than the Sinatra-and-strings canon. Given a shelf with Buena Vista Social Club, Gipsy Kings and a deep soul and funk section, this is adjacent listening rather than novelty. A Windham Hill Christmas is already in the feed; this is the other direction entirely.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/AD_WestIndiesChristmas-2.jpg",
+      "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+    }
+  },
+  {
+    "id": "784f8ee572726cae44ccd4a1acc3088ed0cb43fbc994c66d392d9b82c34250e0",
+    "url": "https://emergencymedicineireland.com/tasty-morsels-of-critical-care-092-oesophageal-balloon",
+    "title": "Tasty Morsels of Critical Care 092: Oesophageal Balloon",
+    "summary": "Explains the one piece of kit that turns ventilator pressures into something you can actually reason about.",
+    "date_published": "2025-12-22T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "EM Ireland",
+      "note": "Neill's framing is disarming — a fancy NG tube with a balloon that sits in the lower third of the oesophagus, transducing pressure where it lies. From there it is a surrogate for pleural pressure, which is what separates transpulmonary pressure from the numbers on the ventilator screen. Fellowship-exam material that also explains why two patients at the same plateau pressure are not in the same trouble.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": null,
+      "icon": "https://emergencymedicineireland.com/favicon.ico"
+    }
+  },
+  {
+    "id": "8a356217120a5fa6bed2fa809b695d7d0bf0384b939d8ee7075099c3922bc619",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/cam-tay-yap-pebble-opens",
+    "title": "Cam Tay-Yap's Pebble Is Back for Good This Time",
+    "summary": "The pop-up that kept disappearing has finally taken a permanent room, in the old Benchwarmer space.",
+    "date_published": "2026-12-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Tay-Yap opened Pebble 3.0 on 16 December, on his thirtieth birthday, after two earlier runs that never outlasted their leases — this one is in West Melbourne, in the site Benchwarmer vacated. Broadsheet files it as an individual venue piece rather than burying it in the monthly roundup, which is the version worth reading. Not northside, but close enough to the Kensington and Collingwood openings already in his feed to be a short detour.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/12/17/pebble-michael-gardenia-31of33-38c54ea08c.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "7db158169eee7ae41f64aea79dfeb154ca9256d935af29850ec01b40e64af256",
+    "url": "https://emergencymedicineireland.com/tasty-morsels-of-critical-care-091-pulmonary-embolism-management",
+    "title": "Tasty Morsels of Critical Care 091: Pulmonary Embolism Management",
+    "summary": "The management half of the PE pair whose risk-stratification half is already in his feed.",
+    "date_published": "2025-11-24T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "EM Ireland",
+      "note": "Andy Neill is openly working from experience rather than trial data here, and says so — thrombolysis tops his list of things that actually help, and he is sceptical that catheter-directed lysis buys anything over a peripheral line given the entire venous return lands in the pulmonary circulation anyway. He also walks the ESC class 1 recommendation for surgical embolectomy and what a PERT team is actually for. Reads as the sequel to Morsel 090, which he has already had.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": null,
+      "icon": "https://emergencymedicineireland.com/favicon.ico"
+    }
+  },
+  {
+    "id": "e2a721115e6cfa14873a8b6de594b4b24a0844f1dfad6ad4ba0f49b91b616eda",
+    "url": "https://www.heddels.com/2026/12/from-new-england-to-el-salvador-the-palomo-1953-yukon-boot",
+    "title": "From New England to El Salvador: The Palomo 1953 Yukon Boot",
+    "summary": "A hand-sewn moccasin boot traced from its New England pattern to the El Salvador workshop that now makes it.",
+    "date_published": "2026-12-07T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "fashion",
+      "source": "Heddels",
+      "note": "The Yukon is the moccasin-construction boot — vamp stitched by hand rather than welted — which is the opposite end of the craft from the Goodyear boots that dominate heritage writing. Heddels follows the pattern's migration out of New England, so this is as much a provenance piece as a product one, which is the half of the topic he actually reads for. Sits alongside the Duckworth merino and Candiani denim mill pieces already in the feed.",
+      "published_at": "2026-12-17T15:18:03.206Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
   }
 ]
