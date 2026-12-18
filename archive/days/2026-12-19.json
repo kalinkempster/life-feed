@@ -1,0 +1,220 @@
+{
+  "day": "2026-12-19",
+  "ran_at": "2026-12-18T15:18:09.604Z",
+  "published": 13,
+  "dropped": [],
+  "items": [
+    {
+      "id": "8ed97d85c03cc797f185d6c3382972a598e6db97345bfcbd662d9c41bd697175",
+      "url": "https://litfl.com/activate-or-wait-004",
+      "title": "Activate or Wait – 004",
+      "summary": "A pre-hospital activation call where the bradycardia is the clue, not the complication.",
+      "date_published": "2026-11-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "LITFL",
+        "note": "An 86-year-old with two hours of dull chest pain, twenty minutes out: inferolateral OMI with junctional bradycardia at 42 and RV involvement, proximal RCA thrombus on angiography. The teaching point is the V1–V2 relationship — ST depression in V2 with an isoelectric or elevated V1 pointing to RV infarction in an inferior OMI — which changes preload handling before the cath lab ever sees them. He has worked through nine of this Buttner and Smith series already; 004 and 007 are the gaps.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "d59c45343eb79f7477810f08032d3f69f086a6dba8d86995cac258d3f43292eb",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1",
+      "title": "Ambient AI Scribes and the Framing of ED Histories",
+      "summary": "When the scribe drafts the history, whose account of the illness ends up in the chart?",
+      "date_published": "2026-11-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "medRxiv",
+        "note": "A Stanford retrospective across 107,742 emergency department histories by 122 clinicians, of which 10,120 had AI contribution, finding measurable differences in how the patient's own account is attributed. That is the part of ambient scribing nobody audits — not accuracy, but voice, and the history is the document the next clinician reasons from. Preprint, not peer reviewed, so read it as a signal rather than a finding; it is also the clearest answer yet to what these tools actually change about ED documentation.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://www.medrxiv.org/sites/default/files/images/medrxiv_logo_homepage7-5-small-test-up.png",
+        "icon": "https://www.medrxiv.org/sites/default/files/images/favicon.ico"
+      }
+    },
+    {
+      "id": "036fa3652b5ccc4e83ec29bed104e8e1d9a590d1ab0af53da00b188a34f701b4",
+      "url": "https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150",
+      "title": "Hospital withdraws paramedic training to ease pressure",
+      "summary": "A regional Victorian health service pulls out of the program designed to keep patients out of its own ED.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "ABC News",
+        "note": "Goulburn Valley Health has withdrawn from the Paramedic Practitioner Program, the scheme meant to treat patients at home and take load off regional emergency departments, with the union arguing the withdrawal does the opposite. Ambulance Victoria says it is finding an alternative for paramedics in the state's north. This is the Victorian workforce picture he works inside — a service short enough of staff that it cuts the thing designed to reduce its own demand.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://live-production.wcms.abc-cdn.net.au/93d6ef5c35bee88a537e0dc2322a8bbf?impolicy=wcms_watermark_news&cropH=1134&cropW=2016&xPos=0&yPos=189&width=862&height=485&imformat=generic",
+        "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "dae7ea52fda51e65de09d29cba1e386892bac6adfadfa12be9f44fbc93a9b8fc",
+      "url": "https://www.heddels.com/2026/12/fade-friday-bleu-de-chauffe-eclair-postman-bag",
+      "title": "Fade Friday – Bleu de Chauffe Éclair Postman Bag",
+      "summary": "Vegetable-tanned leather photographed after years of carrying, not after the studio shoot.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Fade Friday is the only format in this corner of the internet that shows provenance as outcome rather than claim — the same bag, years on, with the patina the tannage actually produced. Bleu de Chauffe build to the French workwear tradition that sits beside the Woolrich and Pendleton reference points, and the Éclair has been in the line since 2010, so there is a long enough run to judge. Reads against the Doëlan knitwear piece from the same maker the day before.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "39310b06accdfff81a8dd01dad0af0a7401ba9860199eb3607bbdee9cb6443f0",
+      "url": "https://www.heddels.com/2026/12/cast-off-in-bleu-de-chauffes-new-doelan-and-cancale-sweaters",
+      "title": "Bleu de Chauffe's New Doëlan and Cancale Sweaters",
+      "summary": "A bag maker moving into knitwear, which is where the construction questions get interesting.",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Bleu de Chauffe is a leather house by reputation, so a Breton-referenced cardigan and fisherman's sweater are a test of whether the workwear logic survives a change of material. Both pieces sit in the rustic end he actually wears — closer to the Pendleton and vintage Banana Republic axis than to anything on a runway — and the Doëlan in particular is the shawl-collar shape that keeps coming back. New release rather than a restock, so the sizing will go first.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "a0342b14826ecc90548db0d2f594b483403430e8cdab7059b2411a34f0e768f4",
+      "url": "https://www.stemlynsblog.org/crowding-glossary-lack-of-slack",
+      "title": "A winter urgent care glossary on crowding",
+      "summary": "Names the parts of ED crowding so you can argue about the right one instead of all of them at once.",
+      "date_published": "2026-12-14T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "St Emlyn's",
+        "note": "Bruijns builds a hierarchy — root cause, drivers, where it surfaces, the ways it gets misread, and the patients who cannot leave — which is the vocabulary missing from most crowding conversations on the floor. Worth keeping because it is the rare piece that treats access block as a structural problem rather than a shift-level grievance, and the terms survive the winter it was written for. Read it next to the Victorian workforce reporting in this edition: same mechanism, different health system.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/12/A-winter-urgent-care-glossary-on-crowding-1-1024x576.png",
+        "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+      }
+    },
+    {
+      "id": "dbce2db22458a6125e0b2c1be4bc84922dc27eaae21147e85416e3a5fb795dd1",
+      "url": "https://www.stemlynsblog.org/ttl-tip-27-penetrating-eye-trauma",
+      "title": "TTL Tip 27: Penetrating Eye Trauma",
+      "summary": "The rare injury where the instinct to do more is the thing most likely to blind the patient.",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "St Emlyn's",
+        "note": "Carley's argument is that penetrating globe injury is seen so seldom that the trauma team over-handles it — examining, irrigating, measuring pressure — when the correct move is a shield, no pressure, antiemetics and early ophthalmology. It is a trauma-team-leader framing rather than a case write-up, which makes it directly usable if he is running the team rather than holding the slit lamp. Pairs with the eye-trauma material already in the feed from the orbital compartment syndrome side.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/12/Catastrophic-mid-face-bleeding-1.jpg",
+        "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+      }
+    },
+    {
+      "id": "bc4ee92447d0d5a006ccf8ee7544d03b83aadbd6e8b16130751278a8900dcd1f",
+      "url": "https://shootitwithfilm.com/the-algarve-on-film-by-tomas-hernandez-ruiperez",
+      "title": "The Algarve on Film by Tomás Hernández Ruipérez",
+      "summary": "A coastline shot wide and on one stock, which is the discipline most travel film work lacks.",
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "Shoot It w/ Film",
+        "note": "Nikon F100 with a 17–35mm Nikkor and nothing but Portra 400 down the southern Portuguese coast — a deliberately narrow kit for a trip where the temptation is to carry everything. The interest is in how the wide lens is used on landscape rather than architecture, and how Portra handles the hard Iberian light without the usual pastel flattening. Work-led rather than gear-led, which is the half of this site worth his time.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://shootitwithfilm.com/wp-content/uploads/2026/12/The-Algarve-on-Film-by-Tomas-Hernandez-Ruiperez-on-Shoot-It-With-Film-08.jpg",
+        "icon": null
+      }
+    },
+    {
+      "id": "00c1c59d472507b16eb0dafd224c72cd009eb1a88004dcc89ce977c4c7420053",
+      "url": "https://www.analogplanet.com/content/talking-heads-fear-music-180gm-6lp-super-deluxe-edition-another-mega-worthy-entry",
+      "title": "Talking Heads – Fear of Music 180g 6LP Super Deluxe",
+      "summary": "The useful part is the mastering-chain detective work, not the verdict on the box.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Analog Planet",
+        "note": "Rhino's $199 six-LP set adds outtakes and two complete 1979 tour shows, but the review spends its energy reasoning about whether the chain was genuinely all-analog — arguing the label would be unlikely to take the original master tape down a generation, which implies a digital stage somewhere. That inference, laid out rather than asserted, is the pressing-craft reading the topic is for. Useful as a method even if the record itself is nowhere near his shelves.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "2ab4d76f471ddf2450891ee9cdba7706caf9f281d8cdacf0f1780ead6ad3fd99",
+      "url": "https://kosmofoto.com/2026/12/new-global-survey-asks-whether-film-photography-is-cultural-heritage-and-you-can-have-your-say",
+      "title": "Global survey asks whether film photography is heritage",
+      "summary": "Open until 31 January, and the argument behind it is better than the usual film-is-dying piece.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "photography",
+        "source": "Kosmo Foto",
+        "note": "Nevena Ilic's follow-up to her 2021 survey, which drew over 1,800 responses, asks whether film photography should be recognised as intangible cultural heritage under the UNESCO framework. Her case is the interesting bit: a preserved camera is useless without the knowledge to repair it, and industrially made film is uniquely fragile because it depends on specialist plants, chemistry and people. Ten to fifteen minutes, hosted on FilmGo21, closing 31 January 2027 — one he can actually answer rather than just read.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-08.52.34.png?fit=1200%2C567&",
+        "icon": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2022/01/cropped-kflogo_1000.png?fit=32%2C32&"
+      }
+    },
+    {
+      "id": "ace24df74b1d8fbc6b06e0993858d1321f6ff5fd172276fe1a923d559694ee94",
+      "url": "https://insheepsclothinghifi.com/the-wonderful-unhurried-world-of-salon-kitty",
+      "title": "The Wonderful, Unhurried World of Salon Kitty",
+      "summary": "A 1984 Japanese debut getting its first proper reissue on Christmas Day, from the label that does this best.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "ISC Hi-Fi",
+        "note": "Nakayama and Shimomura's Shokubutsu, reissued by Osaka's EM Records on 25 December — the catalogue that has quietly done more for Japanese ambient-pop reissues than anyone. This is the lane the library already leans into through Yin Yin, Glass Beams and Khruangbin: unhurried, texture-first, more about room than hook. In Sheep's Clothing write about it as a listening-bar record rather than a collector's one, which is the right frame.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://insheepsclothinghifi.com/wordpress/wp-content/uploads/2026/12/SalonKitty-1200x630.jpg",
+        "icon": "https://insheepsclothinghifi.com/wordpress/wp-content/themes/isc-theme-child-v132/dist/img/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "06b87235eb34df21de6b1704b38b90e712f73725940ae7aadf04e83e948df051",
+      "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "title": "PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "summary": "The clearest signal yet that the PS5 he owns has several more years as the current console.",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "Totoki told investors Sony is not in a position where it needs to push a generational transition, with the PS5 past 100 million units and the most profitable generation it has run. He also flagged rising memory costs as a profitability problem, which is the quieter reason a 2027 launch looks unlikely. Push Square's read, not a Sony announcement — but it reframes the 2027 slate as PS5 games rather than cross-gen launch filler.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://images.pushsquare.com/d10967d9ce9db/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "548627abea0fdff5ffe643aaa6d3d20244a2e1ad475dec5c9d1cde8472aa93d9",
+      "url": "https://www.broadsheet.com.au/melbourne/fashion/article/bellroy-melbourne-store",
+      "title": "Melbourne Carry Brand Bellroy Opens Its First Store",
+      "summary": "Housewarming weekend is tomorrow and Sunday, which makes this a this-weekend item rather than a read.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Broadsheet",
+        "note": "Bellroy have been a Melbourne design business for over a decade without a shopfront; 271 Little Collins Street is the first, opened quietly in mid-December. The housewarming runs Saturday 19 and Sunday 20 December, so the window is now. Worth the CBD trip for anyone who wants to handle the leather before buying it online — which is the whole point of a first physical store for a brand built on carry goods.",
+        "published_at": "2026-12-18T15:18:09.604Z",
+        "image": "https://cdn.broadsheet.com.au/images/2026/12/15/bellroy-brook-james-finals-high-res-02-9a9f18d91b.webp",
+        "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+      }
+    }
+  ]
+}
