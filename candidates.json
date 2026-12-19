@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "url": "https://www.thebottomline.org.uk/blog/emergency-evidence-updates-november-2026/",
+      "title": "Emergency Evidence Updates: November 2026",
+      "source": "The Bottom Line",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "A month of ED-relevant trials in one sitting, including a NEWS-2-guided sepsis hour-1 bundle RCT that lands squarely on resus-room practice.",
+      "note": "The feed already carries the critical care half of November's Bottom Line roundup; this is the emergency-side companion, which is the one that maps onto a registrar shift. Alongside the sepsis bundle trial it covers paediatric agitation, cannabis intoxication in children versus adults, and paracetamol toxicity prediction — four things an ED registrar will meet before Christmas is out. The Bottom Line's format is a one-paragraph verdict per paper, so it reads in ten minutes rather than an hour.",
+      "date_published": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.emdocs.net/us-probe-pearls-and-pitfalls-for-point-of-care-ultrasound-evaluation-of-deep-vein-thrombosis/",
+      "title": "US Probe: Pearls and Pitfalls for POCUS Evaluation of DVT",
+      "source": "emDocs",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The two-point compression scan done properly, with the specific failure modes — chronic clot, oedematous legs, missed adductor canal — that make it unsafe when done badly.",
+      "note": "Lower-limb DVT is a CCPU unit in its own right, and it is the scan most likely to be signed off on volume rather than on technique. This piece is organised around what goes wrong rather than what to press where, which is the useful half once you have already done fifty of them. Pair it with the POCUS-for-PE CoreEM piece already in the feed and you have both ends of the same clinical question.",
+      "date_published": "2019-07-11T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-19/baby-sent-home-with-brain-bleed-regional-vic-hospital/107510670",
+      "title": "Baby sent home from regional Victorian hospital with brain bleed",
+      "source": "ABC News",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A five-month-old discharged from Goulburn Valley Health without a CT, later needing emergency neurosurgery at the Royal Children's — and AMA Victoria using it to argue system pressure, not individual error.",
+      "note": "This is the kind of case that gets discussed at M&M and then gets discussed again in the press, and the framing matters: Simon Judkins is putting it on ED capacity rather than on the clinician who sent the child home. Shepparton transfers into the Royal Children's, so the pathway is one Melbourne EDs sit at the receiving end of. Worth reading for how a missed paediatric head-injury imaging decision gets publicly reconstructed.",
+      "date_published": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "title": "Mpox clade Ia, Germany",
+      "source": "WHO",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Clade Ia mpox detected in Germany — the third time it has reached Europe — with no secondary cases among contacts so far.",
+      "note": "Clade Ia is the more severe lineage and the one that has largely stayed within central Africa, so each European detection is a test of whether contact tracing holds. The notice is short and gives the case timeline and contact-tracing status as of 16 December, which is the level of detail that actually changes a triage question. The feed has been heavy on the DRC Ebola thread; this is the other outbreak worth keeping an eye on.",
+      "date_published": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+      "title": "Monitoring Medical AI in the Real World",
+      "source": "Harvard Med",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A protocol called MedLog, tested across four health systems, for catching the moment a deployed clinical model quietly stops working.",
+      "note": "Most AI-in-medicine coverage is about whether a model beats clinicians at launch; this is about the much duller and more consequential question of drift after deployment. Hospitals are already running sepsis-prediction and triage models, so the governance layer is the part that will land on departments rather than on vendors. Published in Nature on 8 December alongside the trial evidence, it is the piece to read if you want to know what gets asked of a hospital that buys one of these.",
+      "date_published": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.eisenbergreview.com/blog/surprise-chef-the-eisenberg-review-interview",
+      "title": "Surprise Chef on Frogs in a Pond, jazz-funk and Italian giallo",
+      "source": "Eisenberg Rev.",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Lachlan Stuckey on how a Melbourne instrumental band built a record out of 1970s Italian horror soundtracks rather than the usual Daptone reference points.",
+      "note": "Surprise Chef are the Melbourne end of the same instrumental soul lineage as the Menahan Street Band and Karate Boogaloo already on the shelf, and Frogs in a Pond is their first for Concord Jazz after the Big Crown years. The giallo angle is the interesting part — it explains the harmonic turn away from the straight-ahead funk of Education & Recreation. From a small US outlet rather than the usual suspects, which is why it asks better questions than the press-cycle interviews.",
+      "date_published": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "url": "https://petapixel.com/2026/12/10/fascinating-documentary-explores-the-reasons-behind-film-photographys-resurgence/",
+      "title": "Documentary explores the reasons behind film photography's resurgence",
+      "source": "PetaPixel",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "Henry Thong's film asks why people picked shooting film back up, and lands on fatigue with the hyper-digital rather than nostalgia.",
+      "note": "This is PetaPixel on the film side rather than the gear side, which is the only version of PetaPixel worth the click. Thong's answer — deliberate pace as the point, not the cost of it — is the argument behind every one-roll-a-week habit, articulated rather than assumed. Useful as a counterweight to the emulsion-news items that otherwise make up most of this topic.",
+      "date_published": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.35mmc.com/18/12/2026/ross-ensign-selfix-16-20-not-my-dads-camera/",
+      "title": "Ross Ensign Selfix 16-20 — Not My Dad's Camera",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "An honest write-up of a 1950s British folder, including the trip where the shutter jammed and cost him frames.",
+      "note": "Medium-format folders are the cheapest way into 6x6 and the most likely to punish you for it, and this piece does not hide the failure. The Selfix sits in the same class of inherited-feeling British cameras that 35mmc covers well, and the author's verdict — still worth it, with caveats — is the useful kind. A counterpoint to the Rolleiflex T review from four days earlier that is already in the feed.",
+      "date_published": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/fade-friday-iron-heart-ih-777-slb-1-year-11-washes/",
+      "title": "Fade Friday — Iron Heart IH-777-SLB (1 year, 11 washes)",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "A year and eleven washes into a slubby Iron Heart selvedge, which is the wash-often school of fading rather than the year-in-the-freezer orthodoxy.",
+      "note": "Eleven washes in twelve months is a lot by raw-denim convention, and the results here are the argument against the no-wash camp — the slub texture reads more clearly, not less. Iron Heart's slubby left-hand twill behaves differently from the flat Japanese denim most fade posts show, so this is a genuinely different data point. The practical read for anyone wearing heavyweight denim through a Melbourne summer: wash the things.",
+      "date_published": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+      "title": "The Game Awards 2026 highlights: games coming to PlayStation",
+      "source": "PS Blog",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Sony's own list of everything shown at the Game Awards with PS5 dates attached — God of War Laufey in May 2027, a BioShock remake in 2028, Armored Core next year.",
+      "note": "First-party and dated, which is the whole reason to take this over the aggregator write-ups that reshuffle the same slate. With GTA 6 now out and Fable pushed to February 2027, this is the clearest single view of what the PS5 calendar actually looks like between now and 2028. Worth a scan specifically for the 2027 first-half window, which is where the wishlist decisions get made.",
+      "date_published": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "source": "PS Blog",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Ska Studios' third Salt game lands on PS5 in 2027 with seamless drop-in co-op across the whole campaign, which the first two never had.",
+      "note": "Salt and Sanctuary was the 2D Soulslike that actually worked, and the co-op addition is the one thing it was missing. Ska Studios is a two-person outfit, so a full campaign built for drop-in play is a bigger structural commitment than it sounds. Announced direct on the PlayStation Blog rather than through a publisher cycle, so the detail here is first-hand.",
+      "date_published": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "url": "https://concreteplayground.com/melbourne/design-style/bellroy-just-opened-its-first-brick-and-mortar-store/",
+      "title": "Bellroy just unveiled its first bricks-and-mortar store",
+      "source": "Concrete Play.",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "After nearly two decades selling leather goods online, the Fitzroy-born brand finally has a shop — 271 Little Collins Street, open from Saturday.",
+      "note": "Bellroy is named for Fitzroy and Bells Beach and has been a Melbourne brand with no Melbourne doorway for its entire existence, so this is a first worth noting. Leather goods are the one category where online buying is genuinely worse than handling the thing, which is presumably the point of the room. Little Collins rather than northside, but close enough to fold into a CBD trip.",
+      "date_published": "2026-12-18T00:00:00.000Z"
+    }
+  ]
+}
