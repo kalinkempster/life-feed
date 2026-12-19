@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-20",
+  "ran_at": "2026-12-19T15:19:50.606Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "ea21b69726531c59b583faae6d67f986cb0b3d5e1ba3875f8cabd05487778e95",
+      "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+      "title": "Monitoring Medical AI in the Real World",
+      "summary": "A protocol called MedLog, tested across four health systems, for catching the moment a deployed clinical model quietly stops working.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Harvard Med",
+        "note": "Most AI-in-medicine coverage is about whether a model beats clinicians at launch; this is about the much duller and more consequential question of drift after deployment. Hospitals are already running sepsis-prediction and triage models, so the governance layer is the part that will land on departments rather than on vendors. Published in Nature on 8 December alongside the trial evidence, it is the piece to read if you want to know what gets asked of a hospital that buys one of these.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://hms.harvard.edu/sites/default/files/2026-12/848%20gloved%20hand%20medical%20screen.jpg",
+        "icon": "https://hms.harvard.edu/themes/shared/harvardmedical/favicon.ico"
+      }
+    },
+    {
+      "id": "a23ae4c1a7fba890c00af23e7edffc1914060fd6dc81c4be08ecb1fa2afe0a96",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "title": "Mpox clade Ia, Germany",
+      "summary": "Clade Ia mpox detected in Germany — the third time it has reached Europe — with no secondary cases among contacts so far.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "WHO",
+        "note": "Clade Ia is the more severe lineage and the one that has largely stayed within central Africa, so each European detection is a test of whether contact tracing holds. The notice is short and gives the case timeline and contact-tracing status as of 16 December, which is the level of detail that actually changes a triage question. The feed has been heavy on the DRC Ebola thread; this is the other outbreak worth keeping an eye on.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
+        "icon": "https://www.who.int/favicon.ico"
+      }
+    },
+    {
+      "id": "451df722a45d0f8302b56a351eb3358c594210807af3aee56ea726bb9ec2d5c3",
+      "url": "https://www.abc.net.au/news/2026-12-19/baby-sent-home-with-brain-bleed-regional-vic-hospital/107510670",
+      "title": "Baby sent home from regional Victorian hospital with brain bleed",
+      "summary": "A five-month-old discharged from Goulburn Valley Health without a CT, later needing emergency neurosurgery at the Royal Children's — and AMA Victoria using it to argue system pressure, not individual error.",
+      "date_published": "2026-12-19T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "ABC News",
+        "note": "This is the kind of case that gets discussed at M&M and then gets discussed again in the press, and the framing matters: Simon Judkins is putting it on ED capacity rather than on the clinician who sent the child home. Shepparton transfers into the Royal Children's, so the pathway is one Melbourne EDs sit at the receiving end of. Worth reading for how a missed paediatric head-injury imaging decision gets publicly reconstructed.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://live-production.wcms.abc-cdn.net.au/b77d810896a4f34f714cfe89c4599b1e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "5c513de2b742909f217f00619498f268f2f0d7843aef32122021040b2e73af24",
+      "url": "https://petapixel.com/2026/12/10/fascinating-documentary-explores-the-reasons-behind-film-photographys-resurgence",
+      "title": "Documentary explores the reasons behind film photography's resurgence",
+      "summary": "Henry Thong's film asks why people picked shooting film back up, and lands on fatigue with the hyper-digital rather than nostalgia.",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "PetaPixel",
+        "note": "This is PetaPixel on the film side rather than the gear side, which is the only version of PetaPixel worth the click. Thong's answer — deliberate pace as the point, not the cost of it — is the argument behind every one-roll-a-week habit, articulated rather than assumed. Useful as a counterweight to the emulsion-news items that otherwise make up most of this topic.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "713a56a9661ebf9177ddfca743b583cc64c7d6734d20bcb3ff13b1055be7d79c",
+      "url": "https://www.eisenbergreview.com/blog/surprise-chef-the-eisenberg-review-interview",
+      "title": "Surprise Chef on Frogs in a Pond, jazz-funk and Italian giallo",
+      "summary": "Lachlan Stuckey on how a Melbourne instrumental band built a record out of 1970s Italian horror soundtracks rather than the usual Daptone reference points.",
+      "date_published": "2026-10-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Eisenberg Rev.",
+        "note": "Surprise Chef are the Melbourne end of the same instrumental soul lineage as the Menahan Street Band and Karate Boogaloo already on the shelf, and Frogs in a Pond is their first for Concord Jazz after the Big Crown years. The giallo angle is the interesting part — it explains the harmonic turn away from the straight-ahead funk of Education & Recreation. From a small US outlet rather than the usual suspects, which is why it asks better questions than the press-cycle interviews.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": null,
+        "icon": "https://images.squarespace-cdn.com/content/v1/5e2e4320e905107b55c61cda/1580142426752-JBVCTV8OQ7AVPA8DCESA/favicon.ico"
+      }
+    },
+    {
+      "id": "af522ca0fec5d974bbc99b6732c34dc906c5e2f3e541cf93b5ca8c3d6fe83182",
+      "url": "https://www.emdocs.net/us-probe-pearls-and-pitfalls-for-point-of-care-ultrasound-evaluation-of-deep-vein-thrombosis",
+      "title": "US Probe: Pearls and Pitfalls for POCUS Evaluation of DVT",
+      "summary": "The two-point compression scan done properly, with the specific failure modes — chronic clot, oedematous legs, missed adductor canal — that make it unsafe when done badly.",
+      "date_published": "2019-07-11T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "emDocs",
+        "note": "Lower-limb DVT is a CCPU unit in its own right, and it is the scan most likely to be signed off on volume rather than on technique. This piece is organised around what goes wrong rather than what to press where, which is the useful half once you have already done fifty of them. Pair it with the POCUS-for-PE CoreEM piece already in the feed and you have both ends of the same clinical question.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://www.emdocs.net/wp-content/uploads/2019/07/Screen-Shot-2019-07-11-at-3.33.02-AM-1024x567.png",
+        "icon": "https://www.emdocs.net/wp-content/uploads/2013/12/cropped-iosIcon-32x32.png"
+      }
+    },
+    {
+      "id": "dea8b94ed9653668a07cdd5c1d590219fd32450ac8782f75702880f68bd9ab65",
+      "url": "https://www.heddels.com/2026/12/fade-friday-iron-heart-ih-777-slb-1-year-11-washes",
+      "title": "Fade Friday — Iron Heart IH-777-SLB (1 year, 11 washes)",
+      "summary": "A year and eleven washes into a slubby Iron Heart selvedge, which is the wash-often school of fading rather than the year-in-the-freezer orthodoxy.",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Heddels",
+        "note": "Eleven washes in twelve months is a lot by raw-denim convention, and the results here are the argument against the no-wash camp — the slub texture reads more clearly, not less. Iron Heart's slubby left-hand twill behaves differently from the flat Japanese denim most fade posts show, so this is a genuinely different data point. The practical read for anyone wearing heavyweight denim through a Melbourne summer: wash the things.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "0b0635d1139bfaff5e4c2f79272a99a2aa35ce9b869df53d0077014496b7d62b",
+      "url": "https://www.thebottomline.org.uk/blog/emergency-evidence-updates-november-2026",
+      "title": "Emergency Evidence Updates: November 2026",
+      "summary": "A month of ED-relevant trials in one sitting, including a NEWS-2-guided sepsis hour-1 bundle RCT that lands squarely on resus-room practice.",
+      "date_published": "2026-11-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "The Bottom Line",
+        "note": "The feed already carries the critical care half of November's Bottom Line roundup; this is the emergency-side companion, which is the one that maps onto a registrar shift. Alongside the sepsis bundle trial it covers paediatric agitation, cannabis intoxication in children versus adults, and paracetamol toxicity prediction — four things an ED registrar will meet before Christmas is out. The Bottom Line's format is a one-paragraph verdict per paper, so it reads in ten minutes rather than an hour.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": null,
+        "icon": "https://www.thebottomline.org.uk/wp-content/uploads/2016/05/cropped-tbl-favicon-2-32x32.png"
+      }
+    },
+    {
+      "id": "7cffe31fd159052669c65eea45bbdc50636930d8ff3f4d18b3a5d14e6c55d62c",
+      "url": "https://concreteplayground.com/melbourne/design-style/bellroy-just-opened-its-first-brick-and-mortar-store",
+      "title": "Bellroy just unveiled its first bricks-and-mortar store",
+      "summary": "After nearly two decades selling leather goods online, the Fitzroy-born brand finally has a shop — 271 Little Collins Street, open from Saturday.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Concrete Play.",
+        "note": "Bellroy is named for Fitzroy and Bells Beach and has been a Melbourne brand with no Melbourne doorway for its entire existence, so this is a first worth noting. Leather goods are the one category where online buying is genuinely worse than handling the thing, which is presumably the point of the room. Little Collins rather than northside, but close enough to fold into a CBD trip.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://cdn.concreteplayground.com/content/uploads/2026/12/7-8.jpg",
+        "icon": "https://concreteplayground.com/content/themes/concrete-v3/assets/images/icons-v2/apple-touch-icon/apple-touch-icon-57x57.png"
+      }
+    },
+    {
+      "id": "9a6325487ede550b00ad271a5c8e1eeb0c83ae9b6a4719ad178eaa16a2b2c287",
+      "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year",
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "summary": "Ska Studios' third Salt game lands on PS5 in 2027 with seamless drop-in co-op across the whole campaign, which the first two never had.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "PS Blog",
+        "note": "Salt and Sanctuary was the 2D Soulslike that actually worked, and the co-op addition is the one thing it was missing. Ska Studios is a two-person outfit, so a full campaign built for drop-in play is a bigger structural commitment than it sounds. Announced direct on the PlayStation Blog rather than through a publisher cycle, so the detail here is first-hand.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://blog.playstation.com/tachyon/2048/12/257e87c7f63a4e3a1d6bf82488e5f919ba3bdad3.jpg",
+        "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+      }
+    },
+    {
+      "id": "1f5ab55015dc35ce3dfd8a4f0d5dfd187b73601d8efc29c51b2246f999193764",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation",
+      "title": "The Game Awards 2026 highlights: games coming to PlayStation",
+      "summary": "Sony's own list of everything shown at the Game Awards with PS5 dates attached — God of War Laufey in May 2027, a BioShock remake in 2028, Armored Core next year.",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "PS Blog",
+        "note": "First-party and dated, which is the whole reason to take this over the aggregator write-ups that reshuffle the same slate. With GTA 6 now out and Fable pushed to February 2027, this is the clearest single view of what the PS5 calendar actually looks like between now and 2028. Worth a scan specifically for the 2027 first-half window, which is where the wishlist decisions get made.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://blog.playstation.com/tachyon/2026/12/9c1423124df130785402c68454543d1c60307a7b.jpg",
+        "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+      }
+    },
+    {
+      "id": "cec81d3afef6c54f377f9e512dd15d2a6d76bffedf8ea052c08e2e3405c77a2e",
+      "url": "https://www.35mmc.com/18/12/2026/ross-ensign-selfix-16-20-not-my-dads-camera",
+      "title": "Ross Ensign Selfix 16-20 — Not My Dad's Camera",
+      "summary": "An honest write-up of a 1950s British folder, including the trip where the shutter jammed and cost him frames.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Medium-format folders are the cheapest way into 6x6 and the most likely to punish you for it, and this piece does not hide the failure. The Selfix sits in the same class of inherited-feeling British cameras that 35mmc covers well, and the author's verdict — still worth it, with caveats — is the useful kind. A counterpoint to the Rolleiflex T review from four days earlier that is already in the feed.",
+        "published_at": "2026-12-19T15:19:50.606Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/11/Davjd-Rusling-191026-1DF352BD-842C-40FE-A5AD-18B9D9ED02D8.jpg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    }
+  ]
+}
