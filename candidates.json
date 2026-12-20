@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "url": "https://www.stemlynsblog.org/christmas-day-in-the-emergency-department/",
+      "title": "Christmas Day in the Emergency Department",
+      "source": "St Emlyn's",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "Iain Beardsell appraises an EMJ study of 8.7 million attendances to ask who actually turns up on 25 December, and why.",
+      "note": "The case mix on a public-holiday shift is its own beast, and this is the rare paper that quantifies it rather than trading anecdotes about it. Published 19 December, so it lands in the week it is about. Worth ten minutes before the roster catches up with him.",
+      "date_published": "2026-12-19"
+    },
+    {
+      "url": "https://first10em.com/torsades-de-pointes/",
+      "title": "Torsades de Pointes: Approach to resuscitation",
+      "source": "First10EM",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Morgenstern's case-based walkthrough of the arrhythmia you have to recognise on the monitor before you can treat it.",
+      "note": "Torsades is the classic exam-and-resus-bay overlap: magnesium, the QT that got you here, and the overdrive pacing decision nobody makes often enough to be smooth at. First10EM's structure is the same one used in the journal-club appraisals already in this feed, so the reasoning is familiar. Keeps indefinitely as a reference.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://emcrit.org/ibcc/sz/",
+      "title": "Status Epilepticus — IBCC chapter",
+      "source": "EMCrit",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Farkas's Internet Book of Critical Care chapter on status, revised on 19 December with current escalation thresholds.",
+      "note": "The IBCC chapters get quietly rewritten rather than reannounced, so a fresh revision on a core registrar topic is easy to miss. Status is the one where the second and third agents matter more than the first, and this chapter is explicit about dosing and timing. EMCrit is the highest-weighted source in the brief for exactly this reason.",
+      "date_published": "2026-12-19"
+    },
+    {
+      "url": "https://www.croakey.org/ministers-shirk-accountability-for-mental-health/",
+      "title": "Ministers shirk accountability for mental health",
+      "source": "Croakey",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "The 11 December communique extends the national mental health agreement to 2029 rather than replacing it, which the sector reads as two more years of drift.",
+      "note": "Mental health presentations are a standing share of any Victorian ED's load, and the funding settlement behind them just got rolled over instead of renegotiated. Croakey has the National Mental Health Consumer Alliance and Mental Health Australia responses, not just the communique. This is the system he works inside, not the clinical practice.",
+      "date_published": "2026-12-17"
+    },
+    {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "title": "Nipah virus infection — India",
+      "source": "WHO",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Seven confirmed cases and five deaths in Telangana, the state's first, with locally made palm wine under investigation as the common source.",
+      "note": "Nipah carries a case fatality rate that puts it in the same mental drawer as viral haemorrhagic fever: the diagnosis matters less than how fast someone gets isolated. A first detection in a new Indian state widens the travel history worth asking about. WHO's own notice, not coverage of it.",
+      "date_published": "2026-12-19"
+    },
+    {
+      "url": "https://aquariumdrunkard.com/2026/12/18/kolumbo-frankies-christmas/",
+      "title": "Kolumbo :: Frankie's Christmas",
+      "source": "Aquarium Drunkard",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Brooklyn composer Frank LoCrasto runs Christmas standards through midcentury exotica — vibraphone and reverb rather than sleigh bells.",
+      "note": "A holiday record that sits closer to the Oscar Peterson Trio and Milt Jackson end of the shelf than to anything that gets played in a shopping centre. Exotica arrangements of familiar standards are the only version of this genre that survives a second December. Released into the week it is useful.",
+      "date_published": "2026-12-18"
+    },
+    {
+      "url": "https://www.35mmc.com/15/12/2026/urban-change/",
+      "title": "Urban Change",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "Andrea Darra rephotographs Verona's Magazzini Generali across years as it goes from abandoned goods depot to offices.",
+      "note": "What started as a test roll pairing frames from different years turned into a method: the same vantage, shot on a Hasselblad, a Horizon and a Nikon, with the gap between exposures doing the work. It is the argument for shooting a place repeatedly rather than well once. A useful counterweight to the one-shot-story pieces that dominate 35mmc's December.",
+      "date_published": "2026-12-15"
+    },
+    {
+      "url": "https://www.35mmc.com/18/12/2026/zone-imaging-510-pyro-film-processing/",
+      "title": "Zone Imaging 510 Pyro Film Processing",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "A hands-on report on what a pyrogallol developer does to grain in cheap ISO 400 stock, with the dilutions written down.",
+      "note": "Staining developers are usually written about in reverent generalities; this one gives the numbers and the results on budget film rather than on something precious. Pairs with the home-developing writing already in the feed. Developer choice is the cheapest variable left once the film price is fixed.",
+      "date_published": "2026-12-18"
+    },
+    {
+      "url": "https://enshrouded.com/en-US/news/announcing-enshroudeds-2027-roadmap-our-first-vanity-pack-and-more",
+      "title": "Announcing Enshrouded's 2027 Roadmap and First Vanity Pack",
+      "source": "Enshrouded",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Keen Games sets out what 2027 holds for a game he already plays: free updates, paid cosmetics, and the first proper expansions.",
+      "note": "First-party, which is the point — this is Keen committing to a shape for the year rather than a site reporting on the commitment. The paid vanity packs are the notable line, since 1.0 shipped without them. Comes with the 6 million player milestone attached.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
+      "title": "PS5 Stock Is So Scarce, Sony's Taking Refurb Pre-Orders",
+      "source": "Push Square",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Pre-ordering a refurbished console is a new low in PS5 supply, and it explains why nothing is discounted this summer.",
+      "note": "Sony opened PS Direct pre-orders on certified refurbished units at $499 digital and $549 disc, roughly $100 under retail, with no announcement made about it. Memory and storage prices plus post-GTA 6 demand are doing this. Relevant background if any hardware purchase is being contemplated in the next few months.",
+      "date_published": "2026-12-04"
+    },
+    {
+      "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/pool-room-pizza-fitzroy-coming-soon",
+      "title": "Nico's Deli Crew Opening a Pizza and Pool Room in Fitzroy",
+      "source": "Broadsheet",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "New York-style slices and pool tables on Brunswick Street from the team whose sandwiches already have a queue.",
+      "note": "Brunswick Street, so walking distance from the northside rather than a trip into town, and the Nico's Deli pedigree makes the food the part worth trusting. Menu is still being written and the doors open in March, which makes this the early notice rather than the review. An individual venue piece, not a roundup that gets rewritten.",
+      "date_published": "2026-12-14"
+    }
+  ]
+}
