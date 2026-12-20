@@ -20719,5 +20719,182 @@
       "image": "https://www.35mmc.com/wp-content/uploads/2026/11/Davjd-Rusling-191026-1DF352BD-842C-40FE-A5AD-18B9D9ED02D8.jpg",
       "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
     }
+  },
+  {
+    "id": "527805e6d9e094cb350593de8ebce5b773b66f5c181fe0616c1a1b070c016ca4",
+    "url": "https://www.croakey.org/ministers-shirk-accountability-for-mental-health",
+    "title": "Ministers shirk accountability for mental health",
+    "summary": "The 11 December communique extends the national mental health agreement to 2029 rather than replacing it, which the sector reads as two more years of drift.",
+    "date_published": "2026-12-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Croakey",
+      "note": "Mental health presentations are a standing share of any Victorian ED's load, and the funding settlement behind them just got rolled over instead of renegotiated. Croakey has the National Mental Health Consumer Alliance and Mental Health Australia responses, not just the communique. This is the system he works inside, not the clinical practice.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "29af966aa39ecc8ce265d28b743d10abe7ee1a5a1c71249c83ae887b921af21a",
+    "url": "https://first10em.com/torsades-de-pointes",
+    "title": "Torsades de Pointes: Approach to resuscitation",
+    "summary": "Morgenstern's case-based walkthrough of the arrhythmia you have to recognise on the monitor before you can treat it.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "First10EM",
+      "note": "Torsades is the classic exam-and-resus-bay overlap: magnesium, the QT that got you here, and the overdrive pacing decision nobody makes often enough to be smooth at. First10EM's structure is the same one used in the journal-club appraisals already in this feed, so the reasoning is familiar. Keeps indefinitely as a reference.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://first10em.com/wp-content/uploads/2016/12/torsades-de-pointes-first10em-title-image.png",
+      "icon": "https://first10em.com/wp-content/uploads/2018/12/cropped-First10EM-Square-Logo-2019.png"
+    }
+  },
+  {
+    "id": "cdc5a52ea7d0ce98e15d8140f9ad49ba71a23b0dd44b1c53f2313a495670fc10",
+    "url": "https://aquariumdrunkard.com/2026/12/18/kolumbo-frankies-christmas",
+    "title": "Kolumbo :: Frankie's Christmas",
+    "summary": "Brooklyn composer Frank LoCrasto runs Christmas standards through midcentury exotica — vibraphone and reverb rather than sleigh bells.",
+    "date_published": "2026-12-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Aquarium Drunkard",
+      "note": "A holiday record that sits closer to the Oscar Peterson Trio and Milt Jackson end of the shelf than to anything that gets played in a shopping centre. Exotica arrangements of familiar standards are the only version of this genre that survives a second December. Released into the week it is useful.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/Kolumbo-christmas.jpg",
+      "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+    }
+  },
+  {
+    "id": "84fecf768e7b5c395d2405c8166622d06a4b223a843e8fbfc8e405d41057beb5",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+    "title": "Nipah virus infection — India",
+    "summary": "Seven confirmed cases and five deaths in Telangana, the state's first, with locally made palm wine under investigation as the common source.",
+    "date_published": "2026-12-19T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "WHO",
+      "note": "Nipah carries a case fatality rate that puts it in the same mental drawer as viral haemorrhagic fever: the diagnosis matters less than how fast someone gets isolated. A first detection in a new Indian state widens the travel history worth asking about. WHO's own notice, not coverage of it.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
+      "icon": "https://www.who.int/favicon.ico"
+    }
+  },
+  {
+    "id": "ad84679508fadb77d3de5e175a43bd94cc2947d43c15586a6875cb1e2a6639af",
+    "url": "https://www.stemlynsblog.org/christmas-day-in-the-emergency-department",
+    "title": "Christmas Day in the Emergency Department",
+    "summary": "Iain Beardsell appraises an EMJ study of 8.7 million attendances to ask who actually turns up on 25 December, and why.",
+    "date_published": "2026-12-19T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "St Emlyn's",
+      "note": "The case mix on a public-holiday shift is its own beast, and this is the rare paper that quantifies it rather than trading anecdotes about it. Published 19 December, so it lands in the week it is about. Worth ten minutes before the roster catches up with him.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://www.stemlynsblog.org/wp-content/uploads/2024/06/YOAST-logo.jpg",
+      "icon": "https://www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2-32x32.png"
+    }
+  },
+  {
+    "id": "d2931ea75d22a7e3e5d3cb507a920e30fd9a9db15e92e18b23556c8ecf826aa3",
+    "url": "https://emcrit.org/ibcc/sz",
+    "title": "Status Epilepticus — IBCC chapter",
+    "summary": "Farkas's Internet Book of Critical Care chapter on status, revised on 19 December with current escalation thresholds.",
+    "date_published": "2026-12-19T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "EMCrit",
+      "note": "The IBCC chapters get quietly rewritten rather than reannounced, so a fresh revision on a core registrar topic is easy to miss. Status is the one where the second and third agents matter more than the first, and this chapter is explicit about dosing and timing. EMCrit is the highest-weighted source in the brief for exactly this reason.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://emcrit.org/wp-content/uploads/2022/07/statusepi.jpg",
+      "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+    }
+  },
+  {
+    "id": "f94974cbc28cd109ad392b9491e7994043667ecaa3d60030fc96956248e56a9d",
+    "url": "https://www.35mmc.com/18/12/2026/zone-imaging-510-pyro-film-processing",
+    "title": "Zone Imaging 510 Pyro Film Processing",
+    "summary": "A hands-on report on what a pyrogallol developer does to grain in cheap ISO 400 stock, with the dilutions written down.",
+    "date_published": "2026-12-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Staining developers are usually written about in reverent generalities; this one gives the numbers and the results on budget film rather than on something precious. Pairs with the home-developing writing already in the feed. Developer choice is the cheapest variable left once the film price is fixed.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/11/RJ405828c.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "afe092cd512b80ba118e2796a2e6d0c9828a909a6133890cce6d34154926d9fa",
+    "url": "https://www.35mmc.com/15/12/2026/urban-change",
+    "title": "Urban Change",
+    "summary": "Andrea Darra rephotographs Verona's Magazzini Generali across years as it goes from abandoned goods depot to offices.",
+    "date_published": "2026-12-15T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "What started as a test roll pairing frames from different years turned into a method: the same vantage, shot on a Hasselblad, a Horizon and a Nikon, with the gap between exposures doing the work. It is the argument for shooting a place repeatedly rather than well once. A useful counterweight to the one-shot-story pieces that dominate 35mmc's December.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/11/mg_01_bn.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "5b2fd09a9186160c7790162cd8af783f6250211e6ed21b3e1aaf8a59bf537f06",
+    "url": "https://enshrouded.com/en-US/news/announcing-enshroudeds-2027-roadmap-our-first-vanity-pack-and-more",
+    "title": "Announcing Enshrouded's 2027 Roadmap and First Vanity Pack",
+    "summary": "Keen Games sets out what 2027 holds for a game he already plays: free updates, paid cosmetics, and the first proper expansions.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Enshrouded",
+      "note": "First-party, which is the point — this is Keen committing to a shape for the year rather than a site reporting on the commitment. The paid vanity packs are the notable line, since 1.0 shipped without them. Comes with the 6 million player milestone attached.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://enshrouded.com/uploads/EN_THUMBNAIL_ROADMAP_ETC_copy_2_38946e0a2a.jpg",
+      "icon": "https://enshrouded.com/favicon.ico"
+    }
+  },
+  {
+    "id": "a58908b620cfbb1f408789e410f8f15eb149b2a9d29d396ff22ec6aed3050998",
+    "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
+    "title": "PS5 Stock Is So Scarce, Sony's Taking Refurb Pre-Orders",
+    "summary": "Pre-ordering a refurbished console is a new low in PS5 supply, and it explains why nothing is discounted this summer.",
+    "date_published": "2026-12-04T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Push Square",
+      "note": "Sony opened PS Direct pre-orders on certified refurbished units at $499 digital and $549 disc, roughly $100 under retail, with no announcement made about it. Memory and storage prices plus post-GTA 6 demand are doing this. Relevant background if any hardware purchase is being contemplated in the next few months.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://images.pushsquare.com/977d7271784cf/1280x720.jpg",
+      "icon": "https://static.pushsquare.com/favicon.ico"
+    }
+  },
+  {
+    "id": "ce752ddd3b5dfb96c3e3f3403adbba2e809a268615f1485925d3ad8a30e2f304",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/pool-room-pizza-fitzroy-coming-soon",
+    "title": "Nico's Deli Crew Opening a Pizza and Pool Room in Fitzroy",
+    "summary": "New York-style slices and pool tables on Brunswick Street from the team whose sandwiches already have a queue.",
+    "date_published": "2026-12-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Brunswick Street, so walking distance from the northside rather than a trip into town, and the Nico's Deli pedigree makes the food the part worth trusting. Menu is still being written and the doors open in March, which makes this the early notice rather than the review. An individual venue piece, not a roundup that gets rewritten.",
+      "published_at": "2026-12-20T15:17:43.430Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/12/14/nicos-x-square-k-zafiridis-38-520c398075.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
   }
 ]
