@@ -21092,5 +21092,200 @@
       "image": "https://cdn.broadsheet.com.au/images/2026/12/17/fishburger-4abf17a154.webp",
       "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
     }
+  },
+  {
+    "id": "726e741c5b7e0a7dbee1b1396b8ca8470ccdd6a678176672bcd9c660d4e3044d",
+    "url": "https://www.croakey.org/five-significant-risks-to-health-from-victorias-fresh-start",
+    "title": "Five significant risks to health from Victoria's \"fresh start\"",
+    "summary": "What the new Victorian government's agenda is likely to mean for the health system he works inside, written before the budget locks it in.",
+    "date_published": "2026-12-11T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Croakey",
+      "note": "Croakey spent the whole campaign on Victorian health - the ED waiting lists, the 5,000-plus people who spent over 24 hours in an emergency department in the September quarter, the prevention spending argument - and this is the post-election read on what the incoming government does with it. It is the system-level counterpart to the Box Hill ED delay coverage from earlier this month. Croakey is now on summer break until the week of 11 January, so this is effectively their closing word for the year.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "8149bc889ae3d2dc88f929a5395605a717d671ec1098432f0dd01ad35d636437",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "title": "Ebola disease caused by Bundibugyo virus: DR Congo",
+    "summary": "The December situation report on what is now the deadliest Bundibugyo outbreak on record, with the regional spread finally contained.",
+    "date_published": "2026-12-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "WHO",
+      "note": "As of 15 December the count stands at 13,392 confirmed cases and 6,710 deaths across 69 health zones in eight provinces, with insecurity still obstructing the response. The exported chains have closed: Nigeria declared its imported outbreak over on 7 December, and Kenya reaches its 42-day mark on 23 December. This feed has followed the DONs since the Kenyan index case, and this is the first report where the outbreak is contained to DRC again.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
+      "icon": "https://www.who.int/favicon.ico"
+    }
+  },
+  {
+    "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "title": "Claude 5.6 Sonnet and Opus",
+    "summary": "A sceptical practitioner's read on the new Anthropic models, including the pretraining-research restrictions buried in the announcement.",
+    "date_published": "2026-12-21T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Simon Willison",
+      "note": "Willison's value here is that he benchmarks against his own tooling rather than repeating the vendor's capability claims, and he flags that the new models are priced at parity with their predecessors. He also picks up the licensing condition limiting use of the models for pretraining research, which is the part of the release most people will skim past. Relevant if you are watching how fast this stuff lands in clinical documentation and triage tooling.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+      "icon": "https://simonwillison.net/favicon.ico"
+    }
+  },
+  {
+    "id": "fba75d387ca44a1f03f96b0a0fa90adc6ed767ab0d01476902891c90290f2659",
+    "url": "https://rebelem.com/rebel-core-cast-when-metformin-turns-toxic-metformin-associated-lactic-acidosis",
+    "title": "When Metformin Turns Toxic: Metformin-Associated Lactic Acidosis",
+    "summary": "The undifferentiated severe acidosis that arrives looking like sepsis and is actually a drug the patient has taken for years.",
+    "date_published": "2026-12-21T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "REBEL EM",
+      "note": "Swaminathan's Core Cast format is deliberately short and built for recall on shift rather than for a journal club. MALA is the kind of diagnosis that turns on whether you thought of it in the first hour, and the management question - when the acidosis itself is the indication for dialysis - is one a registrar has to be able to argue to the renal team. Posted 21 December, so it is current reading rather than archive.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://rebelem.com/wp-content/uploads/2026/10/When-Metformin-Turns-Toxic-%E2%80%94-Metformin-Associated-Lactic-Acidosis.jpg",
+      "icon": "https://i0.wp.com/rebelem.com/wp-content/uploads/2018/10/cropped-Screen-Shot-2018-10-25-at-12.48.15-AM.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "52d6229e46f0c5d833092346abbcd6ad505bc0d6158f660af4378a503fb1f96d",
+    "url": "https://aquariumdrunkard.com/2026/12/20/radio-free-aquarium-drunkard-december-2026",
+    "title": "Radio Free Aquarium Drunkard :: December 2026",
+    "summary": "A month of tape from the Lighthouse Cafe in Hermosa Beach, where the recorder ran whenever anyone good walked in.",
+    "date_published": "2026-12-20T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Aquarium Drunkard",
+      "note": "The jams span the early 1950s to the mid-1970s and catch Lee Morgan, Cannonball Adderley and Grant Green playing without an album to serve. If the Oscar Peterson Trio's Night Train and the Milt Jackson and Ray Charles Soul Brothers sides are the jazz anchors of the shelf, this is the loose, unedited version of the same room. Radio Free is the long-form listening stream rather than a review, so it rewards leaving it running.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/dome.jpeg",
+      "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+    }
+  },
+  {
+    "id": "6d1be7df2994a02d7312713279df64e38d1f0ddcb9eca7c99379593fc3e9f3d6",
+    "url": "https://rebelem.com/epi-in-trauma",
+    "title": "Epinephrine in Pre-Hospital Trauma: Helpful or Harmful?",
+    "summary": "Adrenaline in traumatic arrest is still given by reflex in many services; this appraises whether the data supports it.",
+    "date_published": "2026-12-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "REBEL EM",
+      "note": "The paper under review is a multicentre retrospective cohort, so the conclusions carry all the confounding-by-indication problems that come with observational trauma data - and the appraisal says so rather than talking around it. Worth pairing with the St Emlyn's traumatic cardiac arrest and resuscitative thoracotomy material, since the two together cover what you actually do with the first ten minutes.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://i0.wp.com/rebelem.com/wp-content/uploads/2026/10/Epi-in-Prehospital-Trauma-Photo.001.jpeg?fit=2560%2C1400&ssl=1",
+      "icon": "https://i0.wp.com/rebelem.com/wp-content/uploads/2018/10/cropped-Screen-Shot-2018-10-25-at-12.48.15-AM.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "c1f102ab7a05c7b97bac26076416081444c1fcebc13c37e5c5f56d27fc33f960",
+    "url": "https://drsmithsecgblog.com/60-yo-with-chest-pain-and-st-depression",
+    "title": "60 yo with chest pain and ST depression",
+    "summary": "The ST depression pattern most likely to be filed as demand ischaemia and least likely to get the cath lab called.",
+    "date_published": "2026-12-08T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "Dr Smith's ECG",
+      "note": "Smith's argument is that depression maximal in V1-V4 is posterior occlusion until proven otherwise, and he works the leads one at a time to show why. He also reads the minor lead II change as subtotal rather than complete occlusion, which is the distinction that decides how hard you push cardiology at 3am. Sits directly alongside the LITFL Activate or Wait series he has been working through.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://drsmithsecgblog.com/wp-content/uploads/2026/11/STD-precordial-leads-SEI-vs-posterior-1024x381.png",
+      "icon": "https://drsmithsecgblog.com/wp-content/uploads/2025/05/cropped-dr-smith-favicon-32x32.png"
+    }
+  },
+  {
+    "id": "403c28e55cab9911c8f696b322c8f3768eb26924d85e37f8b766c745b3a38729",
+    "url": "https://www.noobfeed.com/news/runescape-dragonwilds-january-update-quests-fixes",
+    "title": "Dragonwilds January Update Brings Quests, Fixes and Farming",
+    "summary": "What lands after Luminance: two quests, the farming rework and a few hundred fixes, ahead of the Blood Crystal Saga.",
+    "date_published": "2026-12-19T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "NoobFeed",
+      "note": "The farming changes are the practical ones - crop plots can now be built onto foundations and into structures, and the farming hat cuts the compost cost per plot, which is the sort of base-building friction that compounds over a long save. Lodestones also move onto the standard map. The quest count conflicts with Jagex's own RuneFest roadmap, so treat it as a preview until the patch notes go up.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "20343b479cf32c62f92f1da18f25007181acf4c47cb332dcd69260842350985f",
+    "url": "https://massivelyop.com/2026/12/15/palworlds-side-by-side-update-adds-extreme-difficulty-new-items-base-updates-and-tower-boss-companions",
+    "title": "Palworld's Side by Side update adds extreme difficulty",
+    "summary": "The post-1.0 survival-crafting update worth knowing about if Dragonwilds and Enshrouded have run dry between patches.",
+    "date_published": "2026-12-15T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Massively OP",
+      "note": "Side by Side lets you recruit the tower bosses as companions, adds an extreme difficulty tier for the World Tree and Panthalus fights, and finally puts a production queue into crafting. The base decor additions are the quiet ones that matter if you build. Note the storefront mess three days later, when Epic pulled the game and cancelled the Fortnite pre-order skin without explanation - Steam is the safe buy.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "3420dc3246b83398385c70c9da7105557655c046b3de1ef70ba3a8c5acc08152",
+    "url": "https://www.35mmc.com/13/12/2026/headlights-wheels-and-grills",
+    "title": "Headlights, Wheels and Grills",
+    "summary": "A whole roll of chrome and panel shot on Cinestill BWXX, with the photographer openly wrestling with why his pictures all look the same.",
+    "date_published": "2026-12-13T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Ron Duda shot it on a Mamiya 645 with BWXX rated at 200, which is a useful data point if you have wondered how the Double-X cine stock behaves in medium format on a bright day. The honest part is the self-criticism: he lays out the full roll rather than the three keepers and talks about the sameness that creeps in when you shoot one subject for long enough. Whole Roll submissions are the most instructive thing 35mmc publishes for exactly that reason.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/11/img816-scaled.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "7d19a042d249e1cc10efde6e8a403342f47d84d0e1b9861d1dd6854ddbf61d95",
+    "url": "https://www.35mmc.com/17/12/2026/5-half-frames-with-the-pentax-17",
+    "title": "5 Half-Frames with the Pentax 17",
+    "summary": "The cheapest way back into shooting a lot of film, assessed on the pictures rather than on the novelty of a new film camera.",
+    "date_published": "2026-12-17T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "Ricardo Yamamoto's conclusion is that the 17 is a properly made camera rather than the toy its half-frame format suggests, and he argues it on sharpness and on cost per frame. Seventy-two exposures a roll changes how freely you shoot, which matters more than any spec if the thing holding you back is the price of a 36-exposure habit. One of the few genuinely new film cameras worth the argument.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/11/6784-0071-2.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "9e0cb0da457b67eb8189578ea450152c55f6a861ba413764757cfd13faa637dd",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/bumblebee-bar-fitzroy-opens",
+    "title": "Is It a Wine Bar? A Cocktail Bar? No, It's Bumblebee",
+    "summary": "Boxing Day opening at 325 Smith Street, from a Vue de Monde sous-chef and a Naught Distilling bar manager who refuse to pick a category.",
+    "date_published": "2026-12-21T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "It takes over the old Alibi space, a few doors from the Collingwood end of Smith Street you already walk. Sam Mould is doing a McRib-inspired sanga and Adrian Silk's list runs to a calamansi gin sour and a spicy house martini, which is a deliberately unserious combination from two people with serious backgrounds. Opens 26 December, after licensing delays and unplanned repairs pushed it back.",
+      "published_at": "2026-12-22T15:22:13.498Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/12/21/bumblebee-michael-gardenia-02-of-28-f44ae2ab5d.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
   }
 ]
