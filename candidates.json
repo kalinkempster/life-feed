@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "url": "https://www.stemlynsblog.org/cannabis-hyperemesis-syndrome-in-ed-time-to-get-spicy/",
+      "title": "Cannabis Hyperemesis Syndrome in ED: time to get spicy?",
+      "source": "St Emlyn's",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "A cheap tube of capsaicin cream may do more for the cyclical vomiter in cubicle four than another litre of fluid and a second dose of ondansetron.",
+      "note": "Gregory Yates' thirteenth instalment in St Emlyn's emergency toxicology series, appraising topical capsaicin for cannabinoid hyperemesis. CHS presentations are a recurring consumer of ED hours and antiemetics that mostly do not work, and the intervention here costs nothing and sits in the cupboard already. Worth knowing where the evidence actually sits before the next one arrives at 2am.",
+      "date_published": "2026-12-22"
+    },
+    {
+      "url": "https://emcrit.org/pulmcrit/remap-cap-oseltamivir/",
+      "title": "Is oseltamivir assassinating ICU patients?",
+      "source": "PulmCrit",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Farkas' dissent on the REMAP-CAP oseltamivir signal, read alongside the Lancet paper that landed this month.",
+      "note": "St Emlyn's covered the published REMAP-CAP oseltamivir result three days ago and came down cautiously. This is Josh Farkas on the preprint six months earlier, arguing the no-antiviral arm was effectively observational because many sites refused to randomise to it, and that the Bayesian harm estimate does not survive that. He still concludes to stop oseltamivir in the critically ill — but for a different reason than the headline gives. The EMCrit influenza chapter has since been updated to match.",
+      "date_published": "2026-06-21"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262",
+      "title": "A dozen homes destroyed by grassfires south of Ballarat",
+      "source": "ABC News",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Twelve houses gone at Dereel, and residents reporting emergency alerts arriving five hours after the evacuation order.",
+      "note": "Two grassfires started near Dereel on 22 December; by Christmas Eve the count was twelve homes destroyed, three damaged and 31 other buildings hit. The part worth his attention is the alerting failure — one resident's phone received the warning about five hours after the evacuation message, and Telstra says the network behaved as designed. That gap is what turns a grassfire into a presentation list.",
+      "date_published": "2026-12-24"
+    },
+    {
+      "url": "https://nit.com.au/23-12-2026/28168/gellung-warl-working-collaboratively-with-all-sides-of-politics-to-defend-treaty",
+      "title": "Gellung Warl working 'collaboratively' to defend Treaty",
+      "source": "NIT",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Victoria's First Peoples assembly is negotiating with the new Coalition government rather than fighting it, and the Treaty Authority says repeal may not be legally available.",
+      "note": "The Wilson government has said it will introduce repeal legislation in early 2027, and thousands rallied at Parliament on 21 December. Health is not incidental to this: VACCHO, the RACGP and the Victorian women's health services network are all signatories to Treaty support, and Treaty underwrites the governance arrangements for Aboriginal health services across the state. This is the state-level story most likely to change the institutions around him next year.",
+      "date_published": "2026-12-23"
+    },
+    {
+      "url": "https://www.tamingthesru.com/blog/journal-club/ambient-ai-scribe-for-ed-charting",
+      "title": "Ambient AI Scribe in the ED: Game-Changer or Just Hype?",
+      "source": "Taming the SRU",
+      "topic": "news",
+      "kind": "evergreen",
+      "summary": "The honest number on AI scribes in emergency departments is about one minute saved per chart.",
+      "note": "Nicole Kopel's journal club on the Preiksaitis Annals of Emergency Medicine study of ambient scribe adoption. Documentation time fell and notes got shorter, but the effect size is modest enough that it reframes the pitch — this is a marginal gain on a per-chart basis, not the end of charting. Useful ammunition for the next time the technology is presented to a department as transformational.",
+      "date_published": "2026-04-15"
+    },
+    {
+      "url": "https://insheepsclothinghifi.com/in-sheeps-clothing-staff-picks-2026/",
+      "title": "Staff Picks: Records We Revisited This Year",
+      "source": "ISC",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Eight listening-bar staff each name one older record they kept going back to — no new releases, no hype cycle.",
+      "note": "The best kind of year-end list because nothing on it is from this year. Moodymann's Black Mahogani, South's Mo'Wax-era From Here On In, Loren Connors' Airs, a New Composers LP tracked down from a seller in Belarus. It sits next to the Khruangbin, Maribou State and berlioz end of his shelf, and the format — one record, why it stuck — is closer to how a collection actually gets used than any ranking.",
+      "date_published": "2026-12-18"
+    },
+    {
+      "url": "https://www.analogplanet.com/content/quality-record-pressings-factory-tour",
+      "title": "Quality Record Pressings Factory Tour",
+      "source": "Analog Planet",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Ken Micallef walks the QC line at QRP with Chad Kassem, which is where the pressing quality he pays extra for is actually decided.",
+      "note": "QRP is the plant behind Analogue Productions' heavyweight reissues, including the 45rpm Buena Vista Social Club set — an album already on his shelf in another pressing. This is the unglamorous end of the craft: how flat is flat enough, what gets rejected and why. Worth watching once if you have ever wondered what the premium on a 180g AAA reissue is buying.",
+      "date_published": "2026-12-21"
+    },
+    {
+      "url": "https://www.35mmc.com/21/12/2026/leica-r9-the-last-of-the-brands-film-slrs/",
+      "title": "Leica R9 - the last of the brand's film SLRs",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "Jan Damborsky on the SLR Leica killed in 2009, and why its electronic shutter still asks you to wind the film by hand.",
+      "note": "Writing about using a camera rather than specifying one — the wind lever stays manual to conserve battery, which tells you more about the design philosophy than any spec sheet. The R8/R9 were also the only 35mm SLRs that could swap between film and a digital back, an experiment Leica abandoned in 2007 before dropping the R line entirely. Good context for anyone weighing a late-model film SLR against the hype on the M side.",
+      "date_published": "2026-12-21"
+    },
+    {
+      "url": "https://www.35mmc.com/24/12/2026/a-modest-tribute-to-bruegels-wintertime-paintings-one-shot-story/",
+      "title": "A (Modest) Tribute to Bruegel's Wintertime Paintings",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "One frame, Mamiya 7II and Fuji NPH 400, composed from a sixteenth-century painting rather than a photograph.",
+      "note": "Adrian Riu shot a snowy orchard below the abandoned citadel at Slimnic in Transylvania, and placed a snow-laden tree in the left foreground because that is what Bruegel does. He is candid that it lacks Bruegel's crowd of human activity. The One Shot Story format is the strongest thing 35mmc runs — a single negative and the thinking behind it, which is more useful than another emulsion comparison.",
+      "date_published": "2026-12-24"
+    },
+    {
+      "url": "https://enshrouded.com/en-US/news/changelog-for-patch-2",
+      "title": "Changelog for Patch #2",
+      "source": "Enshrouded",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "The full first-party patch notes for Enshrouded 1.0.2.0 — new scavenger enemies plus a long list of post-launch fixes.",
+      "note": "Keen Games' own changelog for version 1313305, rather than a site rewriting it. The 2027 roadmap announcement landed the same day and got all the coverage, but this is the document that says what actually changed in a game he is playing now. Hotfix 8 has since taken it to 1.0.2.4, so read this as the content patch and the hotfixes as cleanup.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/pull-up-in-allevols-horween-chromexcel-german-army-training-shoe-gat/",
+      "title": "Allevol's Horween Chromexcel German Army Training Shoe",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "timely",
+      "summary": "A GAT reproduction made in Slovakia — where the original was made — in Horween Chromexcel rather than the usual corrected-grain.",
+      "note": "Provenance doing actual work: Allevol kept production in the shoe's original country of manufacture instead of moving it to Japan or Portugal, and swapped the military-issue leather for Chromexcel, which will crease and patina rather than crack. $450 through Clutch Cafe. The GAT is the rare heritage silhouette that still reads as plain rather than costume, which is the useful end of this corner of menswear.",
+      "date_published": "2026-12-23"
+    }
+  ]
+}
