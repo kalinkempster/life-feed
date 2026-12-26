@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "url": "https://emcrit.org/ibcc/support/",
+      "title": "NonInvasive Ventilation (NIV) & High-Flow Nasal Cannula",
+      "source": "EMCrit IBCC",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "Farkas refreshed the chapter in October, and the revision lands on the exact call you make at 3am: start NIV, start HFNC, or neither.",
+      "note": "The update argues pH is an imperfect marker of acute respiratory acidosis, which cuts against the reflex of letting a gas result decide the escalation. Eight IBCC chapters are already in the feed but not this one, and it is the chapter that covers the most common escalation decision on a night shift. Worth reading alongside the asthma chapter, since the two disagree slightly about when positive pressure helps.",
+      "date_published": "2026-10-17T00:00:00.000Z"
+    },
+    {
+      "url": "https://emcrit.org/ibcc/asthma/",
+      "title": "Critical asthma exacerbation",
+      "source": "EMCrit IBCC",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The chapter to have read before, not during, the shift where a thunderstorm asthma presentation arrives in extremis.",
+      "note": "Melbourne's thunderstorm asthma risk window is roughly October to January, so this sits in season right now rather than as abstract reading. Farkas is firm on steroid dosing and on avoiding morphine and paralytic infusions where possible, both of which still get reached for under pressure. The 2016 event remains the reason Victorian EDs treat grass-pollen days differently from everywhere else in the country.",
+      "date_published": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "url": "https://coreem.net/podcast/episode-209-blast-crisis/",
+      "title": "Episode 209: Blast Crisis",
+      "source": "Core EM",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "A haematological emergency you will see perhaps twice as a registrar and need to recognise in the first ten minutes both times.",
+      "note": "Leukostasis presents as respiratory or neurological failure and gets treated as pneumonia or stroke until someone looks at the white cell count. The episode carries a December 2026 update on chronic myeloid leukaemia outcomes, which matters because the prognosis conversation in the department has changed substantially since the tyrosine kinase inhibitors. Core EM's format is short enough to get through on a commute.",
+      "date_published": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370",
+      "title": "One person dead, one missing at Gunnamatta Beach",
+      "source": "ABC News",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "Life Saving Victoria's incident controller calling this 'a really sad start to the summer' is a workload forecast as much as a quote.",
+      "note": "Four people got into trouble in an unpatrolled stretch of Gunnamatta, well away from the flags, on the Mornington Peninsula. LSV recorded 52 drowning deaths in the year to June and 14 in spring alone, its worst spring in two decades, which is the backdrop to what rolls through Victorian EDs and retrieval services over January. The victims were young men from Tarneit and an international student, matching the demographic that dominates Victorian coastal drowning statistics.",
+      "date_published": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "source": "MIT Tech Review",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "The numbers behind a year you have mostly read as commentary, including the first signs that scaling is running into a wall.",
+      "note": "The argument is that new data is scarce and chips are now astronomically expensive, so the next phase leans on better algorithms and smaller models rather than size. Also in here: Anthropic's November IPO, Nvidia shedding roughly half its October valuation, Chinese open-weight models three to six months behind, and a December Pew finding that 72 per cent of Americans think this is moving too fast. A useful counterweight to Simon Willison's day-to-day model coverage, which this feed already carries.",
+      "date_published": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "url": "https://tapeop.com/blog/2026/12/17/tape-op-staff-picks-2026",
+      "title": "Tape Op Staff Picks 2026",
+      "source": "Tape Op",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "A year-end list written by people who record music for a living, so it is sorted by how things were made rather than by hype.",
+      "note": "Tape Op's constituency is engineers and studio owners, which makes their picks skew toward records that reward a decent system — the opposite failure mode to a streaming-era critics' list. The magazine's Larry Crane and its Tommy Brenneck interview, covering the Budos Band and the Daptone orbit, are both already in the feed, so the house sensibility is a known quantity and a close match for the soul and funk end of the shelf. Treat it as a buying list rather than a reading one.",
+      "date_published": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.35mmc.com/13/12/2026/portrait-of-a-castle-my-favourite-photo-of-2026/",
+      "title": "Portrait of a Castle - My Favourite Photo of 2026",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "Richard Becker shows his working: Pan F in a folder, Perceptol in the tank, and a subject that has been photographed a million times.",
+      "note": "The combination is the interesting part — Ilford Pan F at ISO 50 through a Zeiss Super Ikonta, developed in Perceptol, is about as far toward fine grain and tonal separation as 120 gets before you are into sheet film. The Super Ikonta is a folding rangefinder from the 1930s, so this is also a quiet argument that a seventy-year-old camera is not a handicap. Bolton Castle is thoroughly photographed, which makes it a fair test of whether the technique is doing any work.",
+      "date_published": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/steppin-out-north-americas-biggest-outdoor-clothing-labels/",
+      "title": "Steppin' Out: North America's Biggest Outdoor Labels",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "evergreen",
+      "summary": "Two of the four brands you keep coming back to get their provenance set out properly, with dates and mills rather than vibes.",
+      "note": "Woolrich traces to John Rich in Pennsylvania in 1830, making wool cloth for hunters and trappers before any of it was styling; Pendleton was formalised under the Bishop family in Oregon in 1909, and its Board Shirt has been a top seller since the 1950s using wool from Umatilla County ranchers. The surf detour is the good bit — the Pendletones took their name from the shirt before becoming the Beach Boys. Heddels also notes Woolrich did not invent buffalo check, which came from the Scottish Rob Roy tartan.",
+      "date_published": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "url": "https://massivelyop.com/2026/12/20/co-op-survival-sandbox-raft-unveils-its-first-ever-expansion-arriving-in-early-2027/",
+      "title": "Raft unveils its first-ever expansion, arriving early 2027",
+      "source": "Massively OP",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Four years after 1.0, Redbeet is finally expanding Raft downwards — and the survival shelf you actually play is getting crowded in 2027.",
+      "note": "Raft: The Deep takes the game under the surface, to the ocean floor and sunken facilities, with an early-2027 window and a likely simultaneous PC and console launch. Worth reading next to the Enshrouded roadmap already in the feed, which puts Creative Worlds in spring and a paid expansion plus mounts in autumn 2027, and Dragonwilds' Blood Crystal Saga in the same year. Three survival games you have a stake in are all planning their biggest content of the generation for the same twelve months.",
+      "date_published": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "url": "https://concreteplayground.com/melbourne/restaurants/noema",
+      "title": "Noema, Melbourne",
+      "source": "Concrete P'ground",
+      "topic": "melbourne",
+      "kind": "timely",
+      "summary": "Chris Lucas doing Greek on Bourke Street is the biggest-swing opening of the back half of the year, and worth the trip south.",
+      "note": "This is a CBD opening rather than a northside one, at 435 Bourke Street in the mid-town stretch Lucas has been quietly colonising. His group's record — Chin Chin, Kisume, Society — means the room and the service are usually the point as much as the food, which is a different proposition to a Brunswick wine bar and a useful one to have in the back pocket. Opened mid-November, so the first-month wobbles should be out of it by now.",
+      "date_published": "2026-11-17T00:00:00.000Z"
+    }
+  ]
+}
