@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "url": "https://emcrit.org/emcrit/ischemic-stroke-update/",
+      "title": "EMCrit 441 – NeuroEMCrit – Ischemic Stroke Update",
+      "source": "EMCrit",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "The registrar-level translation of what the 2026 AHA/ASA stroke guideline actually changed at the bedside.",
+      "note": "Katie Lin works through thrombolysis windows and imaging decisions against the new guideline — the version you will be held to on the next stroke call, not the one you learned. EMCrit rebuilt its IBCC acute ischaemic stroke chapter around the same document, so the episode and the chapter read as a pair. Posted Christmas Eve, so it has not yet reached departmental teaching.",
+      "date_published": "2026-12-24"
+    },
+    {
+      "url": "https://emcrit.org/emnerd/a-manufactured-consensus/",
+      "title": "A Manufactured Consensus",
+      "source": "EM Nerd",
+      "topic": "medicine",
+      "kind": "timely",
+      "summary": "The counter-argument to last week's practical 'yes, give it' answer on oseltamivir in critical influenza.",
+      "note": "REMAP-CAP's antiviral results landed in The Lancet on 16 December and have already produced a confident bedside recommendation elsewhere; Rory Spiegel argues the trial's framing manufactures an agreement the data has not earned. The value is in reading it against the practical take — same numbers, two defensible conclusions, and you have to pick one when the patient is in resus. Flu season in the northern hemisphere means this question arrives here next winter with the literature already settled against you.",
+      "date_published": "2026-12-22"
+    },
+    {
+      "url": "https://emcrit.org/ibcc/aeild/",
+      "title": "Acute exacerbation of interstitial lung disease (AE-ILD)",
+      "source": "EMCrit IBCC",
+      "topic": "medicine",
+      "kind": "evergreen",
+      "summary": "The breathless ILD patient who is not in failure and not infected — a presentation with no obvious algorithm until you have read this.",
+      "note": "Farkas built the chapter on the 2026 international working group report, which is the first serious attempt to define AE-ILD for people who meet it in an emergency department rather than a respiratory clinic. It covers the steroid question honestly, including where the evidence runs out, and it is explicit about which imaging findings move the diagnosis. Worth having read before the referral conversation, not during it.",
+      "date_published": "2026-10-04"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004",
+      "title": "Parks closed, V/Line cancelled as Victoria faces fire danger",
+      "source": "ABC News",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "The catastrophic rating forecast yesterday has become closures and cancellations today, with mid-40s on the way.",
+      "note": "This is the escalation of Sunday's Wimmera and Mallee warning: national parks shut, V/Line services pulled across the north and west, and the Bureau forecasting mid-40s on Tuesday. Beyond the Valley has already cancelled two days of its programme on the same forecast. A catastrophic day in Victoria is also a heat-illness and smoke-exposure day for metropolitan EDs, several hours behind the fire front.",
+      "date_published": "2026-12-28"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source": "Simon Willison",
+      "topic": "news",
+      "kind": "timely",
+      "summary": "A year-end read on where agentic coding actually got to in 2026, from someone who used it rather than sold it.",
+      "note": "Willison points at Armin Ronacher's review of the current state of agentic engineering and what still needs to come next — a practitioner's accounting rather than a vendor's. It lands the same week Opus 5.6 took the top of the Artificial Analysis index at under half the cost per task, which is the kind of curve worth understanding if any of this is going to touch clinical documentation. Short, linked, and the links are the substance.",
+      "date_published": "2026-12-27"
+    },
+    {
+      "url": "https://www.analogplanet.com/node/125983",
+      "title": "AnalogPlanet's Top New LPs of 2026",
+      "source": "AnalogPlanet",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "A year-end list that judges the pressing and the mastering, not just the songs — which is the only kind worth reading twice.",
+      "note": "Mettler and Smotroff pick on sound as much as material: the Peregrine entry is singled out for Jeff Powell's sympathetic vinyl mastering at Take Out Vinyl in Memphis and for genuine dynamic range left intact. That is the distinction the 297 records on your shelves actually turn on — same album, different cut, different record. Their Top Archival picks are promised for next week, which is usually the better half.",
+      "date_published": "2026-12-24"
+    },
+    {
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-jazz-of-2026",
+      "title": "The Best Jazz of 2026",
+      "source": "Bandcamp Daily",
+      "topic": "records",
+      "kind": "evergreen",
+      "summary": "Dave Sumner's year in jazz, which is the most reliable route from a Night Train shelf into records made this year.",
+      "note": "The collection's jazz end runs to Oscar Peterson, Stan Getz, Milt Jackson and the Ray Charles meeting — canon, and all of it decades old. Sumner's annual guide is the standard bridge to current players, and it leans on labels like We Jazz that press properly rather than on streaming-only releases. Most of what he names is buyable as a record, which is the point.",
+      "date_published": "2026-12-14"
+    },
+    {
+      "url": "https://kosmofoto.com/2026/12/first-roll-harman-phoenix-125/",
+      "title": "First roll: Harman Phoenix 125",
+      "source": "Kosmo Foto",
+      "topic": "photography",
+      "kind": "timely",
+      "summary": "What Harman's new colour stock actually looks like on film rather than in the press shots.",
+      "note": "Phoenix 125 is the slower sibling in Harman's colour-negative experiment, and this is a shot-it-and-scanned-it account rather than an announcement rewrite. The review puts it against the collapse of slide film — Ektachrome may now be the last one in production — which is the real context for anyone deciding what to load. Useful before you order a brick of something that behaves nothing like Portra.",
+      "date_published": "2026-12-20"
+    },
+    {
+      "url": "https://kosmofoto.com/2026/12/china-lucky-film-announces-mono-400-chromogenic-black-and-white-film/",
+      "title": "China Lucky Film announces Mono 400 chromogenic B&W film",
+      "source": "Kosmo Foto",
+      "topic": "photography",
+      "kind": "timely",
+      "summary": "A chromogenic black-and-white film means C-41 processing, which means a lab turnaround instead of a kitchen sink.",
+      "note": "Lucky has been releasing stock steadily since restarting production, and a chromogenic mono film is the interesting one: black-and-white results through a colour process, so any minilab can run it. Given how light this feed stays on darkroom process, a film that removes the darkroom from black-and-white is the relevant kind of emulsion news. Announced 9 December, reported here on the 11th.",
+      "date_published": "2026-12-11"
+    },
+    {
+      "url": "https://www.35mmc.com/28/12/2026/leica-m6-the-essence-of-a-photographer/",
+      "title": "Leica M6 – The Essence of a Photographer",
+      "source": "35mmc",
+      "topic": "photography",
+      "kind": "evergreen",
+      "summary": "A digital M owner going back to film and writing about what the meter and the wind lever actually change.",
+      "note": "Jan Damborsky came to the M6 from an M-D, so the comparison is between two deliberately stripped cameras rather than between film and a phone. It is camera writing about using the thing — the register this feed looks for — and it sits a week after the same site's piece on the R9, which was Leica's last film SLR. Published this morning.",
+      "date_published": "2026-12-28"
+    },
+    {
+      "url": "https://www.heddels.com/2026/12/this-momotaro-type-is-garment-dyed-with-shikon-roots/",
+      "title": "This Momotaro Type I Is Garment-Dyed with Shikon Roots",
+      "source": "Heddels",
+      "topic": "fashion",
+      "kind": "timely",
+      "summary": "A Type I in selvedge denim dyed with a root, not a pigment — provenance you can trace to a plant.",
+      "note": "Shikon is from the borage family, native to East Asia, and used here as a garment dye over selvedge denim on the earliest and boxiest of the three denim jacket patterns. Momotaro usually argues through the weave; dyeing after construction is a different claim about how the thing will age. Listed at $514 through Redcast Heritage, which puts it against the Australian labels rather than above them.",
+      "date_published": "2026-12-28"
+    },
+    {
+      "url": "https://massivelyop.com/2026/12/01/survivalbox-enshrouded-celebrates-six-million-players-and-reveals-its-post-launch-roadmap/",
+      "title": "Enshrouded hits six million players, reveals 2027 roadmap",
+      "source": "Massively OP",
+      "topic": "gaming",
+      "kind": "timely",
+      "summary": "Keen's plan for the year after 1.0, including a free Creative Worlds update and an expanded Sparkworks dungeon.",
+      "note": "This is the roadmap behind the December patch and hotfix run you have been reading changelogs for — Patch 1.0.2.0 on the 1st, then two hotfixes. Creative Worlds brings a creative mode in spring, which is a different proposition from the survival loop entirely. Worth knowing before deciding whether to start a new world now or wait.",
+      "date_published": "2026-12-01"
+    },
+    {
+      "url": "https://www.timeout.com/melbourne/news/spin-city-melbourne-is-officially-the-record-store-capital-of-the-world-121125",
+      "title": "Melbourne is officially the record store capital of the world",
+      "source": "Time Out",
+      "topic": "melbourne",
+      "kind": "evergreen",
+      "summary": "119 independent record shops, 5.9 per 100,000 people, ahead of Tokyo, Berlin and London — with the numbers behind it.",
+      "note": "The Victorian Music Development Office's For The Record study puts Melbourne first on stores per capita, roughly half of Australia's independent vinyl retail inside one city. The northside's share of that is why Northside Records on Gertrude Street and Rocksteady in Brunswick are a fifteen-minute problem rather than a day trip. The study also flags the other side: one shop per 150,000–200,000 people in regional Victoria against one per 62,000 here.",
+      "date_published": "2025-11-12"
+    }
+  ]
+}
