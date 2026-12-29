@@ -22407,5 +22407,217 @@
       "image": "https://www.35mmc.com/wp-content/uploads/2026/12/Img114-1-1024x675.jpeg",
       "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
     }
+  },
+  {
+    "id": "ea2f6250042c9b3606baae0a54f2bdabb18fec7eb1d778e8c63569218381b249",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+    "title": "Rapid AI prototyping with Model Specializer",
+    "summary": "A research agent that fine-tunes a model on a domain expert's own data, tested partly on clinical claim verification.",
+    "date_published": "2026-12-18T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "Google Research",
+      "note": "The clinical benchmark here is MedFact — checking whether a stated clinical claim is actually true — and specialising a small model lifted it nearly 20 points. That is the shape of the argument for hospital-local models rather than a general chatbot in the ED, and it is worth reading alongside the ambient-scribe scepticism from last week.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "icon": "https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png"
+    }
+  },
+  {
+    "id": "a85dac1126179e17df3d965c2b2dc4e8ab0256f54cf5cd8a9e50743ed98bd767",
+    "url": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
+    "title": "Half of Victoria faces catastrophic fire risk in a perfect storm",
+    "summary": "Explains why yesterday's 40-degree northerly lined up into the worst fire index Victoria has issued this summer.",
+    "date_published": "2026-12-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "Catastrophic ratings are the days metropolitan EDs quietly staff up for: heat presentations first, then smoke, then burns and the retrieval calls from the west. Melbourne hit 40 degrees and more than 50 fires burned, so the mechanism this piece lays out — wind change timing, fuel dryness, the index itself — is the reasoning behind whatever the next catastrophic day looks like.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/b12c369b74170a26ee4c013f97ddb305?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "6558fabf5f08b86c8e9c1cc549733b7cced5e6f5258eeab7151c9512a6a85018",
+    "url": "https://www.analogplanet.com/content/abbey-road-half-speed-mastered-180g-2lp-reissue-whos-tommy-amazing-vinyl-journey-delivering",
+    "title": "The Who's Tommy on Abbey Road half-speed mastered 180g 2LP",
+    "summary": "A pressing-level read on Tommy: Astley's tape transfer, Showell's lacquers, and why the US original sounds thinner.",
+    "date_published": "2022-08-26T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "AnalogPlanet",
+      "note": "The Who are on your shelf, and this is the review that explains what half-speed cutting at Abbey Road actually buys you — richer lows and mids without hyped highs — rather than just asserting it. Note the resequencing too: sides one and two are paired on disc one, so it does not play the way a 1969 copy does.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "6c4fe2fd5e134cc38a3b6acd64ee5a50f68988b3217fe03c7438f439b836923a",
+    "url": "https://first10em.com/blood-pressure-targets-in-spinal-cord-injury",
+    "title": "Blood pressure targets in spinal cord injury",
+    "summary": "A randomised trial of the MAP 85-90 dogma in acute cord injury, and why Morgenstern thinks the old target still stands.",
+    "date_published": "2026-04-06T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "First10EM",
+      "note": "The elevated-MAP target is one of those numbers that gets repeated in trauma handovers without anyone citing the evidence, and this is the appraisal that checks it. Morgenstern's conclusion — stay at MAP 65-70 for now — is the kind of thing worth having read before a consultant asks why you are not chasing 85.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://first10em.com/wp-content/uploads/2026/03/Sajdeya-BP-in-spinal-injury.jpg",
+      "icon": "https://first10em.com/wp-content/uploads/2018/12/cropped-First10EM-Square-Logo-2019.png"
+    }
+  },
+  {
+    "id": "d3622d33253fa8a34f6ca80978f01cfbee94bb3fb5bf32932be46038604e3321",
+    "url": "https://www.heddels.com/2018/04/a-short-read-on-gurkha-shorts",
+    "title": "The History of Gurkha Shorts from Nepal to Banana Republic",
+    "summary": "Traces the double-pleat and the wrap-over adjustable waistband from the British Indian Army to a 1985 catalogue.",
+    "date_published": "2018-04-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "fashion",
+      "source": "Heddels",
+      "note": "This lands squarely on the vintage Banana Republic reference point — Heddels credits the safari-era brand with making the Gurkha short a civilian garment in the eighties, and reproduces the 1985 catalogue page to prove it. The construction detail is the good part: the adjustable belted waist existed because soldiers lost weight on long deployments, not as a styling flourish.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "df53cb22d79ea61d2b612c81d10cee65d09ed2c8505b32caa72e6331b2c8f779",
+    "url": "https://massivelyop.com/2026/12/28/once-human-previews-the-upcoming-solo-pve-challenge-of-unknown-rift",
+    "title": "Once Human previews solo PvE challenge Unknown Rift",
+    "summary": "A limited-run solo mode that unlocks tomorrow and closes mid-February — a survival game worth a look without a server commitment.",
+    "date_published": "2026-12-28T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Massively OP",
+      "note": "Once Human's problem has always been that it wants a scenario and a group; a bounded solo combat challenge is the version of it that fits around shifts. It opens 30 December and runs to 16 February, so the window is real rather than permanent content.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "514189e08df37c1eb9b1e71f701b22ddaeaec5aa4fbf39909fe982d9ec5312f2",
+    "url": "https://first10em.com/woman-2-txa-has-no-role-in-postpartum-hemorrhage",
+    "title": "WOMAN-2: TXA has no role in postpartum hemorrhage",
+    "summary": "15,068 women, no prevention benefit, and a useful warning about how TXA harms get under-counted in the literature.",
+    "date_published": "2024-12-02T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "First10EM",
+      "note": "Worth reading precisely because Morgenstern points out it is mostly irrelevant to the ED — it studied prevention, not treatment — and then uses that to make the broader point about selective harm reporting across the TXA trials. The reasoning transfers to CRASH and HALT-IT, which is where it actually touches your practice.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://first10em.com/wp-content/uploads/2021/05/Does-TXA-work-for-anything.jpg",
+      "icon": "https://first10em.com/wp-content/uploads/2018/12/cropped-First10EM-Square-Logo-2019.png"
+    }
+  },
+  {
+    "id": "6d88433bfb4d03390f2fa9617414535a67299084366eadd073409f09eed7a287",
+    "url": "https://massivelyop.com/2026/12/05/after-two-years-of-silence-survival-rpg-frozen-flame-resolves-to-finish-its-early-access-development",
+    "title": "Frozen Flame resolves to finish its early access development",
+    "summary": "Two silent years, then an Unreal 5 port and a co-op pivot — a survival RPG deciding whether it still exists.",
+    "date_published": "2026-12-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Massively OP",
+      "note": "Worth watching alongside Enshrouded's six-million-player roadmap as the other outcome available to a survival game in early access: the engine jump from UE4 to UE5 is the expensive signal that the studio means it. If the co-op rework lands it becomes a plausible Dragonwilds alternative; if it does not, this is the post-mortem's first paragraph.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "81f6e8a475ed9c804d6884a204fc4bedac808892d8882cc1a7de74ed5204259f",
+    "url": "https://kosmofoto.com/2026/12/cameraburo-turns-five-what-ive-learned-from-a-half-decade-selling-film-cameras",
+    "title": "How I turned a love of film cameras into an accidental camera shop",
+    "summary": "Five years of buying and reselling cheap film bodies, written as a ledger of what actually holds value.",
+    "date_published": "2026-12-26T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "Kosmo Foto",
+      "note": "Dowling's whole thesis is the sub-£100 camera, and after hundreds of sales he has a clearer read than any buyer's guide on which bodies survive, which die, and what the Covid price spike did to the market. Useful context for anyone still buying secondhand glass and shells rather than new.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2026/12/index_1920.jpg?fit=1200%2C852&",
+      "icon": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2022/01/cropped-kflogo_1000.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "4c695facb958374aa95d5633174921d9daf7d40aa37aed5b363feffb1a0b053e",
+    "url": "https://emcrit.org/ibcc/ecmo",
+    "title": "ECMO manual — IBCC",
+    "summary": "Farkas refreshed the whole ECMO chapter on 20 December — circuit pressures, sweep gas and the weaning sequence.",
+    "date_published": "2026-12-20T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "EMCrit IBCC",
+      "note": "ECMO is the thing a registrar is expected to recognise and hand over competently long before running one, and the practical numbers are the part nobody teaches: pre-oxygenator pressure under 300mmHg to limit haemolysis, sweep matched 1:1 to blood flow as a starting point in peripheral VA, weaning in 0.5L/min steps and never dropping the sweep. Pairs with the inhaled pulmonary vasodilators chapter from last week.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/08/emcrit-logo.jpg?fit=1400%2C900&ssl=1",
+      "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+    }
+  },
+  {
+    "id": "d532ad58c066eb09b38bfe232c0171667e7c6b8e0047b369094a2e23a8b95fe6",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/bar-ferdinand-melbourne-first-look",
+    "title": "Inside the Opulent New Melbourne Bar That Feels Like a Herbarium",
+    "summary": "A 21-seat cocktail bar above 7 Alfred built around plants from the Royal Botanic Gardens, named for Victoria's first botanist.",
+    "date_published": "2026-05-12T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "Ferdinand von Mueller founded the National Herbarium of Victoria, and the drinks list is organised by the flora he catalogued — part bar, part cabinet of specimens, on the top floor of an 1885 heritage building off Alfred Place. Twenty-one seats means it is a booking rather than a drop-in, and it is the sort of thing worth the trip south of the river for.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/04/22/Bar%20Ferdinand%20-%20Lumea%20Photo,%20Amy%20Hemmings%20-%20April%2026-5-215e4446f0.webp",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "52e0db6c5366e096a0727b115043b97a868aed9c8749ab184798f055acbeed32",
+    "url": "https://dontforgetthebubbles.com/resus-council-guidance-2025-paediatric-life-support",
+    "title": "What's new in the RCUK paediatric life support guidelines",
+    "summary": "The paediatric changes worth memorising: two-thumb for all infants, two intubation attempts, noradrenaline first-line.",
+    "date_published": "2026-12-04T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "DFTB",
+      "note": "Several of these quietly contradict what gets taught on the floor — atropine is gone as routine premedication, adolescent boluses go to 500ml of balanced crystalloid, and calcium is now advised against in hyperkalaemic arrest. There is also a new special-circumstances section covering traumatic arrest and obstructed shunts, which is the part that matters when the child arriving is not a straightforward VF.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://dontforgetthebubbles.com/wp-content/uploads/2025/12/2025-RESUS-GUIDLINES-HEADER.png",
+      "icon": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2021/09/cropped-cropped-DFTB-Dont-Forget-the-Bubbles-sq-512-2.jpeg?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "2c3df45da20fdf183bea6f0027686df503ced27684e5e39fb4273e439ebb10bb",
+    "url": "https://www.broadsheet.com.au/featured/melbourne-best-new-restaurants-2026",
+    "title": "The Nine Best New Melbourne Restaurants of 2026",
+    "summary": "Broadsheet's editors pick the nine openings of the year, with no paid placements in the list.",
+    "date_published": "2026-11-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "A useful cross-check against a year of monthly roundups that tend to list everything that opened rather than what was worth the trip. The feed has carried a lot of individual northside first-looks this month — Nico's in Fitzroy, Bumblebee, Muses in Fitzroy North — so this is the ranking that says which of them actually held up.",
+      "published_at": "2026-12-29T15:21:35.399Z",
+      "image": "https://cdn.broadsheet.com.au/images/2026/11/06/BoB-melb-restaurants-db7f12fa2b.gif",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
   }
 ]
