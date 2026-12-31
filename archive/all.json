@@ -22798,5 +22798,214 @@
       "image": "https://www.35mmc.com/wp-content/uploads/2026/11/snedtallar.jpg",
       "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
     }
+  },
+  {
+    "id": "a38ffc40a656eae9145385508b0eef0d676d3552e645e9f9f479119864311c0f",
+    "url": "https://news.un.org/en/story/2026/12/1169090",
+    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+    "summary": "The year-end figure on the outbreak this feed has tracked through WHO notices, with the first provinces now counted out.",
+    "date_published": "2026-12-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "UN News",
+      "note": "Six WHO Disease Outbreak News items on this epidemic are already in the feed, each a snapshot; this is the one that gives the shape of the whole year, with the case fatality sitting near half. South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé have now cleared the 42-day threshold to be declared Ebola-free, which is the first genuinely good news in the sequence. Read it for the containment arithmetic rather than the headline number.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg",
+      "icon": "https://news.un.org/en/themes/custom/un_base_theme/favicon.ico"
+    }
+  },
+  {
+    "id": "3f4ea5a40777c8ec90bfb27fa84d172ec497b2c6449e3d03672bd50ad34a3e23",
+    "url": "https://emergencymedicinecases.com/best-of-em-cases-2026-top-10",
+    "title": "EM Cases Best of 2026 Top 10",
+    "summary": "A year of registrar-level teaching compressed into ten episodes, ranked by what the audience actually came back to.",
+    "date_published": "2026-12-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "EM Cases",
+      "note": "Top of the list is Ep 215 on cardiac arrest with Cheskes and Simard — CPR, defibrillation and ventilation, the triad where practice has shifted most in two years. Further down sit ECG Cases 60 on unstable tachycardia and the Prohacks video on suprapubic catheter placement, both procedural things better rehearsed cold than improvised at 3am. Only the DKA episode from this list is already in the feed, so nine of the ten are new ground.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://emergencymedicinecases.com/wp-content/uploads/2026/12/EM-Cases-Best-of-2026.png",
+      "icon": "https://emergencymedicinecases.com/wp-content/uploads/2016/07/EM_Cases_Logo_16.png"
+    }
+  },
+  {
+    "id": "da52176b7ce0ca2de14e4eb05dbb638e8eae4d6c40025412e4ab4dc378aacd70",
+    "url": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584",
+    "title": "Victoria 'got lucky' in catastrophic fire conditions",
+    "summary": "The after-action read on Tuesday's catastrophic fire day, which the feed has been following since the Wimmera ratings went up.",
+    "date_published": "2026-12-29T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "ABC News",
+      "note": "Four emergency-level warnings at the peak, all downgraded inside two hours, leaving the week-old Dereel fires south of Ballarat as the only ones still threatening by Wednesday. The part that reaches a Victorian ED is the load either side of the fire ground: 130,000 households without power with Mildura at 44.1 degrees, and a falling branch killing a camper at Narracan in 82km/h Gippsland gusts. Three earlier ABC pieces in the feed set up the forecast; this is what the day produced.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://live-production.wcms.abc-cdn.net.au/a1693d34e89a9e4c4d0d8b83ee385d0e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+      "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+    }
+  },
+  {
+    "id": "1cf4f2366130278ccf11d89dedfc3aca7d6d932b5cc291f0fd18430dabaaa87d",
+    "url": "https://idp.nature.com/transit?code=255b2030-1bd6-4248-8892-4e079b323fa4&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-026-03733-9",
+    "title": "A framework for sustainable medical AI implementation in health",
+    "summary": "A scoping review of what happens to clinical AI after the pilot finishes, which is usually nothing.",
+    "date_published": "2026-12-22T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "news",
+      "source": "npj Digital Med",
+      "note": "The authors looked across deployment studies and found the evidence for sustained clinical use is thin — most reporting stops at technical performance — then proposed a seven-part frame covering people, product, platform, process, payment, partnership and policy. That maps straight onto the ambient-scribe question the feed carried from Taming the SRU: the scribe works in the pilot, and the open question is who pays for it in year three. Open access, published 22 December.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": null,
+      "icon": null
+    }
+  },
+  {
+    "id": "de8c78fa4e0433867b7296a35d67c6eba43a4900f1797ce634c317e939fdb146",
+    "url": "https://tapeop.com/blog/2025/11/14/khruangbin-the-universe-smiles-upon-you-ii",
+    "title": "Khruangbin: The Universe Smiles Upon You ii",
+    "summary": "Mark Speer and engineer Steve Christensen on re-recording the debut a decade on — an interview about the room, not the band.",
+    "date_published": "2025-11-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "Tape Op",
+      "note": "Khruangbin is on his shelf, and this is the piece that explains why those first records sound the way they do: Tape Op puts the engineer in the conversation alongside the guitarist, so it stays on tracking and tone rather than mythology. Re-cutting your own debut is a recording-and-mastering question before it is an artistic one, which is exactly the kind of record writing this feed keeps hunting for. Tape Op's staff picks are already here; this is the long-form side of the same magazine.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://images.tapeop.com/a7571d6c-76a1-4e41-908b-56fa9d443ac0",
+      "icon": null
+    }
+  },
+  {
+    "id": "b19d94c630aa26479c5a23c7e902a8cfc2a5ee3603e20f7af30dc0454ed68c57",
+    "url": "https://www.heddels.com/2026/12/thorogood-brings-back-roofer-boot-with-rose-anvil",
+    "title": "Thorogood Brings Back Roofer Boot with Rose Anvil",
+    "summary": "A 1950 lace-to-toe pattern revived with exactly one change, and the change is structural rather than cosmetic.",
+    "date_published": "2026-12-08T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "fashion",
+      "source": "Heddels",
+      "note": "The roofer's vamp runs nearly the full length of the upper, which is why the style creases and eventually fails where it does; this version adds a second leather layer over that panel and leaves everything else alone. It is still built on the original #60 last, so anyone with old Thorogoods already knows their size. Collaboration reissues normally mean a new colourway — this one is a construction change, which is the only kind worth reading about.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": null,
+      "icon": null,
+      "verified": "bot-walled"
+    }
+  },
+  {
+    "id": "883d1e21152de6be356533460ccfce9b2d798a7fa22d2d904e6831eabfb9dfa5",
+    "url": "https://www.stemlynsblog.org/ep-303-st-emlyns-september-2026-roundup-syncope-myocardial-infarction-major-trauma-and-cardiac-arrest",
+    "title": "Ep 303 — St Emlyn's Roundup: Syncope, MI, Trauma, Arrest",
+    "summary": "Four presentations he sees every shift, appraised in one sitting, with the ASPIRED ambulatory-ECG trial as the headline.",
+    "date_published": "2026-12-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "medicine",
+      "source": "St Emlyn's",
+      "note": "ASPIRED is the one worth arguing about: ambulatory monitoring after unexplained syncope is the investigation most often requested by someone else and inherited by whoever is discharging the patient. The roundup format suits a read between shifts rather than a sit-down, and St Emlyn's appraisal register is the closest thing in FOAM to an ANZ case mix. Nine St Emlyn's pieces are already in the feed; this is the one that gathers the month into a single pass.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://www.stemlynsblog.org/wp-content/uploads/2026/12/Ep-302.-August-2026-round-up-3.jpg",
+      "icon": "https://i0.wp.com/www.stemlynsblog.org/wp-content/uploads/2023/05/cropped-cropped-Logo2.png?fit=32%2C32&"
+    }
+  },
+  {
+    "id": "a94958de92431ec5a6924064acbfaf1242a7b682ed6f9a0092ff3dc0990167ff",
+    "url": "https://www.theavantmag.com/rrl-ralph-lauren",
+    "title": "RRL (Double RL) Guide: Heritage Denim and Western Wear",
+    "summary": "The reference point he measures other labels against, finally written up by someone interested in the cloth.",
+    "date_published": "2026-03-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "fashion",
+      "source": "The Avant",
+      "note": "RRL sits alongside Woolrich and Pendleton in his own shortlist, but the feed has never carried anything that explains the label rather than selling it. The Avant goes at the fabrics — selvedge construction, natural indigo dyeing — and at the 1993 founding and the Colorado ranch the name comes from, which is the provenance half of the story. Three Avant pieces are already in the feed and all three were heritage-interior or vintage-collecting essays; this is the same writer's eye turned on clothes.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": null,
+      "icon": "https://images.squarespace-cdn.com/content/v1/5f3ecaafedcc9c4af99022a9/33901581-3d88-4e6f-a59f-c03fee494f31/favicon.ico?format=100w"
+    }
+  },
+  {
+    "id": "7c8fb616cb591d51fc665583572f2a52c13602c292f236ea518f70264de120d4",
+    "url": "https://emcrit.org/ibcc/gib",
+    "title": "GI Bleeding — IBCC chapter",
+    "summary": "Farkas on telling an upper bleed from a lower one, and the step most often skipped while everyone watches the haemoglobin.",
+    "date_published": "2023-04-14T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "medicine",
+      "source": "EMCrit IBCC",
+      "note": "The chapter is blunt about what actually discriminates at the bedside: clots per rectum carry a likelihood ratio around 20 for a lower GI source, and haematemesis is the more worrying presentation because upper bleeds carry the higher mortality. It is equally firm that cirrhosis plus a GI bleed means ceftriaxone, which is the decision most often deferred to the ward. Nine IBCC chapters are already in the feed and this core one was not among them.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://emcrit.org/wp-content/uploads/2018/09/deathspiralcvp.jpg",
+      "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+    }
+  },
+  {
+    "id": "0d62ab721b0b9e6c60be8b61c506ed6779c6468e40b3efa312fe817bfed22d5f",
+    "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+    "title": "PS Plus Essential Games for January 2027 Announced",
+    "summary": "Four titles from 5 January, with one piece of small print worth catching before you tap download.",
+    "date_published": "2026-12-30T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "gaming",
+      "source": "Push Square",
+      "note": "Ghost of Yotei Legends is the standalone multiplayer mode, not the full game — the distinction that will catch anyone who assumed Sony had put the whole thing in the Essential tier. Kena: Bridge of Spirits rounds out a lineup that leans short-session and co-op, which suits the gap between Dragonwilds updates now that the January patch is only quality-of-life. December's Game Catalog refresh is already in the feed; Essential is the tier that expires if you do not claim it.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://images.pushsquare.com/6e2ccd953d3be/1280x720.jpg",
+      "icon": "https://static.pushsquare.com/favicon.ico"
+    }
+  },
+  {
+    "id": "e548c0be9e00b909010c77a761c23c7f32e7c5046470fbca1f9e1f20d082441a",
+    "url": "https://www.35mmc.com/19/08/2026/open-shut-a-one-shot-story-and-a-meditation-on-high-speed-film",
+    "title": "Open-Shut — A One-Shot Story and a Meditation on High-Speed Film",
+    "summary": "One frame, pulled apart properly, with the argument for fast film as a choice rather than a concession to the light.",
+    "date_published": "2026-08-19T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "photography",
+      "source": "35mmc",
+      "note": "The One-Shot Story format has earned its place here — four of them are already in the feed — because a single frame interrogated at length teaches more than a camera review. This one sits on high-speed stock specifically, which is the live question now that Phoenix 125 and Lucky's Mono 400 have both landed and the fast end of the shelf is where the choice has actually widened. Worth it for the reasoning, not the picture.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://www.35mmc.com/wp-content/uploads/2026/07/Open-Shut-P3200-scaled.jpg",
+      "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+    }
+  },
+  {
+    "id": "93dc408c59906321570c064250ddc4b623fd4f202c7fa8864ed81f49db422a51",
+    "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/first-look-owner-all-are-welcome-comes-gray-and-gray-northcotes-new-wine-bar-longstanding-former-lawyers-office",
+    "title": "First Look: Gray and Gray, Northcote's New Wine Bar",
+    "summary": "The All Are Welcome bakery crew move into a 1930s lawyer's office on High Street and open it as a wine bar.",
+    "date_published": "2026-12-01T00:00:00.000Z",
+    "_homepage": {
+      "kind": "timely",
+      "topic": "melbourne",
+      "source": "Broadsheet",
+      "note": "All Are Welcome has been one of the better things about Northcote mornings for years, so the same ownership running an evening room a few doors up is the most interesting northside opening of the month. The building is the draw as much as the list — a 1930s lawyer's office that sat as one tenancy for decades, now fitted out rather than gutted. A First Look piece rather than the monthly roundup, so it is a venue you can actually plan around.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://cdn.broadsheet.com.au/cache/cf/a0/cfa05e4b24bb39d67143d0f30cb567d5.jpg",
+      "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+    }
+  },
+  {
+    "id": "f2f7fce0023cd9d1a5d6bd281f34f4229f45e9c41a53edb4129c9801f96148ee",
+    "url": "https://10magazine.com/10-questions-jalen-ngonda-album-doctrine-of-love",
+    "title": "10 Questions With Jalen Ngonda on 'Doctrine Of Love'",
+    "summary": "The Daptone singer on crate-digging, and on the grandmother who handed him a stack of Stax and Motown 7-inches.",
+    "date_published": "2026-06-05T00:00:00.000Z",
+    "_homepage": {
+      "kind": "evergreen",
+      "topic": "records",
+      "source": "10 Magazine",
+      "note": "Ngonda is in the library, and this is the interview that treats him as a collector first — the inherited Stax and Motown singles are the whole explanation for how a 2026 record ends up sounding like 1967. It also sets up Doctrine of Love, his second for Daptone, the label that sits next to the Sharon Jones and Menahan Street Band records on the same shelf. Found outside the usual record sources, which is the point.",
+      "published_at": "2026-12-31T15:18:57.575Z",
+      "image": "https://10magazine.com/wp-content/uploads/2026/05/jlaen-ngonda-.jpg",
+      "icon": "https://10magazine.com/wp-content/uploads/2024/09/10-favicon.ico"
+    }
   }
 ]
