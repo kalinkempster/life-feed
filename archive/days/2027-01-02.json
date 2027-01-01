@@ -1,0 +1,201 @@
+{
+  "day": "2027-01-02",
+  "ran_at": "2027-01-01T15:20:51.130Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "1ccd002b76f4572a309aad40366aaf00c22955908494ebb8414995f06f0593c8",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "title": "Grok 5 and River-1-Base",
+      "summary": "Two releases landing on New Year's Eve, with a licence condition that will outlast any of the benchmark numbers.",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Simon Willison",
+        "note": "Willison's Claude 5.6 write-up is already in the feed; this is the other half of that fortnight — xAI's Grok 5 alongside the open-weight River-1-Base. The detail worth keeping is that River-1-Base's licence requires downstream models to carry 'River' in their names, a new kind of string attached to open weights. For anyone tracking what can actually be run locally, that constraint matters more than an intelligence-index placing.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+        "icon": "https://simonwillison.net/favicon.ico"
+      }
+    },
+    {
+      "id": "c0048e595448d6bb341257b057a0a5f284487b77b23b7c94c69aedd2200f1ecc",
+      "url": "https://www.theresusroom.co.uk/gi-bleed",
+      "title": "Upper GI Bleed",
+      "summary": "A whole-presentation review of upper GI bleeding, built around the two decisions that actually get made on shift: how hard to resuscitate, and who goes home.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "The Resus Room",
+        "note": "The Resus Room has appeared here once before for a monthly papers episode, but this single-presentation format is where it is strongest: one complaint worked end to end rather than a paper at a time. It runs from the time-critical questions — how worried to be, what has to happen in the first ten minutes — through to pre-endoscopy risk scoring and who can be managed without admission. That discharge question is the useful half, because a Glasgow-Blatchford of zero is easy to quote and hard to act on without a departmental pathway behind it.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": null,
+        "icon": "https://www.theresusroom.co.uk/wp-content/uploads/2016/02/cropped-cropped-THE-RESUS-ROOM-1-32x32.jpg"
+      }
+    },
+    {
+      "id": "f16a068c9ea28859bbc94a86834b560d3529fdf8831d96ccab53e79ea54f0ff0",
+      "url": "https://www.medicalrepublic.com.au/satisfaction-is-up-among-trainees-but-financial-strain-and-discrimination-persist/131691",
+      "title": "Satisfaction up among trainees, but financial strain persists",
+      "summary": "The annual trainee survey, read for the two things registrars only say off the record: money and how they are treated.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "Medical Republic",
+        "note": "Follows and sharpens the deans' workforce-self-sufficiency piece already in the feed. Satisfaction has risen, but financial strain and discrimination have not shifted, and bullying was more often reported against supervisors than the national benchmark — with higher reporting rates too, which reads as either a healthier culture or a worse problem depending on how you take it. Useful background for anyone weighing training networks.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2026/12/08160340/iStock-1430363061-1.jpg",
+        "icon": "https://d1svk58pjf7hyt.cloudfront.net/wp-content/uploads/sites/6/2024/01/05093253/logo_icon_black-105x105.png"
+      }
+    },
+    {
+      "id": "82ecd465508e50800caf7b64de1c8a51fab59dc1394580fa0dfa43480a67353b",
+      "url": "https://insheepsclothinghifi.com/staff-picks-labels-we-loved-this-year",
+      "title": "Staff Picks: Labels We Loved This Year",
+      "summary": "Ten writers, ten labels — the year-end format that tells you where to dig next instead of which records sold.",
+      "date_published": "2026-12-22T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "ISC Hi-Fi",
+        "note": "Label-led listening is how most of the shelf got built; Daptone, Big Crown and Colemine all reward being followed as imprints rather than as artists. This applies the same habit to corners the collection has not reached: Muzikawi for Ethiopian reissues that pay living musicians, Geographic North's cassette catalogue out of Atlanta, and Sydney's Theory Therapy — the only Australian pick in the list. Stroom passing its hundredth release is a reminder of how much a two-person operation can ship in six years.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://insheepsclothinghifi.com/wordpress/wp-content/uploads/2026/12/labels-1-1200x630.jpg",
+        "icon": "https://insheepsclothinghifi.com/wordpress/wp-content/themes/isc-theme-child-v133/dist/img/favicon-32x32.png"
+      }
+    },
+    {
+      "id": "010ebbd4695d0ccd2693d877127e12c2ad4300812cde4aff5d1d449fcc8a6854",
+      "url": "https://www.permanentstyle.com/2026/12/suede-knit-shirts-and-combining-brown-and-green.html",
+      "title": "Suede, knit shirts and combining brown and green",
+      "summary": "How to wear brown with green without looking like a gamekeeper, and where texture has to do the work.",
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "Permanent Style",
+        "note": "This is the non-tailoring end of Permanent Style, which is the end that earns a place here: a chocolate suede chore jacket, chinos cut on 1950s army patterns, and a collared knit treated as a shirt rather than a cardigan. The working rule is to keep the brown dark and vary the green, then break up the flatness with suede, corduroy or speckled Donegal. Close cousin to the RRL and Woolrich palette already on the rack, argued from cloth rather than from a lookbook.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": null,
+        "icon": null,
+        "verified": "bot-walled"
+      }
+    },
+    {
+      "id": "06c9d9cc9e654cc86d7da6f9b69a160c2a4eac60f03a6c01707db68d3c2ae30f",
+      "url": "https://www.emdocs.net/journal-feed-weekly-wrap-up-195",
+      "title": "Journal Feed Weekly Wrap-Up #195",
+      "summary": "Three papers in one sitting, and VASSPR is the one that unpicks a habit most resus rooms have already adopted.",
+      "date_published": "2026-12-06T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "emDocs",
+        "note": "VASSPR was a JAMA cluster-crossover trial comparing low and high vasopressin initiation thresholds in septic shock, and it shifted neither 28-day mortality nor kidney replacement therapy — worth sitting with, given how thoroughly 'start vasopressin early' has become received wisdom. It is paired with an NT-proBNP ≥20,000 analysis finding infection rather than heart failure usually drives those numbers, and a paper on discharging more PE patients. Wrap-up #193 is already in the feed, which suggests following the series rather than sampling it.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://www.emdocs.net/wp-content/uploads/2026/08/Screenshot-2026-08-29-at-1.35.50-AM.png",
+        "icon": "https://www.emdocs.net/wp-content/uploads/2013/12/cropped-iosIcon-32x32.png"
+      }
+    },
+    {
+      "id": "04facacd0f8ad3713211dc13f81af791c9f5072f6f6417a3766a6ac6930862e2",
+      "url": "https://dragonwilds.runescape.com/news/1.1-update",
+      "title": "Eye On Ashenfall: the 1.1 Luminance update",
+      "summary": "Jagex's own notes for the Luminance build, down to the collision fixes nobody writes a news story about.",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Dragonwilds",
+        "note": "First-party rather than coverage of it: fixes to the Sworn Servant 'Buddy' companion, a long run of collision and clipping repairs, and the closing of UI and Agility exploits. Worth reading next to the January 1.1.1 plans already in the feed, since this is the build those side quests and farming changes land on top of. The granularity here is precisely what patch-note journalism throws away.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://framerusercontent.com/images/dTK6697a5WydBgpTcR66I6X8NXo.png?width=3840&height=2160",
+        "icon": "https://framerusercontent.com/images/zsWjtam1WJLLCvwCfvVjtijK3OA.png"
+      }
+    },
+    {
+      "id": "eabc57928e0a7fa27819048736e45d15a8cfe79803375591d5fec5005ad4de4a",
+      "url": "https://aquariumdrunkard.com/2026/12/28/misha-panfilov-septet-live-in-leipzig-and-berlin",
+      "title": "Misha Panfilov Septet :: Live in Leipzig and Berlin",
+      "summary": "The Estonian bandleader's jazz-funk caught as a live septet, which is where this music has always made the most sense.",
+      "date_published": "2026-12-28T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Aquarium Drunkard",
+        "note": "Panfilov sits between two things already on the shelf — the Menahan Street Band's instrumental restraint on one side, the groove-first internationalism of Yin Yin and Glass Beams on the other. A live document is the right way in, because the studio records are tightly arranged and this shows what the band does with a room. In Sheep's Clothing ran a piece on his listening habits recently, which is the natural follow-up if it lands.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/mish.jpg",
+        "icon": "https://aquariumdrunkard.com/_newness/wp-content/themes/aquarium-drunkard/inc/favicons//apple-icon-57x57.png"
+      }
+    },
+    {
+      "id": "912dfd800edaba7f8ffd4c2eb95a59ea1f16c32e1ce00765adf09f45454b6bff",
+      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
+      "title": "These PS5 games will be delisted or disabled in early 2027",
+      "summary": "A short list with hard dates attached — the sort of deadline that is only ever noticed after it has passed.",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Push Square",
+        "note": "New World: Aeternum goes permanently offline on 31 January, which ends an Amazon survival-MMO that sat adjacent to the Enshrouded and Dragonwilds shelf. Push Square is reliably first to compile these, and the PS5 catalogue is now old enough that live-service shutdowns have become routine rather than remarkable. Pairs with the January PS Plus Essential line-up already in the feed.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://images.pushsquare.com/28a871bede8a8/1280x720.jpg",
+        "icon": "https://static.pushsquare.com/favicon.ico"
+      }
+    },
+    {
+      "id": "799cd5b372c17ea784a860256f4e67c03ce4b4ead8369c64db1e6b420d81dcfb",
+      "url": "https://emottawablog.com/2026/12/right-heart-wrong-treatment-management-of-rv-failure",
+      "title": "Right Heart, Wrong Treatment: Management of RV Failure",
+      "summary": "The fluid bolus that feels right in shock is the one that can kill a failing right ventricle, and this lays out what to reach for instead.",
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "EMOttawa",
+        "note": "Ottawa's EM department has not appeared in this feed before and earns the slot: the post is organised around the three levers — preload, perfusion pressure, afterload — rather than a list of diagnoses, which is how RV failure actually arrives at 3am. It argues norepinephrine first and vasopressin early, 250–500 mL aliquots with a reassessment after each, and avoiding intubation wherever it can be avoided. The ventricular-interdependence reasoning is CCPU-adjacent too: it is exactly what the parasternal and apical views are for.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://emottawablog.com/wp-content/uploads/2026/11/Screenshot-2026-12-01-at-9.17.23-PM.png",
+        "icon": "https://emottawablog.com/wp-content/uploads/2026/12/cropped-EM_2-Color_RGB-scaled-1-32x32.jpg"
+      }
+    },
+    {
+      "id": "967fbd0e7db1da82b3c6c73322e2cf0a2d50344d32a0576efc796f57f87bfa1a",
+      "url": "https://www.35mmc.com/30/12/2026/catlabs-x-pan-320-shot-at-box-speed-a-review",
+      "title": "CatLABS X Pan 320 shot at box speed — a review",
+      "summary": "A cheap fast black-and-white stock tested honestly, with the handling details most emulsion reviews leave out.",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Bob Janes puts it at about US$8.99 a roll or $85 for ten, which lands well under Tri-X in a year when that gap keeps widening. He flags minimal curl — which matters more than it sounds if you scan in holders rather than flat — clear edge markings, and CatLABS steering users toward Rodinal or D76 and away from pyro developers. The comments raise the perennial question of whether CatLABS respools older stock, and he is upfront that he cannot settle it.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/11/RJ405841c.jpg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "df16a2707527a0f97a2663189dccb39c70dd71fe647ac6cc6d5e4ba40ba3d299",
+      "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/drop-shop-wine-store-brunswick-east",
+      "title": "Brunswick East Store Drop Shop Aims To Reinvent Wine Retail",
+      "summary": "A 60-square-metre Lygon Street bottle shop that shelves wine by what you are doing with it, not where it came from.",
+      "date_published": "2026-06-10T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "melbourne",
+        "source": "Broadsheet",
+        "note": "At 70 Lygon Street, in the thick of the Brunswick East strip, and deliberately built like a convenience store: 150 to 170 bottles grouped by price and occasion rather than by region. That is a different proposition from the Brunswick East wine bars already in the feed — a shop to take something home from rather than a room to sit in. The right kind of detour on a night whose plan is a record and something to open.",
+        "published_at": "2027-01-01T15:20:51.130Z",
+        "image": "https://cdn.broadsheet.com.au/images/2026/06/10/DropShop_01_StoreShots_CHawks_0686-40ac680c08.webp",
+        "icon": "https://www.broadsheet.com.au/favicon.ico?favicon.1rleld5ze7yr3.ico"
+      }
+    }
+  ]
+}
