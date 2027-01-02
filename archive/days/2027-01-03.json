@@ -1,0 +1,200 @@
+{
+  "day": "2027-01-03",
+  "ran_at": "2027-01-02T15:20:03.324Z",
+  "published": 12,
+  "dropped": [],
+  "items": [
+    {
+      "id": "1c9ef6eae9d911401d74176aa5e3a85d27e5afeca231e4098ca8d7e5ee8133b7",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+      "title": "Middle East respiratory syndrome (MERS) – China",
+      "summary": "The first MERS cases ever acquired inside China, with no camel and no travel link found — a coronavirus question mark that lands squarely in triage.",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "WHO",
+        "note": "Three confirmed cases in Urumqi, one fatal, all over 50 with comorbidities, and none with the camel contact or Arabian Peninsula travel that has explained nearly every MERS case to date. The 31 December update is the one worth reading rather than the earlier notices: 331 contacts cleared observation with no secondary cases, but the source of infection is still unknown and WHO's global risk assessment is now pending. A respiratory presentation with a Xinjiang travel history is a question he may actually have to ask at the front door this summer.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
+        "icon": "https://www.who.int/favicon.ico"
+      }
+    },
+    {
+      "id": "51a6ab39c5ed5290186be7c0a55a767732ab8a6b01a52a6c32d4ad069dd3c1b1",
+      "url": "https://shootitwithfilm.com/top-ten-film-photography-tutorials-of-2026",
+      "title": "Top Ten Film Photography Tutorials of 2026",
+      "summary": "A year of technique writing compressed into ten pieces, which is a faster way into the archive than their category pages.",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "Shoot It W/ Film",
+        "note": "Shoot It With Film publishes technique steadily but buries it under photo essays, so a year-stamped index is genuinely the efficient entry point rather than filler. The in-camera double exposure piece on the Kodak Snapic A1 is the standout for anyone who has been doing multiple exposures by rewinding and guessing. Fixed to 2026, so unlike a rolling list this one stays what it is.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://shootitwithfilm.com/wp-content/uploads/2026/05/12-Months-on-Film-by-Katya-Rowny-on-Shoot-It-With-Film-01.jpg",
+        "icon": null
+      }
+    },
+    {
+      "id": "d5b913b421c6be86b20ea7f4acae4a38463d5f67a29d312b9797b33312d4e09c",
+      "url": "https://www.35mmc.com/27/12/2026/one-more-cup-of-coffee-and-my-photo-of-the-year-2026",
+      "title": "One More Cup of Coffee (and my Photo of the Year 2026)",
+      "summary": "A group shoot where everyone got the same roll of Delta 400 and processed it in the cafe they started from — constraint as a teaching device.",
+      "date_published": "2026-12-27T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "photography",
+        "source": "35mmc",
+        "note": "Handing every participant an identical roll of Ilford Delta 400 and developing on site turns a social photowalk into something closer to a controlled experiment: same emulsion, same developer, same light, radically different frames. It is the most useful of the year-end \"favourite photograph\" posts 35mmc has run this month because the picture is secondary to the method. Worth stealing the format for a weekend with the same stock.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://www.35mmc.com/wp-content/uploads/2026/11/IMG_7859-scaled.jpeg",
+        "icon": "https://www.35mmc.com/wp-content/themes/35mmc/library/images/favicons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "8a3f26b3393e802f7a353c8738a729061b0405dcf4bcd673d2c1e19a133b00ec",
+      "url": "https://emcrit.org/pulmcrit/cmm",
+      "title": "PulmCrit: Physician-delivered medication management in the ICU",
+      "summary": "Farkas on running comprehensive medication review yourself rather than delegating it, and what that catches that a handover list does not.",
+      "date_published": "2026-11-24T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "medicine",
+        "source": "PulmCrit",
+        "note": "The argument is that medication reconciliation in critical care is a clinical reasoning task, not an administrative one, and that the physician who owns the plan is the one who should be rebuilding the list. For a registrar inheriting an ICU bed or an admitted ED patient, the failure modes Farkas describes — home medications silently continued, interactions that only matter at ICU doses — are the ones that actually bite on a night shift.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://emcrit.org/wp-content/uploads/2026/11/bannerdoccmm.jpg",
+        "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+      }
+    },
+    {
+      "id": "53161c650b8bb1f63d5d13ad466622ccf14b6036f308961c74d005227184e9b8",
+      "url": "https://emcrit.org/emcrit/scape-debate",
+      "title": "EMCrit 410 – What PulmToilet Taught Me About Views on SCAPE",
+      "summary": "The terminology fight over SCAPE, argued properly — because what you call it decides how fast you reach for nitro and CPAP.",
+      "date_published": "2025-10-19T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "medicine",
+        "source": "EMCrit",
+        "note": "Weingart's case is that \"flash pulmonary edema\" drops both the sympathetic driver and the crashing trajectory, and that \"hypertensive emergency with pulmonary oedema\" loses the crashing part too, along with its treatment implications. The practical payoff is dose and tempo: high-pressure non-invasive ventilation and high-dose nitroglycerine, started before the diagnosis is tidy. Pairs with the original EMCrit 1 episode and with the POCUS-based bedside diagnosis that sits in CCPU cardiac and lung material.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://emcrit.org/wp-content/uploads/2025/10/scape-debate-750x500.png",
+        "icon": "https://emcrit.org/wp-content/themes/magazine-pro/images/favicon.ico"
+      }
+    },
+    {
+      "id": "f65c43800ecdf6ed0a84ba890c35f1051a19c8735b57db91a962e2484239127b",
+      "url": "https://www.mixtapemadness.com/blog/music/surprise-chef-continue-to-reinvent-nu-jazz-like-no-other",
+      "title": "Surprise Chef continue to reinvent nu-jazz like no other",
+      "summary": "Frogs In A Pond is a 40-minute instrumental suite cut live to eight-track tape in nine days — the pressing detail is the point.",
+      "date_published": "2026-11-13T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "Mixtape Madness",
+        "note": "Recording a continuous suite live to eight-track rather than tracking it out is the same decision that makes the Menahan Street Band and Daptone records in the collection sound the way they do, and Surprise Chef are doing it in Melbourne. They share members and a label orbit with Karate Boogaloo, whose Access All Areas came out through Colemine in October. If the library's instrumental-soul shelf has a local equivalent, this is it.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://s3.eu-west-1.amazonaws.com/blog.mixtapemadness.com/wp-content/uploads/unnamed-55-3.jpg",
+        "icon": "https://www.mixtapemadness.com/favicon.ico"
+      }
+    },
+    {
+      "id": "8560ccfff8d6e87a82037abae47aab65a01268bf6d57a4ac7d4ab365bab9d79d",
+      "url": "https://wwd.com/sourcing-journal/sj-denim/standard-and-strange-bicoastal-destination-heritage-denim-1238861289",
+      "title": "How Standard & Strange became a destination for heritage denim",
+      "summary": "A shop built on \"own fewer, better things\" explaining what it actually stocks and why — buying philosophy rather than lookbook.",
+      "date_published": "2026-01-13T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "fashion",
+        "source": "WWD",
+        "note": "The interesting part is the curation logic: US-made lines like Freenote Cloth sitting alongside orSlow's military-pattern Japanese workwear, chosen for construction and provenance rather than season. That is the same filter the rustic-menswear shelf runs on, and it is a useful external reference point for what Mutimer and Asha Jasper are doing from Melbourne. Read it as a buying brief, not a retail profile.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://wwd.com/wp-content/uploads/2026/01/standardandstrange.jpg?w=1000&",
+        "icon": "https://wwd.com/wp-content/themes/vip/pmc-wwd-2021/assets/app/icons/apple-touch-icon.png"
+      }
+    },
+    {
+      "id": "b3a2de16b2e96b56bfc53b229d1baeb4bf8651e26b627f4c559f527be46627ff",
+      "url": "https://store.steampowered.com/news/app/1374490/view/296838234821886463",
+      "title": "RuneScape: Dragonwilds – Our January Plans",
+      "summary": "Jagex's own account of what 1.1.1 contains, which is mostly bug fixes — and on Switch 2, a real resolution fix.",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "Jagex",
+        "note": "This is the first-party post behind the January update coverage, and it has the detail the coverage flattens: 20–60% dynamic-resolution improvement and a stable 30fps in low-intensity areas on Switch 2, two small side quests, Party Hats that finally combine with hairstyles, and what Jagex calls hundreds upon hundreds of bug fixes. It follows the December Luminance update and the stated 2027 policy of putting stability ahead of new content. Worth reading the source rather than the summary of it.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://clan.fastly.steamstatic.com/images/45564297/fd82a4b5a13dba7806f310c6ee9e4cab14552def.png",
+        "icon": "https://store.steampowered.com/favicon.ico"
+      }
+    },
+    {
+      "id": "b87d6d4ed33b30539d358f6f4150c294f6eb532d21c19c8ddb941b8603e6f6da",
+      "url": "https://dontforgetthebubbles.com/using-ai-to-reflect",
+      "title": "At last, a real AI benefit: using AI to reflect on your year",
+      "summary": "Damian Roland on pointing an LLM at your own year in medicine, and why our memory of a clinical year is systematically unreliable.",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "news",
+        "source": "DFTB",
+        "note": "Roland's argument is that a single rejection, a failed application or one bad colleague interaction skews how a clinician judges twelve months of work, and that a model given the whole record pushes back on that skew. It is the rare AI-in-medicine piece about reflective practice rather than documentation or diagnosis, which is where most of the registrar-facing AI writing has been stuck. Published 31 December, which is exactly when the question is live.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2026/12/new-year-ai-header-clock.png?fit=1120%2C630&ssl=1",
+        "icon": "https://i0.wp.com/dontforgetthebubbles.com/wp-content/uploads/2021/09/cropped-cropped-DFTB-Dont-Forget-the-Bubbles-sq-512-2.jpeg?fit=32%2C32&"
+      }
+    },
+    {
+      "id": "7454fca131fb644fd5a452c5427cdd2684bf4f1e14e15ecef346a151b3070830",
+      "url": "https://concreteplayground.com/melbourne/restaurants/misschu-brunswick-east",
+      "title": "MissChu opens an 80-seat dine-in warehouse in Brunswick East",
+      "summary": "The delivery kitchen that has been quietly feeding Brunswick East since 2019 finally has a dining room, and most mains are under $20.",
+      "date_published": "2026-12-02T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "melbourne",
+        "source": "Concrete Play.",
+        "note": "A former warehouse with five-metre ceilings and skylights, planted out into something closer to a greenhouse, seating 80 — a very different proposition from the takeaway window the same team have been running in the area for seven years. The menu stays as it was: vermicelli bowls, steamed dumplings, curries, nearly all under $20. Close enough to be a weeknight default rather than a trip.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://cdn.concreteplayground.com/content/uploads/2026/12/4-3.jpg",
+        "icon": "https://concreteplayground.com/content/themes/concrete-v3/assets/images/icons-v2/apple-touch-icon/apple-touch-icon-57x57.png"
+      }
+    },
+    {
+      "id": "ac87f40f129be7e2f8910a16c9dbea5f3576c0b0ec9add00cec6a0ec45515cff",
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed",
+      "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+      "summary": "First-party confirmation of the date and platform for the open-world RPG that opens the January PS5 run.",
+      "date_published": "2026-12-07T00:00:00.000Z",
+      "_homepage": {
+        "kind": "timely",
+        "topic": "gaming",
+        "source": "PlayStation",
+        "note": "Straight from the PlayStation Blog with the date locked — 15 January — which makes it the first of the January PS5 releases, ahead of Forza Horizon 6 on the 26th and Until Dawn 2 on the 28th. Worth having the primary post rather than a calendar listicle, because the gameplay reveal is attached and the pre-order detail is first-party. Two weeks out, so the window to decide is now.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://blog.playstation.com/tachyon/2048/12/a40c54dee984b1a9bfa42612d96d65defeb891b9.jpg",
+        "icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
+      }
+    },
+    {
+      "id": "51da10e2cd3c7a1abeeb47321b61df1d46a33ce69841d02da388c8be208905d1",
+      "url": "https://www.abc.net.au/news/2026-11-08/ella-thompson-triumph-and-sadness-album-soul-music-renee-geyer/107350826",
+      "title": "Ella Thompson on Melbourne soul and Triumph & Sadness",
+      "summary": "The Melbourne soul scene told from inside it, by the singer the Surprise Chef and Karate Boogaloo players backed on her new record.",
+      "date_published": "2026-11-08T00:00:00.000Z",
+      "_homepage": {
+        "kind": "evergreen",
+        "topic": "records",
+        "source": "ABC News",
+        "note": "Triumph & Sadness was cut in four days at an all-analogue studio in Castlemaine with the College of Knowledge/Big Crown-adjacent crowd playing behind her, which puts it directly next to the Menahan Street Band and Thee Sacred Souls end of the shelf. The Renée Geyer thread is the other reason to read it — it's the clearest account going of how the current Melbourne soul players understand their own lineage. Free to read on ABC, no paywall.",
+        "published_at": "2027-01-02T15:20:03.324Z",
+        "image": "https://live-production.wcms.abc-cdn.net.au/44ab3a1e36fe9a209bc275028f147b54?impolicy=wcms_watermark_news&cropH=1728&cropW=3072&xPos=0&yPos=1061&width=862&height=485&imformat=generic",
+        "icon": "https://www.abc.net.au/news-assets/favicon-32x32.png"
+      }
+    }
+  ]
+}
